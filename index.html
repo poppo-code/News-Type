@@ -228,6 +228,9 @@
 
           <!-- Sub-note / Quiz Clue / English Vocab -->
           <p id="news-sub-clue" class="text-xs sm:text-sm text-slate-400 mt-2.5 leading-relaxed hidden"></p>
+
+          <!-- Source Attribution (PDL1.0 / CC BY 3.0 表示要件) -->
+          <p id="news-source" class="text-[11px] text-slate-500 mt-2.5 leading-relaxed hidden"></p>
         </div>
 
         <!-- Typing Target Display Area -->
@@ -639,7 +642,7 @@
         if (Array.isArray(externalData) && externalData.length > 0) {
           state.allNews = externalData;
           if (badgeText) {
-            const latestDate = externalData[0].date || 'TODAY';
+            const latestDate = externalData.map(d => d.delivered || d.date).filter(Boolean).sort().pop() || 'TODAY';
             badgeText.textContent = `${latestDate} 最新配信 (${externalData.length}問)`;
           }
           return;
@@ -714,6 +717,12 @@
       state.quizHintLevel = 0;
       document.getElementById('news-category-badge').textContent = item.category;
       document.getElementById('news-date-badge').textContent = `${item.date} NEWS BRIEF`;
+      const sourceEl = document.getElementById('news-source');
+      if (sourceEl) {
+        const sourceHtml = sourceAttributionHtml(item);
+        sourceEl.innerHTML = sourceHtml;
+        sourceEl.classList.toggle('hidden', !sourceHtml);
+      }
 
       const mainSentenceEl = document.getElementById('news-main-sentence');
       const subClueEl = document.getElementById('news-sub-clue');
@@ -1060,6 +1069,8 @@
 
       const reviewList = document.getElementById('review-list');
       reviewList.innerHTML = state.completedItems.map((item, idx) => {
+        const sourceHtml = sourceAttributionHtml(item);
+        const sourceLine = sourceHtml ? `<p class="text-[11px] text-slate-500">${sourceHtml}</p>` : '';
         if (state.mode === 'jp_normal') {
           return `
             <div class="bg-slate-950/90 border border-slate-800 rounded-2xl p-4 space-y-1.5">
@@ -1069,6 +1080,7 @@
               </div>
               <p class="text-sm sm:text-base font-bold text-white">${escapeHtml(item.jpNormal.kanji)}</p>
               <p class="text-xs text-slate-400">💡 ${escapeHtml(item.jpNormal.explanation)}</p>
+              ${sourceLine}
             </div>
           `;
         } else if (state.mode === 'jp_quiz') {
@@ -1081,6 +1093,7 @@
               </div>
               <p class="text-sm sm:text-base font-bold text-white">${escapeHtml(solved)}</p>
               <p class="text-xs text-slate-400">💡 ${escapeHtml(item.jpQuiz.explanation)}</p>
+              ${sourceLine}
             </div>
           `;
         } else {
@@ -1093,6 +1106,7 @@
               <p class="text-sm sm:text-base font-bold text-white font-mono-code">${escapeHtml(item.enNormal.text)}</p>
               <p class="text-xs text-emerald-300">🇯🇵 ${escapeHtml(item.enNormal.jaTranslation)}</p>
               <p class="text-xs text-slate-400">📖 ${escapeHtml(item.enNormal.vocabNote)}</p>
+              ${sourceLine}
             </div>
           `;
         }
@@ -1196,6 +1210,25 @@
       toastTimer = setTimeout(() => {
         box.classList.add('opacity-0', 'translate-y-2');
       }, 2600);
+    }
+
+    /**
+     * 出典表示（省庁PDL1.0 / Global Voices CC BY 3.0 の表示要件）。
+     * 旧データ（sourceなし）では空文字を返し、表示しない。
+     */
+    function sourceAttributionHtml(item) {
+      if (!item || !item.source) return '';
+      const src = item.source;
+      const name = escapeHtml(src.name || '');
+      const title = escapeHtml(src.title || '');
+      const url = escapeAttr(src.url || '#');
+      let credit = '';
+      if (src.license === 'CC BY 3.0') {
+        const author = escapeHtml(src.author || '');
+        const translator = escapeHtml(src.translator || '');
+        credit = `（著者：${author}${translator ? `、翻訳：${translator}` : ''}、<a href="https://creativecommons.org/licenses/by/3.0/deed.ja" target="_blank" rel="noopener" class="underline hover:text-amber-300">CC BY 3.0</a>）`;
+      }
+      return `出典：${name}『<a href="${url}" target="_blank" rel="noopener" class="underline hover:text-amber-300">${title}</a>』${credit}を加工してAIで作成`;
     }
 
     function escapeHtml(str) {
