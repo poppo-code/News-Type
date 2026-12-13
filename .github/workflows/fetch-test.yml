@@ -1,0 +1,13 @@
+# .github/workflows/fetch-test.yml に置いて使う取得テスト用ワークフロー
+name: fetch-test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  fetch-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run fetch test
+        run: python3 fetch_test.py
