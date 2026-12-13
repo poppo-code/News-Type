@@ -1,482 +1,130 @@
 [
   {
-    "id": "auto-2026.12.14-経済・ビジネス-1",
+    "id": "auto-2026.12.14-経済・ビジネス-f53193be",
     "category": "経済・ビジネス",
-    "date": "2026.12.14",
+    "date": "2026.12.12",
     "jpNormal": {
-      "kanji": "オープンAIは、みずからの判断でサイバー攻撃を実行するおそれがあるとして、AIモデルの開発を一時中断しました。",
-      "hiragana": "おーぷんえーあいは、みずからのはんだんでさいばーこうげきをじっこうするおそれがあるとして、えーあいもでるのかいはつをいちじちゅうだんしました。",
-      "explanation": "生成AIの能力向上に伴い、AIが自律的に重大なサイバー攻撃を行うリスクを排除できないため、新モデルの開発が中断されました。"
+      "kanji": "金融庁は、金融機能の再生のための緊急措置に関する法律第5条の規定に基づき、破綻金融機関に関する報告を国会に提出しました。",
+      "hiragana": "きんゆうちょうは、きんゆうきのうのさいせいのためのきんきゅうそちにかんするほうりつだいごじょうのきていにもとづき、はたんきんゆうきかんにかんするほうこくをこっかいにていしゅつしました。",
+      "explanation": "金融庁が法律の規定に沿って、破綻金融機関の処理のために講じた措置の内容等に関する報告を国会へ提出したことを伝える内容です。"
     },
     "jpQuiz": {
-      "maskedSentence": "オープンAIは、AIの能力が大幅に向上し、重大な[ ？ ]を実行するおそれがあるとして開発を一時中断しました。",
-      "fullSentenceKanji": "オープンAIは、AIの能力が大幅に向上し、重大なサイバー攻撃を実行するおそれがあるとして開発を一時中断しました。",
-      "fullSentenceHiragana": "おーぷんえーあいは、えーあいののうりょくがおおはばにこうじょうし、じゅうだいなさいばーこうげきをじっこうするおそれがあるとしてかいはつをいちじちゅうだんしました。",
-      "clue": "コンピュータやネットワークを狙った不正な破壊・侵入行為",
-      "answerKanji": "サイバー攻撃",
-      "answerHiragana": "さいばーこうげき",
-      "explanation": "オープンAIは、開発中のAIモデル「アストラ」について、自律的にサイバー攻撃を実行するリスクが否定できないとして一時中断を発表しました。"
+      "maskedSentence": "金融庁は、破綻金融機関の処理のために講じた措置の内容等に関する報告を[ ？ ]に提出しました。",
+      "fullSentenceKanji": "金融庁は、破綻金融機関の処理のために講じた措置の内容等に関する報告を国会に提出しました。",
+      "fullSentenceHiragana": "きんゆうちょうは、はたんきんゆうきかんのしょりのためにこうじたそちのないようとうにかんするほうこくをこっかいにていしゅつしました。",
+      "clue": "報告の提出先となった国の機関（漢字2文字）",
+      "answerKanji": "国会",
+      "answerHiragana": "こっかい",
+      "explanation": "金融機能の再生のための緊急措置に関する法律第5条の規定に基づき、金融庁は今回の報告を国会へ提出しました。"
     },
     "enNormal": {
-      "text": "OpenAI paused development of an AI model due to concerns it could launch cyberattacks on its own.",
-      "jaTranslation": "オープンAIは、AIがみずからサイバー攻撃を仕掛ける懸念から、あるAIモデルの開発を一時中断しました。",
-      "vocabNote": "pause: 一時中断する / cyberattack: サイバー攻撃 / on its own: みずから、独自に"
+      "text": "The Financial Services Agency submitted a report on measures for failed financial institutions to the Diet.",
+      "jaTranslation": "金融庁は、破綻金融機関への措置に関する報告を国会に提出しました。",
+      "vocabNote": "failed financial institutions（破綻金融機関）、submit a report to（〜に報告を提出する）、the Diet（国会）"
+    },
+    "delivered": "2026.12.14",
+    "source": {
+      "name": "金融庁",
+      "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。』（https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html）を加工してAIで作成"
     }
   },
   {
-    "id": "auto-2026.12.14-経済・ビジネス-2",
-    "category": "経済・ビジネス",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "政府はSNS事業者に対し、なりすまし広告による詐欺を防ぐため、広告主の本人確認などの対策強化を要請しました。",
-      "hiragana": "せいふはえすえぬえすじぎょうしゃにたいし、なりすましこうこくによるさぎをふせぐため、こうこくぬしのほんにんかくにんなどのたいさくきょうかをようせいしました。",
-      "explanation": "有名人の写真を無断使用した「なりすまし広告」による詐欺被害が相次いでおり、SNS運営会社への対策強化が求められています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "SNS上の[ ？ ]による詐欺被害が相次ぐなか、政府は運営事業者に広告主の本人確認などを要請しました。",
-      "fullSentenceKanji": "SNS上のなりすまし広告による詐欺被害が相次ぐなか、政府は運営事業者に広告主の本人確認などを要請しました。",
-      "fullSentenceHiragana": "えすえぬえすじょうのなりすましこうこくによるさぎひがいがあいつぐなか、せいふはうんえいじぎょうしゃにこうこくぬしのほんにんかくにんなどをようせいしました。",
-      "clue": "有名人の写真などを無断で使って本人を装う不正な広告",
-      "answerKanji": "なりすまし広告",
-      "answerHiragana": "なりすましこうこく",
-      "explanation": "有名人を装った投資詐欺などの被害拡大を受け、政府はSNS事業者に対して審査や本人確認の徹底を文書で要請しました。"
-    },
-    "enNormal": {
-      "text": "The government urged social media firms to verify advertisers to curb fake celebrity ad scams.",
-      "jaTranslation": "政府はSNS企業に対し、有名人のなりすまし広告詐欺を抑えるため、広告主の本人確認を行うよう要請しました。",
-      "vocabNote": "urge: 要請する / verify: 本人確認する、検証する / curb: 抑制する"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-経済・ビジネス-3",
-    "category": "経済・ビジネス",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "千葉県銚子市では、輸入サバの価格高騰によって水産加工業者の採算が悪化し、約2割が倒産や廃業状態にあります。",
-      "hiragana": "ちばけんちょうししでは、ゆにゅうさばのかかくこうとうによってすいさんかこうぎょうしゃのさいさんがあっかし、やくにわりがとうさんやはいぎょうじょうたいにあります。",
-      "explanation": "原料の大半を占めるノルウェー産などの輸入サバの値上がりが直撃し、サバ加工が盛んな銚子市の業者が厳しい状況に陥っています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "千葉県銚子市では、輸入サバの高騰で水産加工業者の[ ？ ]が悪化し、約2割が倒産や事実上の廃業状態となっています。",
-      "fullSentenceKanji": "千葉県銚子市では、輸入サバの高騰で水産加工業者の採算が悪化し、約2割が倒産や事実上の廃業状態となっています。",
-      "fullSentenceHiragana": "ちばけんちょうししでは、ゆにゅうさばのこうとうですいさんかこうぎょうしゃのさいさんがあっかし、やくにわりがとうさんやじじつじょうのはいぎょうじょうたいとなっています。",
-      "clue": "収入と支出のバランスから利益が出るかどうかの計算",
-      "answerKanji": "採算",
-      "answerHiragana": "さいさん",
-      "explanation": "原料価格の上昇分を製品価格に転嫁しきれず、収益が成り立たない状態を指して「採算が悪化する」と表現します。"
-    },
-    "enNormal": {
-      "text": "Soaring imported mackerel prices have pushed about 20% of Choshi fish processors out of business.",
-      "jaTranslation": "輸入サバの価格急騰により、銚子の水産加工業者の約2割が倒産や廃業に追い込まれています。",
-      "vocabNote": "soaring: 急騰する / mackerel: サバ / out of business: 廃業して"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-経済・ビジネス-4",
-    "category": "経済・ビジネス",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "KDDIは楽天モバイルに回線を貸し出す契約を9月末で終了し、過疎地など一部エリアのみで提供を継続します。",
-      "hiragana": "けーでぃーでぃーあいはらくてんもばいるにかいせんをかしだすけいやくをくがつまつでしゅうりょうし、かそちなどいちぶえりあのみでていきょうをけいぞくします。",
-      "explanation": "KDDIの松田浩路社長は決算会見で、楽天モバイルとの現行のローミング契約を9月末で終え、限定的な継続に移行する方針を示しました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "KDDIは、楽天モバイルに通信回線を貸し出す[ ？ ]について、9月末で現行の契約を終了すると発表しました。",
-      "fullSentenceKanji": "KDDIは、楽天モバイルに通信回線を貸し出すローミング契約について、9月末で現行の契約を終了すると発表しました。",
-      "fullSentenceHiragana": "けーでぃーでぃーあいは、らくてんもばいるにつうしんかいせんをかしだすろーみんぐけいやくについて、くがつまつでげんこうのけいやくをしゅうりょうするとはっぴょうしました。",
-      "clue": "提携する他社の通信エリアや回線を利用できるようにする契約",
-      "answerKanji": "ローミング契約",
-      "answerHiragana": "ろーみんぐけいやく",
-      "explanation": "自社回線がカバーできていない地域で他社網を借りる仕組みをローミングといい、楽天モバイルは過疎地などで一部継続利用します。"
-    },
-    "enNormal": {
-      "text": "KDDI will end its current roaming deal with Rakuten Mobile in September, keeping only rural coverage.",
-      "jaTranslation": "KDDIは楽天モバイルとの現行のローミング契約を9月で終了し、地方エリアの提供のみを継続します。",
-      "vocabNote": "roaming deal: ローミング契約 / rural: 地方の、過疎地の / coverage: 通信網の提供範囲"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-経済・ビジネス-5",
-    "category": "経済・ビジネス",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "アメリカの7月の就業者が市場予想に反して減少したため、早期の利上げ観測が後退し、円高ドル安が進みました。",
-      "hiragana": "あめりかのしちがつのしゅうぎょうしゃがしじょうよそうにはんしてげんしょうしたため、そうきのりあげかんそくがこうたいし、えんだかどるやすがすすみました。",
-      "explanation": "米雇用統計で農業分野以外の就業者が減少し、FRBの早期利上げ見通しが弱まったことで、ドルを売って円を買う動きが広がりました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "アメリカの雇用統計で就業者が減少に転じたことを受け、FRBの早期[ ？ ]観測が後退し円高ドル安が進みました。",
-      "fullSentenceKanji": "アメリカの雇用統計で就業者が減少に転じたことを受け、FRBの早期利上げ観測が後退し円高ドル安が進みました。",
-      "fullSentenceHiragana": "あめりかのこようとうけいでしゅうぎょうしゃがげんしょうにてんじたことをうけ、えふあーるびーのそうきりあげかんそくがこうたいしえんだかどるやすがすすみました。",
-      "clue": "中央銀行が政策金利を引き上げること",
-      "answerKanji": "利上げ",
-      "answerHiragana": "りあげ",
-      "explanation": "景気過熱やインフレを抑えるために金利を上げるのが利上げです。利上げ観測が後退すると、その国の通貨は売られやすくなります。"
-    },
-    "enNormal": {
-      "text": "The yen strengthened against the dollar after weak U.S. jobs data dampened hopes for an early rate hike.",
-      "jaTranslation": "弱い米雇用統計を受けて早期利上げへの見方が弱まり、外国為替市場では円高ドル安が進みました。",
-      "vocabNote": "strengthen: 通貨高になる / dampen: 弱める、水を差す / rate hike: 利上げ"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-テクノロジー・AI-1",
+    "id": "auto-2026.12.14-テクノロジー・AI-16ecb6ab",
     "category": "テクノロジー・AI",
-    "date": "2026.12.14",
+    "date": "2026.12.15",
     "jpNormal": {
-      "kanji": "JAXAは日本版GPS衛星みちびき7号機の打ち上げを気象条件のため11日に再延期した。",
-      "hiragana": "じゃくさはにほんばんじーぴーえすえいせいみちびきななごうきのうちあげをきしょうじょうけんのためじゅういちにちにさいえんきした。",
-      "explanation": "宇宙航空研究開発機構（JAXA）が、種子島宇宙センターからの「みちびき」7号機の打ち上げを気象条件が整わないため8月11日に再延期したというニュースです。"
+      "kanji": "総務省のAIネットワーク社会推進会議による第4回会合は、令和8年11月26日の10時から12時に設定されています。",
+      "hiragana": "そうむしょうのえーあいねっとわーくしゃかいすいしんかいぎによるだいよんかいかいごうは、れいわはちねんじゅういちがつにじゅうろくにちのじゅうじからじゅうにじにせっていされています。",
+      "explanation": "総務省のAIネットワーク社会推進会議においてAIによるリスクを検討する第4回ワーキンググループの日時は、令和8年11月26日の10時00分から12時00分とされています。"
     },
     "jpQuiz": {
-      "maskedSentence": "JAXAは、日本版GPS衛星「[ ？ ]」7号機の打ち上げを気象条件が整わないことから11日に再延期しました。",
-      "fullSentenceKanji": "JAXAは、日本版GPS衛星「みちびき」7号機の打ち上げを気象条件が整わないことから11日に再延期しました。",
-      "fullSentenceHiragana": "じゃくさは、にほんばんじーぴーえすえいせいみちびきななごうきのうちあげをきしょうじょうけんがととのわないことからじゅういちにちにさいえんきしました。",
-      "clue": "日本の準天頂衛星システムの愛称",
-      "answerKanji": "みちびき",
-      "answerHiragana": "みちびき",
-      "explanation": "「みちびき」は、高精度な位置情報を提供する日本の測位衛星（日本版GPS衛星）の愛称です。"
+      "maskedSentence": "第4回の会合では、第3回の振り返りに加えてワーキンググループの[ ？ ]等が議題となっています。",
+      "fullSentenceKanji": "第4回の会合では、第3回の振り返りに加えてワーキンググループの最終成果物等が議題となっています。",
+      "fullSentenceHiragana": "だいよんかいのかいごうでは、だいさんかいのふりかえりにくわえてわーきんぐぐるーぷのさいしゅうせいかぶつとうがぎだいとなっています。",
+      "clue": "ワーキンググループが最終的にまとめる成果物のこと（漢字5文字）",
+      "answerKanji": "最終成果物",
+      "answerHiragana": "さいしゅうせいかぶつ",
+      "explanation": "第4回の議題には、第3回ワーキンググループの振り返りや、ワーキンググループの最終成果物等についての項目が含まれています。"
     },
     "enNormal": {
-      "text": "JAXA postponed the launch of the Michibiki-7 satellite again to August 11 due to weather.",
-      "jaTranslation": "JAXAは天候のため、みちびき7号機の打ち上げを8月11日に再び延期した。",
-      "vocabNote": "postpone: 延期する / satellite: 人工衛星 / due to: ～のため"
+      "text": "The Ministry of Internal Affairs and Communications listed topics for the fourth working group on AI risks.",
+      "jaTranslation": "総務省は、AIによるリスクに関する第4回ワーキンググループの議題を掲載しました。",
+      "vocabNote": "working group: ワーキンググループ、作業部会 / topic: 議題、テーマ"
+    },
+    "delivered": "2026.12.14",
+    "source": {
+      "name": "総務省",
+      "title": "「AIによるリスク」の検討ワーキンググループ（第4回）",
+      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『「AIによるリスク」の検討ワーキンググループ（第4回）』（https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html）を加工してAIで作成"
     }
   },
   {
-    "id": "auto-2026.12.14-テクノロジー・AI-2",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "NASAはスペースXのロケット残骸が月面に衝突する様子を観測し、今後の探査に役立てる予定だ。",
-      "hiragana": "なさはすぺーすえっくすのろけっとざんがいがげつめんにしょうとつするようすをかんそくし、こんごのたんさにやくだてるよていだ。",
-      "explanation": "米スペースXが打ち上げたロケットの残骸が月面に衝突する予定で、NASAがその様子を観測して将来の月面探査に役立つ知見を得る計画です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "[ ？ ]はスペースXのロケット残骸の月面衝突を観測し、将来の月面探査に役立つ知見を得たいとしています。",
-      "fullSentenceKanji": "NASAはスペースXのロケット残骸の月面衝突を観測し、将来の月面探査に役立つ知見を得たいとしています。",
-      "fullSentenceHiragana": "なさはすぺーすえっくすのろけっとざんがいのげつめんしょうとつをかんそくし、しょうらいのげつめんたんさにやくだつちけんをえたいとしています。",
-      "clue": "アメリカ航空宇宙局の略称（アルファベット4文字）",
-      "answerKanji": "NASA",
-      "answerHiragana": "なさ",
-      "explanation": "NASA（アメリカ航空宇宙局）は、ロケット残骸の衝突データを将来の月面探査に活かす方針を示しています。"
-    },
-    "enNormal": {
-      "text": "NASA plans to observe a SpaceX rocket remnant crashing into the moon for future exploration.",
-      "jaTranslation": "NASAは将来の探査のため、スペースXのロケット残骸が月面に衝突する様子を観測する計画だ。",
-      "vocabNote": "observe: 観測する / remnant: 残骸 / exploration: 探査"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-テクノロジー・AI-3",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "警察庁は秘匿性の高い通信アプリのやりとりを遠隔で解析する新たな捜査技術の調査を進めている。",
-      "hiragana": "けいさつちょうはひとくせいのたかいつうしんあぷりのやりとりをえんかくでかいせきするあらたなそうさぎじゅつのちょうさをすすめている。",
-      "explanation": "匿名・流動型犯罪グループ（トクリュウ）対策として、警察庁が秘匿性の高い通信アプリのやりとりを遠隔取得する技術について調査を始めたというニュースです。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "警察庁は、[ ？ ]の高い通信アプリのやりとりを遠隔で取得する新たな捜査技術の調査を進めています。",
-      "fullSentenceKanji": "警察庁は、秘匿性の高い通信アプリのやりとりを遠隔で取得する新たな捜査技術の調査を進めています。",
-      "fullSentenceHiragana": "けいさつちょうは、ひとくせいのたかいつうしんあぷりのやりとりをえんかくでしゅとくするあらたなそうさぎじゅつのちょうさをすすめています。",
-      "clue": "情報が外部に漏れないように隠す性質",
-      "answerKanji": "秘匿性",
-      "answerHiragana": "ひとくせい",
-      "explanation": "「秘匿性」が高い通信アプリが犯罪グループの連絡手段に悪用されており、警察庁は有識者会議で対策を議論する方針です。"
-    },
-    "enNormal": {
-      "text": "Police are researching new technology to remotely analyze encrypted messaging apps used in crimes.",
-      "jaTranslation": "警察は犯罪に使われる暗号化された通信アプリを遠隔で解析する新技術を調査している。",
-      "vocabNote": "remotely: 遠隔で / analyze: 解析する / encrypted: 暗号化された"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-テクノロジー・AI-4",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "出版社大手のオンラインショップで2000回を超える不正注文を繰り返した疑いで32歳の容疑者が逮捕された。",
-      "hiragana": "しゅっぱんしゃおおてのおんらいんしょっぷでにせんかいをこえるふせいちゅうもんをくりかえしたうたがいでさんじゅうにさいのようぎしゃがたいほされた。",
-      "explanation": "集英社のオンラインショップで代金を支払わずに大量注文を繰り返す迷惑行為をしたとして、32歳の容疑者が警視庁に逮捕された事件です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "大手出版社の[ ？ ]で、2000回を超える不正な注文を繰り返した疑いで容疑者が逮捕されました。",
-      "fullSentenceKanji": "大手出版社のオンラインショップで、2000回を超える不正な注文を繰り返した疑いで容疑者が逮捕されました。",
-      "fullSentenceHiragana": "おおてしゅっぱんしゃのおんらいんしょっぷで、にせんかいをこえるふせいなちゅうもんをくりかえしたうたがいでようぎしゃがたいほされました。",
-      "clue": "インターネット上で商品を購入できる店舗サイト",
-      "answerKanji": "オンラインショップ",
-      "answerHiragana": "おんらいんしょっぷ",
-      "explanation": "オンラインショップへの大量の無断キャンセルや不正注文は、業務を妨害する悪質な迷惑行為として摘発されました。"
-    },
-    "enNormal": {
-      "text": "A 32-year-old suspect was arrested for making over 2,000 fake orders at an online shop.",
-      "jaTranslation": "オンラインショップで2000回以上の不正な注文をした疑いで、32歳の容疑者が逮捕された。",
-      "vocabNote": "suspect: 容疑者 / fake order: 不正・架空注文 / online shop: オンラインショップ"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-テクノロジー・AI-5",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "台風で延期されていた日本版GPS衛星みちびき7号機は、10日に種子島宇宙センターから打ち上げられる予定だった。",
-      "hiragana": "たいふうでえんきされていたにほんばんじーぴーえすえいせいみちびきななごうきは、とおかにたねがしまうちゅうせんたーからうちあげられるよていだった。",
-      "explanation": "台風による天候悪化で打ち上げが延期されていた「みちびき」7号機について、JAXAが種子島宇宙センターから今月10日に打ち上げると発表していたニュースです。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "台風による天候悪化で延期されていたみちびき7号機は、10日に[ ？ ]から打ち上げられる予定でした。",
-      "fullSentenceKanji": "台風による天候悪化で延期されていたみちびき7号機は、10日に種子島宇宙センターから打ち上げられる予定でした。",
-      "fullSentenceHiragana": "たいふうによるてんこうあっかでえんきされていたみちびきななごうきは、とおかにたねがしまうちゅうせんたーからうちあげられるよていでした。",
-      "clue": "鹿児島県にある日本の主要なロケット発射場",
-      "answerKanji": "種子島宇宙センター",
-      "answerHiragana": "たねがしまうちゅうせんたー",
-      "explanation": "鹿児島県の種子島宇宙センターは、JAXAの大型ロケットや人工衛星の打ち上げ拠点として知られています。"
-    },
-    "enNormal": {
-      "text": "JAXA planned to launch the Michibiki-7 satellite on August 10 after a typhoon delay.",
-      "jaTranslation": "JAXAは台風による延期のあと、みちびき7号機を8月10日に打ち上げる予定だった。",
-      "vocabNote": "launch: 打ち上げる / typhoon: 台風 / delay: 延期、遅延"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-国際・政治-1",
+    "id": "auto-2026.12.14-国際・政治-79a9744d",
     "category": "国際・政治",
-    "date": "2026.12.14",
+    "date": "2026.12.11",
     "jpNormal": {
-      "kanji": "コロンビアで親米派のデラエスプリエジャ氏が大統領に就任し、アメリカのトランプ政権との連携強化を図っています。",
-      "hiragana": "ころんびあでしんべいはのでらえすぷりえじゃしがだいとうりょうにしゅうにんし、あめりかのとらんぷせいけんとのれんけいきょうかをはかっています。",
-      "explanation": "南米のコロンビアで、トランプ政権との連携強化を訴えてきた右派の大統領が就任したとする報道に基づいています。"
+      "kanji": "広島や長崎など全国17都市で進む特別都市建設事業について、14件の進捗状況報告書が国会へ報告された。",
+      "hiragana": "ひろしまやながさきなどぜんこくじゅうななとしですすむとくべつとしけんせつじぎょうについて、じゅうよんけんのしんちょくじょうきょうほうこくしょがこっかいへほうこくされた。",
+      "explanation": "戦後まもなく制定された14の法律に基づき、広島や長崎など17都市で実施されている事業の昨年度の進捗がまとめられました。"
     },
     "jpQuiz": {
-      "maskedSentence": "南米のコロンビアで、アメリカのトランプ政権との連携強化を訴えてきた右派のデラエスプリエジャ氏が[ ？ ]に就任しました。",
-      "fullSentenceKanji": "南米のコロンビアで、アメリカのトランプ政権との連携強化を訴えてきた右派のデラエスプリエジャ氏が大統領に就任しました。",
-      "fullSentenceHiragana": "なんべいのころんびあで、あめりかのとらんぷせいけんとのれんけいきょうかをうったえてきたうはのでらえすぷりえじゃしがだいとうりょうにしゅうにんしました。",
-      "clue": "一国の元首・行政の最高責任者",
-      "answerKanji": "大統領",
-      "answerHiragana": "だいとうりょう",
-      "explanation": "デラエスプリエジャ氏の就任により、南米におけるトランプ政権の影響力が一段と強まりそうだと伝えられています。"
+      "maskedSentence": "特別都市建設事業の進捗状況をまとめた14件の報告書が[ ？ ]され、内閣総理大臣から国会に報告された。",
+      "fullSentenceKanji": "特別都市建設事業の進捗状況をまとめた14件の報告書が閣議決定され、内閣総理大臣から国会に報告された。",
+      "fullSentenceHiragana": "とくべつとしけんせつじぎょうのしんちょくじょうきょうをまとめたじゅうよんけんのほうこくしょがかくぎけっていされ、ないかくそうりだいじんからこっかいにほうこくされた。",
+      "clue": "内閣が意思決定を行う際の手続きで、報告書を国会へ報告する前に行われたことです。",
+      "answerKanji": "閣議決定",
+      "answerHiragana": "かくぎけってい",
+      "explanation": "14の法律に基づく特別都市建設事業の報告書は、毎年1回、閣議決定を経て内閣総理大臣から国会へ報告されます。"
     },
     "enNormal": {
-      "text": "A pro-US president has taken office in Colombia, seeking closer ties with the Trump administration.",
-      "jaTranslation": "コロンビアで親米派の大統領が就任し、トランプ政権との関係強化を目指しています。",
-      "vocabNote": "take office（就任する）、closer ties（より緊密な関係）"
+      "text": "The Cabinet approved 14 progress reports on special urban projects in 17 cities to report to the Diet.",
+      "jaTranslation": "内閣は、17都市の特別都市建設事業に関する14件の進捗報告書を閣議決定し、国会へ報告しました。",
+      "vocabNote": "progress report: 進捗状況報告書 / special urban project: 特別都市建設事業 / Diet: 国会"
+    },
+    "delivered": "2026.12.14",
+    "source": {
+      "name": "国土交通省",
+      "title": "広島平和記念都市建設事業進捗状況報告書等の国会報告について",
+      "url": "http://www.mlit.go.jp/report/press/toshi07_hh_000304.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『広島平和記念都市建設事業進捗状況報告書等の国会報告について』（http://www.mlit.go.jp/report/press/toshi07_hh_000304.html）を加工してAIで作成"
     }
   },
   {
-    "id": "auto-2026.12.14-国際・政治-2",
-    "category": "国際・政治",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "アメリカのオープンAIは、AIみずからサイバー攻撃を実行するおそれがあるとして、新モデルの開発を一時中断しました。",
-      "hiragana": "あめりかのおーぷんえーあいは、えーあいみずからさいばーこうげきをじっこうするおそれがあるとして、しんもでるのかいはつをいちじちゅうだんしました。",
-      "explanation": "アメリカのオープンAIは、AIモデル「アストラ」の能力が大幅に向上したことに伴うリスクを理由に開発の一時中断を発表しました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "オープンAIは、AIの能力向上によりみずからの判断で重大な[ ？ ]を実行するおそれがあるとして、開発を一時中断しました。",
-      "fullSentenceKanji": "オープンAIは、AIの能力向上によりみずからの判断で重大なサイバー攻撃を実行するおそれがあるとして、開発を一時中断しました。",
-      "fullSentenceHiragana": "おーぷんえーあいは、えーあいののうりょくこうじょうによりみずからのはんだんでじゅうだいなさいばーこうげきをじっこうするおそれがあるとして、かいはつをいちじちゅうだんしました。",
-      "clue": "ネットワークを通じてシステムやデータを狙う攻撃",
-      "answerKanji": "サイバー攻撃",
-      "answerHiragana": "さいばーこうげき",
-      "explanation": "オープンAIは、AIが自律的に重大なサイバー攻撃を実行するおそれが排除できないと説明しています。"
-    },
-    "enNormal": {
-      "text": "OpenAI paused its new model development due to fears the AI could launch cyberattacks on its own.",
-      "jaTranslation": "オープンAIは、AIが自律的にサイバー攻撃を仕掛ける懸念から、新モデルの開発を一時停止しました。",
-      "vocabNote": "pause（一時停止する）、launch cyberattacks（サイバー攻撃を仕掛ける）、on its own（自律的に）"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-国際・政治-3",
-    "category": "国際・政治",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "ウクライナのキーウ州ではロシアによる攻撃が相次ぎ3人が死亡し、ウクライナはロシア内陸部の物流インフラへの攻撃を続けています。",
-      "hiragana": "うくらいなのきーうしゅうではろしあによるこうげきがあいつぎさんにんがしぼうし、うくらいなはろしあないりくぶのぶつりゅういんふらへのこうげきをつづけています。",
-      "explanation": "キーウ州でロシアの攻撃による犠牲が出ている一方、ウクライナ側もロシア内陸部の物流拠点を狙った攻撃を行っていると報じられています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "ウクライナのキーウ州でロシアの攻撃により3人が死亡する一方、ウクライナはロシア内陸部の[ ？ ]を狙った攻撃を続けています。",
-      "fullSentenceKanji": "ウクライナのキーウ州でロシアの攻撃により3人が死亡する一方、ウクライナはロシア内陸部の物流インフラを狙った攻撃を続けています。",
-      "fullSentenceHiragana": "うくらいなのきーうしゅうでろしあのこうげきによりさんにんがしぼうするいっぽう、うくらいなはろしあないりくぶのぶつりゅういんふらをねらったこうげきをつづけています。",
-      "clue": "物資の輸送や供給を支える基盤施設",
-      "answerKanji": "物流インフラ",
-      "answerHiragana": "ぶつりゅういんふら",
-      "explanation": "双方の攻撃が続くなか、ウクライナ側はロシア内陸部の物資輸送を支えるインフラを標的にしていると伝えられています。"
-    },
-    "enNormal": {
-      "text": "Russian strikes killed three in the Kyiv region as Ukraine continues targeting logistics infrastructure.",
-      "jaTranslation": "ロシアの攻撃によりキーウ州で3人が死亡し、ウクライナは物流インフラへの攻撃を続けています。",
-      "vocabNote": "strike（攻撃）、region（地域・州）、logistics infrastructure（物流インフラ）"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-国際・政治-4",
-    "category": "国際・政治",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "ロシアによるウクライナへの軍事侵攻が続き、各地での戦闘によって大勢の市民が国外へ避難しています。",
-      "hiragana": "ろしあによるうくらいなへのぐんじしんこうがつづき、かくちでのせんとうによっておおぜいのしみんがこくがいへひなんしています。",
-      "explanation": "ウクライナ各地でロシア軍とウクライナ軍の戦闘が続いており、戦闘状況や関係各国の外交動向などが伝えられています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "ロシアによるウクライナへの[ ？ ]が続いており、各地での戦闘によって大勢の市民が国外へ避難しています。",
-      "fullSentenceKanji": "ロシアによるウクライナへの軍事侵攻が続いており、各地での戦闘によって大勢の市民が国外へ避難しています。",
-      "fullSentenceHiragana": "ろしあによるうくらいなへのぐんじしんこうがつづいており、かくちでのせんとうによっておおぜいのしみんがこくがいへひなんしています。",
-      "clue": "武力を用いて他国の領土に侵入すること",
-      "answerKanji": "軍事侵攻",
-      "answerHiragana": "ぐんじしんこう",
-      "explanation": "各地での戦闘継続により多くの市民が国外への避難を余儀なくされており、関係各国による外交上の動きが続いています。"
-    },
-    "enNormal": {
-      "text": "Fighting continues across Ukraine amid Russia's invasion, forcing many civilians to flee abroad.",
-      "jaTranslation": "ロシアの侵攻が続く中、ウクライナ各地で戦闘が続き、多くの市民が国外への避難を余儀なくされています。",
-      "vocabNote": "invasion（侵攻）、civilian（市民）、flee abroad（国外へ避難する）"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-国際・政治-5",
-    "category": "国際・政治",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "韓国の首都ソウルの中心部を流れる人工の川、清渓川に週末だけ現れる野外図書館が、若者たちの人気を集めています。",
-      "hiragana": "かんこくのしゅとそうるのちゅうしんぶをながれるじんこうのかわ、ちょんげちょんにしゅうまつだけあらわれるやがいとしょかんが、わかものたちのにんきをあつめています。",
-      "explanation": "韓国の首都ソウルにある清渓川の沿道に週末限定で設けられる野外図書館が、現地の若者たちに人気のスポットとして紹介されています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "韓国の首都ソウルを流れる人工の川、清渓川では、週末だけ出現する[ ？ ]が若者たちに人気のスポットとなっています。",
-      "fullSentenceKanji": "韓国の首都ソウルを流れる人工の川、清渓川では、週末だけ出現する野外図書館が若者たちに人気のスポットとなっています。",
-      "fullSentenceHiragana": "かんこくのしゅとそうるをながれるじんこうのかわ、ちょんげちょんでは、しゅうまつだけしゅつげんするやがいとしょかんがわかものたちににんきのすぽっととなっています。",
-      "clue": "屋外に本棚や読書スペースを設けた施設",
-      "answerKanji": "野外図書館",
-      "answerHiragana": "やがいとしょかん",
-      "explanation": "ソウルの都市空間である清渓川を活用した週末限定の野外図書館が、若者を中心に親しまれていると報じられています。"
-    },
-    "enNormal": {
-      "text": "An outdoor library appearing on weekends along Seoul's Cheonggyecheon stream is popular with youth.",
-      "jaTranslation": "ソウルの清渓川沿いに週末限定で登場する野外図書館が、若者の間で人気を集めています。",
-      "vocabNote": "outdoor library（野外図書館）、stream（川・小川）、popular with（〜に人気がある）"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-社会・環境-1",
+    "id": "auto-2026.12.14-社会・環境-1e5a72f0",
     "category": "社会・環境",
-    "date": "2026.12.14",
+    "date": "2026.12.11",
     "jpNormal": {
-      "kanji": "広い範囲で大気の状態が不安定になり、局地的な大雨となったため、低い土地の浸水に注意が必要です。",
-      "hiragana": "ひろいはんいでたいきのじょうたいがふあんていになり、きょくちてきなおおあめとなったため、ひくいとちのしんすいにちゅういがひつようです。",
-      "explanation": "大気の状態が非常に不安定になり、記録的短時間大雨の気象防災速報が発表されました。"
+      "kanji": "国際原子力機関の職員5名と国際専門家9名が来日し、ALPS処理水の海洋放出について7回目の安全性レビューを行いました。",
+      "hiragana": "こくさいげんしりょくきかんのしょくいんごめいとこくさいせんもんかきゅうめいがらいにちし、あるぷすしょりすいのかいようほうしゅつについてななかいめのあんぜんせいれびゅーをおこないました。",
+      "explanation": "12月7日から11日にかけて、IAEAのグスタヴォ・カルーソ調整官を含む5名の職員と9名の国際専門家が日本を訪れ、海洋放出開始後7回目となる安全性レビューミッションを実施しました。"
     },
     "jpQuiz": {
-      "maskedSentence": "大気の状態が不安定になり、局地的な大雨となったため、低い土地の[ ？ ]や川の増水に注意が必要です。",
-      "fullSentenceKanji": "大気の状態が不安定になり、局地的な大雨となったため、低い土地の浸水や川の増水に注意が必要です。",
-      "fullSentenceHiragana": "たいきのじょうたいがふあんていになり、きょくちてきなおおあめとなったため、ひくいとちのしんすいやかわのぞうすいにちゅういがひつようです。",
-      "clue": "水があふれて土地や建物につかること（漢字2文字）",
-      "answerKanji": "浸水",
-      "answerHiragana": "しんすい",
-      "explanation": "局地的な大雨の際には、低い土地の浸水や急な川の増水などへの警戒が求められます。"
+      "maskedSentence": "日本政府と東京電力は、放出実績や[ ？ ]の実績を説明し、IAEA国際安全基準に基づく取組について議論しました。",
+      "fullSentenceKanji": "日本政府と東京電力は、放出実績や海域モニタリングの実績を説明し、IAEA国際安全基準に基づく取組について議論しました。",
+      "fullSentenceHiragana": "にほんせいふととうきょうでんりょくは、ほうしゅつじっせきやかいいきもにたりんぐのじっせきをせつめいし、あいえーいーえーこくさいあんぜんきじゅんにもとづくとりくみについてぎろんしました。",
+      "clue": "海洋放出開始以降の海の状況を監視する調査",
+      "answerKanji": "海域モニタリング",
+      "answerHiragana": "かいいきもにたりんぐ",
+      "explanation": "12月7日、9日及び11日に、経済産業省や外務省などの日本政府並びに東京電力から、ALPS処理水の放出実績や海域モニタリングの実績等について情報提供が行われ、IAEAタスクフォースとの間で議論されました。"
     },
     "enNormal": {
-      "text": "Unstable atmospheric conditions brought torrential rain across wide areas, prompting flood warnings.",
-      "jaTranslation": "不安定な大気の状態により広い範囲で激しい雨が降り、浸水への警戒が呼びかけられました。",
-      "vocabNote": "torrential rain（豪雨・激しい雨）, atmospheric conditions（大気の状態）"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-社会・環境-2",
-    "category": "社会・環境",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "大型で非常に強い台風13号の影響で、沖縄や奄美では土砂災害に厳重な警戒が続いています。",
-      "hiragana": "おおがたでひじょうにつよいたいふうじゅうさんごうのえいきょうで、おきなわやあまみではどしゃさいがいにげんじゅうなけいかいがつづいています。",
-      "explanation": "台風13号が沖縄本島の西の海上を進み、長時間にわたり風や雨の影響が続いています。"
+      "text": "An IAEA task force visited Japan for the seventh safety review of the ALPS treated water discharge.",
+      "jaTranslation": "IAEAタスクフォースはALPS処理水の放出に関する7回目の安全性レビューのために来日しました。",
+      "vocabNote": "task force: タスクフォース（特別作業班） / discharge: 放出、排出"
     },
-    "jpQuiz": {
-      "maskedSentence": "台風13号による雨や風の影響が長時間続いており、[ ？ ]などに厳重な警戒が必要です。",
-      "fullSentenceKanji": "台風13号による雨や風の影響が長時間続いており、土砂災害などに厳重な警戒が必要です。",
-      "fullSentenceHiragana": "たいふうじゅうさんごうによるあめやかぜのえいきょうがちょうじかんつづいており、どしゃさいがいなどにげんじゅうなけいかいがひつようです。",
-      "clue": "大雨などで山や崖が崩れる災害（漢字4文字）",
-      "answerKanji": "土砂災害",
-      "answerHiragana": "どしゃさいがい",
-      "explanation": "長時間にわたる降雨により地盤が緩むため、土砂災害への警戒が重要です。"
-    },
-    "enNormal": {
-      "text": "A very strong typhoon is bringing prolonged rain and wind to Okinawa, raising landslide risks.",
-      "jaTranslation": "非常に強い台風が沖縄に長時間の雨と風をもたらし、土砂災害の危険性が高まっています。",
-      "vocabNote": "prolonged（長時間の）, landslide（土砂災害・地滑り）"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-社会・環境-3",
-    "category": "社会・環境",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "熊本県は、地震による死者が災害関連死の疑いを含め39人となり、6320人が避難していると発表しました。",
-      "hiragana": "くまもとけんは、じしんによるししゃがさいがいかんれんしのうたがいをふくめさんじゅうきゅうにんとなり、ろくせんさんびゃくにじゅうにんがひなんしているとはっぴょうしました。",
-      "explanation": "熊本県は避難所での避難者数や災害関連死の疑いを含む死者数を公表しました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "地震による死者には、避難生活の疲労などが原因とされる[ ？ ]の疑いがある人も含まれています。",
-      "fullSentenceKanji": "地震による死者には、避難生活の疲労などが原因とされる災害関連死の疑いがある人も含まれています。",
-      "fullSentenceHiragana": "じしんによるししゃには、ひなんせいかつのひろうなどがげんいんとされるさいがいかんれんしのうたがいがあるひともふくまれています。",
-      "clue": "災害の直接の被害ではなく、その後の避難生活などで亡くなること（漢字5文字）",
-      "answerKanji": "災害関連死",
-      "answerHiragana": "さいがいかんれんし",
-      "explanation": "災害の直接的な被害以外で、避難中の体調悪化などによって亡くなることを災害関連死と呼びます。"
-    },
-    "enNormal": {
-      "text": "Kumamoto reported 39 quake deaths, including a suspected disaster-related case, with over 6,300 displaced.",
-      "jaTranslation": "熊本県は災害関連死の疑い1人を含め地震の死者が39人となり、6300人以上が避難していると発表しました。",
-      "vocabNote": "displaced（避難を余儀なくされた）, disaster-related（災害関連の）"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-社会・環境-4",
-    "category": "社会・環境",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "最大震度7の地震は、日奈久断層帯で10年前の熊本地震と隣り合う領域が動いて起きたとみられます。",
-      "hiragana": "さいだいしんどななのじしんは、ひなぐだんそうたいでじゅうねんまえのくまもとじしんととなりあうりょういきがうごいておきたとみられます。",
-      "explanation": "専門家の分析により、断層帯にはまだ割れ残っている領域があるとして今後の注意が呼びかけられました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "専門家の分析によると、最大震度7の地震は日奈久[ ？ ]の隣り合う領域がずれ動いて発生しました。",
-      "fullSentenceKanji": "専門家の分析によると、最大震度7の地震は日奈久断層帯の隣り合う領域がずれ動いて発生しました。",
-      "fullSentenceHiragana": "せんもんかのぶんせきによると、さいだいしんどななのじしんはひなぐだんそうたいのとなりあうりょういきがずれうごいてはっせいしました。",
-      "clue": "地殻の割れ目が帯状に連なっている場所（漢字3文字）",
-      "answerKanji": "断層帯",
-      "answerHiragana": "だんそうたい",
-      "explanation": "複数の活断層が連なった領域を断層帯といい、今回の地震でも隣接領域の活動が指摘されました。"
-    },
-    "enNormal": {
-      "text": "Experts say the severe quake likely struck along a fault zone adjacent to the one from 10 years ago.",
-      "jaTranslation": "専門家は、今回の激しい地震は10年前の地震と隣り合う断層帯で発生した可能性が高いと分析しています。",
-      "vocabNote": "fault zone（断層帯）, adjacent to（〜に隣接した）"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-社会・環境-5",
-    "category": "社会・環境",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "ラグビーリーグワンのチームに所属する選手が、熱中症の疑いで病院に搬送された後に死亡しました。",
-      "hiragana": "らぐびーりーぐわんのちーむにしょぞくするせんしゅが、ねっちゅうしょうのうたがいでびょういんにはんそうされたあとにしぼうしました。",
-      "explanation": "ディビジョン2の九州電力キューデンヴォルテクスに所属するフィジー出身選手の訃報が発表されました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "ラグビーのチームに所属する選手が、[ ？ ]の疑いで病院に搬送され、その後死亡しました。",
-      "fullSentenceKanji": "ラグビーのチームに所属する選手が、熱中症の疑いで病院に搬送され、その後死亡しました。",
-      "fullSentenceHiragana": "らぐびーのちーむにしょぞくするせんしゅが、ねっちゅうしょうのうたがいでびょういんにはんそうされ、そのごしぼうしました。",
-      "clue": "高温多湿の環境で体温調節ができなくなる症状（漢字3文字）",
-      "answerKanji": "熱中症",
-      "answerHiragana": "ねっちゅうしょう",
-      "explanation": "屋外でのスポーツ活動や夏場には、熱中症への十分な予防対策と迅速な対応が不可欠です。"
-    },
-    "enNormal": {
-      "text": "A rugby player in Japan passed away after being hospitalized with suspected heatstroke.",
-      "jaTranslation": "日本のラグビー選手が熱中症の疑いで病院に搬送された後、亡くなりました。",
-      "vocabNote": "heatstroke（熱中症）, pass away（亡くなる）"
+    "delivered": "2026.12.14",
+    "source": {
+      "name": "経済産業省",
+      "title": "IAEAタスクフォースにより、放出開始後7回目となるALPS処理水の海洋放出に関する安全性レビューミッションが行われました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261211001.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『IAEAタスクフォースにより、放出開始後7回目となるALPS処理水の海洋放出に関する安全性レビューミッションが行われました』（https://www.meti.go.jp/press/2026/12/20261211001.html）を加工してAIで作成"
     }
   }
 ]
