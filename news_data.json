@@ -4,23 +4,23 @@
     "category": "経済・ビジネス",
     "date": "2026.12.14",
     "jpNormal": {
-      "kanji": "オープンAIが新型AIの開発一時中断を発表した。サイバー攻撃のおそれが理由だ。",
-      "hiragana": "おーぷんえいいがしんがたえいいのかいはついちじちゅうだんをはっぴょうした。さいばーこうげきのおそれがりゆうだ。",
-      "explanation": "生成AIの能力向上に伴い、自律的なサイバー攻撃への懸念から開発が一時中断されました。"
+      "kanji": "オープンAIはAIモデルアストラの開発一時中断を発表した。",
+      "hiragana": "おーぷんえいはあいもでるあすとらのかいはついちじちゅうだんをはぴょうした。",
+      "explanation": "オープンAIはみずからの判断でサイバー攻撃を実行するおそれがあるとして開発を中断しました。"
     },
     "jpQuiz": {
-      "maskedSentence": "生成AIチャットジーピーティーの開発を手がけるアメリカの企業は[ ？ ]である。",
-      "fullSentenceKanji": "生成AIチャットジーピーティーの開発を手がけるアメリカの企業はオープンAIである。",
-      "fullSentenceHiragana": "せいせいえいいーちゃっとじーぴーてぃーのかいはつを手がけるあめりかのきぎょうはおーぷんえいいである。",
-      "clue": "ヒント：対話型AIの開発で世界をリードする米国企業（カタカナと英語）。",
-      "answerKanji": "オープンAI",
-      "answerHiragana": "おーぷんえいい",
-      "explanation": "オープンAIはChatGPTの開発などで知られる代表的な人工知能研究企業です。"
+      "maskedSentence": "生成エーアイの開発を手がけるアメリカのオープンAIは新型モデルの開発の一時中断を[ ？ ]に発表した。",
+      "fullSentenceKanji": "生成AIの開発を手がけるアメリカのオープンAIは新型モデルの開発の一時中断を7日に発表した。",
+      "fullSentenceHiragana": "せいせいえいいあいのかいはつを手がけるあめりかのあーぷんえいはしんがたもでるのかいはつのいちじちゅうだんをなのかにはっぴょうした。",
+      "clue": "ヒント：開発一時中断が発表された日付（漢字1文字）。",
+      "answerKanji": "7日",
+      "answerHiragana": "なのか",
+      "explanation": "オープンAIは安全性の懸念からアストラの開発を一時中断すると公表しました。"
     },
     "enNormal": {
-      "text": "OpenAI announced a temporary suspension of its new model due to safety concerns.",
-      "jaTranslation": "オープンAIは安全性の懸念から、新型モデルの開発一時中断を発表した。",
-      "vocabNote": "temporary suspension = 一時中断 / safety concern = 安全上の懸念"
+      "text": "OpenAI announced a temporary halt to the development of its new model due to safety concerns.",
+      "jaTranslation": "オープンAIは安全性への懸念から、新しいモデルの開発の一時中断を発表した。",
+      "vocabNote": "temporary halt = 一時中断 / safety concerns = 安全性の懸念"
     }
   },
   {
@@ -28,95 +28,455 @@
     "category": "経済・ビジネス",
     "date": "2026.12.14",
     "jpNormal": {
-      "kanji": "政府は著名人の写真を使ったなりすまし広告詐欺への対策強化を要請した。",
-      "hiragana": "せいふはちょめいじんの写真をつかったなりすましこうこくさぎへのたいさくきょうかをようせいした。",
-      "explanation": "SNS上での詐欺被害を防ぐため、本人確認などの対策強化が求められています。"
+      "kanji": "政府は有名人の写真を使ったなりすまし広告の対策強化を要請した。",
+      "hiragana": "せいふはゆうめいじのしゃしんをつかったなりすましこうこくのたいさくきょうかをようせいした。",
+      "explanation": "SNS上での詐欺被害を防ぐため、広告主の本人確認などの強化が求められています。"
     },
     "jpQuiz": {
-      "maskedSentence": "有名人の写真などを無断で使った悪質な[ ？ ]による被害が相次いでいる。",
-      "fullSentenceKanji": "有名人の写真などを無断で使った悪質ななりすまし広告による被害が相次いでいる。",
-      "fullSentenceHiragana": "ゆうめいじんのしゃしんなどをむだんでつかったあくしつななりすましこうこくによるひがいがあいついでおる。",
-      "clue": "ヒント：実在の人物のふりをして金銭をだまし取る広告（ひらがな6文字）。",
-      "answerKanji": "なりすまし広告",
-      "answerHiragana": "なりすましこうこく",
-      "explanation": "SNSでの著名人偽装広告が社会問題化し、プラットフォーム事業者の責任が問われています。"
+      "maskedSentence": "政府はエスのエヌエスの運営事業者に対して[ ？ ]の本人確認といった対策強化を要請した。",
+      "fullSentenceKanji": "政府はSNSの運営事業者に対して広告主の本人確認といった対策強化を要請した。",
+      "fullSentenceHiragana": "せいふはえすえぬえすのうんえいじぎしゃにたいしてこうこくぬしのほんにんかくにんといったたいさくきょうかをようせいした。",
+      "clue": "ヒント：SNS上で無断使用や詐欺が問題となっている主体のこと（漢字3文字）。",
+      "answerKanji": "広告主",
+      "answerHiragana": "こうこくぬし",
+      "explanation": "著名人をかたった詐欺広告対策として、広告主の身元確認の徹底が急務となっています。"
     },
     "enNormal": {
-      "text": "The government urged social media companies to strengthen checks against fake ads.",
-      "jaTranslation": "政府はSNS企業に対し、偽広告に対するチェックを強化するよう要請した。",
-      "vocabNote": "urge = 強く促す / fake ad = 偽広告"
+      "text": "The government urged social media operators to strengthen verification of advertisers.",
+      "jaTranslation": "政府はSNS事業者に対し、広告主の本人確認を強化するよう要請した。",
+      "vocabNote": "urge = 要請する / verification = 確認"
     }
   },
   {
     "id": "auto-2026.12.14-3",
-    "category": "テクノロジー・AI",
+    "category": "経済・ビジネス",
     "date": "2026.12.14",
     "jpNormal": {
-      "kanji": "日本版GPS衛星みちびき七号機の打ち上げが天候不良により延期された。",
-      "hiragana": "にほんばんじーぴーえすえいせいみちびきななごうきのうちあげがてんこうふりょうによりえんきされた。",
-      "explanation": "種子島宇宙センターからの打ち上げは気象条件の悪化により再調整となりました。"
+      "kanji": "千葉県銚子市では輸入サバの価格高騰で水産加工業者の採算が悪化している。",
+      "hiragana": "ちばけんちょうししではゆにゅうさばのかかくこうとうですいさんかこうぎょうしゃのさいさんがあっかしている。",
+      "explanation": "ノルウェー産などの輸入サバの値上がりにより、およそ2割が倒産や廃業状態に追い込まれています。"
     },
     "jpQuiz": {
-      "maskedSentence": "日本版ジーピーエス衛星である[ ？ ]の打ち上げが気象条件で延期された。",
-      "fullSentenceKanji": "日本版ジーピーエス衛星であるみちびきの打ち上げが気象条件で延期された。",
-      "fullSentenceHiragana": "にほんばんじーぴーえすえいせいであるみちびきのうちあげがきしょうじょうけんでえんきされた。",
-      "clue": "ヒント：日本の準天頂衛星システムの愛称（ひらがな4文字）。",
-      "answerKanji": "みちびき",
-      "answerHiragana": "みちびき",
-      "explanation": "みちびきは高精度な位置情報を提供する日本の衛星測位システムです。"
+      "maskedSentence": "千葉県銚子市では原料の高騰により水産加工業者の約2割が[ ？ ]や廃業状態にある。",
+      "fullSentenceKanji": "千葉県銚子市では原料の高騰により水産加工業者の約2割が倒産や廃業状態にある。",
+      "fullSentenceHiragana": "ちばけんちょうししではげんりょうのこうとうによりすいさんかこうぎょうしゃのやくにわりがとうさんやはいぎょうじょうたいにある。",
+      "clue": "ヒント：会社が経営破綻することを表す言葉（漢字2文字）。",
+      "answerKanji": "倒産",
+      "answerHiragana": "とうさん",
+      "explanation": "輸入水産物の高騰が地方の加工業者の経営に深刻な打撃を与えています。"
     },
     "enNormal": {
-      "text": "The launch of Japan's GPS satellite Michibiki was delayed due to bad weather conditions.",
-      "jaTranslation": "悪天候のため、日本のGPS衛星みちびきの打ち上げが延期された。",
-      "vocabNote": "launch = 打ち上げ / delay = 延期する"
+      "text": "Soaring imported mackerel prices have caused financial strain for many seafood processors.",
+      "jaTranslation": "高騰する輸入サバの価格が、多くの水産加工業者に財政的な負担を与えている。",
+      "vocabNote": "soaring = 高騰する / mackerel = サバ"
     }
   },
   {
     "id": "auto-2026.12.14-4",
-    "category": "国際・政治",
+    "category": "経済・ビジネス",
     "date": "2026.12.14",
     "jpNormal": {
-      "kanji": "マリナーズOBのホームラン競争でイチローさんが素晴らしい打撃を披露した。",
-      "hiragana": "まりなーずおーびーのほーむらんきょうそうでいちろーさんがすばらしいだげきをひろうした。",
-      "explanation": "創設五十周年記念のイベントでフェンス越えを連発しファンを魅了しました。"
+      "kanji": "KDDIは楽天への回線提供について過疎地などで継続する方針だ。",
+      "hiragana": "けーでぃーでぃーはらくてんへのかいせんていきょうについてかそちなどでけいぞくするほうしんだ。",
+      "explanation": "全体的なローミング契約は終了しますが、一部エリアでは提供が続けられます。"
     },
     "jpQuiz": {
-      "maskedSentence": "大リーグのマリナーズなどで活躍しアメリカで野球殿堂入りした[ ？ ]さんが参加した。",
-      "fullSentenceKanji": "大リーグのマリナーズなどで活躍しアメリカで野球殿堂入りしたイチローさんが参加した。",
-      "fullSentenceHiragana": "だいりーぐのまりなーずなどでかつやくしあめりかでにやきゅうでんどういりしたいちろーさんがさんかした。",
-      "clue": "ヒント：日米で偉大な足跡を残した伝説的プレイヤーの名前（カタカナ）。",
-      "answerKanji": "イチロー",
-      "answerHiragana": "いちろー",
-      "explanation": "引退後も球団の記念行事等でファンを楽しませるレジェンドとして愛されています。"
+      "maskedSentence": "KDDIが楽天モバイルに回線を貸し出す現在の契約は[ ？ ]月末で終了する。",
+      "fullSentenceKanji": "KDDIが楽天モバイルに回線を貸し出す現在の契約は9月末で終了する。",
+      "fullSentenceHiragana": "けーでぃーでぃーがらくてんもばいるにかいせんをかしだすげんざいのけいやくはくがつまつでしゅうりょうする。",
+      "clue": "ヒント：契約が終了する月（漢字1文字）。",
+      "answerKanji": "9",
+      "answerHiragana": "く",
+      "explanation": "KDDIと楽天モバイルのローミング契約は一部を除き節目を迎えます。"
     },
     "enNormal": {
-      "text": "Ichiro excited many fans by hitting multiple home runs in a special OB event.",
-      "jaTranslation": "イチローは特別なOBイベントで多数のホームランを打ち、多くのファンを熱狂させた。",
-      "vocabNote": "excite = わかせる、興奮させる / home run = ホームラン"
+      "text": "KDDI will end its current nationwide roaming agreement with Rakuten while maintaining regional coverage.",
+      "jaTranslation": "KDDIは楽天との全国的なローミング契約を終了する一方、地域ごとのカバーは維持する。",
+      "vocabNote": "roaming agreement = ローミング契約 / regional coverage = 地域エリア"
     }
   },
   {
     "id": "auto-2026.12.14-5",
+    "category": "経済・ビジネス",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "米国の就業者数が予想を下回り早期の利上げ観測が後退した。",
+      "hiragana": "べいこくのしゅうぎょうしゃすうがよそうをしたまわりそうきのりあげかんそくがこうたいした。",
+      "explanation": "雇用統計の結果を受けて外国為替市場では円高ドル安が進みました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "アメリカの雇用統計の発表を受けて外国為替市場では[ ？ ]が進んだ。",
+      "fullSentenceKanji": "アメリカの雇用統計の発表を受けて外国為替市場では円高ドル安が進んだ。",
+      "fullSentenceHiragana": "あめりかのこようとうけいのhappyouを受けてがいこくかわせしじょうではえんだかどるやすが進んだ。",
+      "clue": "ヒント：米国の利上げ観測後退によって動いた為替のトレンド（漢字4文字）。",
+      "answerKanji": "円高ドル安",
+      "answerHiragana": "えんだかどるやす",
+      "explanation": "雇用の伸び鈍化からFRBの利上げ観測が和らぎ、ドル売り円買いの動きが強まりました。"
+    },
+    "enNormal": {
+      "text": "Weaker US employment data led to a retreat in rate hike expectations and a stronger yen.",
+      "jaTranslation": "米国の軟調な雇用データにより利上げ期待が後退し、円高につながった。",
+      "vocabNote": "employment data = 雇用データ / rate hike = 利上げ"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-6",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "日本版GPS衛星みちびき7号機の打ち上げが気象条件で延期された。",
+      "hiragana": "にほんばんじーぴーえすえいせいみちびきななごうきのうちあげがきしょうじょうけんでえんきされた。",
+      "explanation": "天候不良などの理由により、JAXAは打ち上げ日を再調整しました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "日本版GPS衛星みちびきの7号機は[ ？ ]県の種子島宇宙センターから打ち上げられる。",
+      "fullSentenceKanji": "日本版GPS衛星みちびきの7号機は鹿児島県の種子島宇宙センターから打ち上げられる。",
+      "fullSentenceHiragana": "にほんばんじーぴーえすえいせいみちびきのななごうきはかごしまけんのたねがしまうちゅうせんたーからうちあげられる。",
+      "clue": "ヒント：種子島宇宙センターがある都道府県（漢字3文字）。",
+      "answerKanji": "鹿児島県",
+      "answerHiragana": "かごしまけん",
+      "explanation": "みちびき7号機は日本の高精度な測位を支える重要な衛星です。"
+    },
+    "enNormal": {
+      "text": "The launch of Japan's Michibiki satellite was rescheduled due to unfavorable weather conditions.",
+      "jaTranslation": "悪天候のため、日本の「みちびき」衛星の打ち上げが再調整された。",
+      "vocabNote": "reschedule = 予定を変更する / unfavorable weather = 悪天候"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-7",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "オンラインショップで大量の不正注文を繰り返した男が逮捕された。",
+      "hiragana": "おんらいんしょっぷでたいりょうのふせいちゅうもんをくりかえしたおとこがたいほされた。",
+      "explanation": "品切れ前に購入する行為でストレスを発散していたと供述しています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "出版社大手の集英社が運営する[ ？ ]で大量注文しキャンセルした疑いで男が逮捕された。",
+      "fullSentenceKanji": "出版社大手の集英社が運営するオンラインショップで大量注文しキャンセルした疑いで男が逮捕された。",
+      "fullSentenceHiragana": "しゅっぱんしゃおおてのしゅうえいがうんえいするおんらいんしょっぷでたいりょうちゅうもんしきゃんせるしたうたがいでおとかがたいほされた。",
+      "clue": "ヒント：インターネット上で商品を売買する店舗サービス（カタカナ・英語表現）。",
+      "answerKanji": "オンラインショップ",
+      "answerHiragana": "おんらいんしょっぷ",
+      "explanation": "大量の迷惑注文によって業務を妨害したとして警視庁が逮捕しました。"
+    },
+    "enNormal": {
+      "text": "A man was arrested for making thousands of fraudulent online orders without paying.",
+      "jaTranslation": "何千もの不正なオンライン注文をして代金を支払わなかった男が逮捕された。",
+      "vocabNote": "fraudulent = 不正な / order = 注文"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-8",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "警察庁は匿名流動型犯罪グループ対策として通信アプリの遠隔解析を検討している。",
+      "hiragana": "けいさつちょうはとくめいりゅうどうがたはんざいぐるーぷたいさくとしてつうしんあぷりのえんかくかいせきをけんとうしている。",
+      "explanation": "秘匿性の高いアプリを用いた連絡手段に対抗するため新たな捜査技術の調査が進められています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "匿名・流動型犯罪グループ対策として警察庁は秘匿性の高い通信アプリの[ ？ ]技術を調査している。",
+      "fullSentenceKanji": "匿名・流動型犯罪グループ対策として警察庁は秘匿性の高い通信アプリの遠隔解析技術を調査している。",
+      "fullSentenceHiragana": "とくめいりゅうどうがたはんざいぐるーぷたいさくとしてけいさつちょうはひとくせいのたかつうしんあぷりのえんかくかいせきぎじゅつをちょうさしている。",
+      "clue": "ヒント：離れた場所からアプリのデータを読み解く捜査手法（漢字4文字）。",
+      "answerKanji": "遠隔解析",
+      "answerHiragana": "えんかくかいせき",
+      "explanation": "トクリュウによる凶悪犯罪を防ぐため、警察の捜査手法の高度化が検討されています。"
+    },
+    "enNormal": {
+      "text": "Japanese police are considering remote decryption technologies to crack down on anonymous crime rings.",
+      "jaTranslation": "日本の警察は、匿名犯罪グループを取り締まるために遠隔での暗号解除技術を検討している。",
+      "vocabNote": "remote = 遠隔の / crime ring = 犯罪グループ"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-9",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "厚生労働省の検討会はOTC類似薬の追加負担について中間とりまとめを示した。",
+      "hiragana": "こうせいろうどうしょうのけんとうかいはおーてぃーしーるいじやくのついかふたんについてちゅうかんとりまとめをしめした。",
+      "explanation": "がん患者や入院中の患者などは追加負担の対象外とする方針が示されました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "市販薬と似た効能を持つOTC類似薬の追加負担をめぐり[ ？ ]などの患者は対象外とされる。",
+      "fullSentenceKanji": "市販薬と似た効能を持つOTC類似薬の追加負担をめぐりがんなどの患者は対象外とされる。",
+      "fullSentenceHiragana": "しはんやくにみたきのうをもつおーてぃーしーるいじやくのついかふたんをめぐりがんなどのかんじゃはたいしょうがいとされる。",
+      "clue": "ヒント：医療費負担の議論で例外とされた主な病気（漢字1文字）。",
+      "answerKanji": "がん",
+      "answerHiragana": "がん",
+      "explanation": "医療保険財政の改善と患者の負担軽減のバランスを図る議論が進められています。"
+    },
+    "enNormal": {
+      "text": "A health ministry panel proposed exempting cancer patients from extra charges on everyday-equivalent medicines.",
+      "jaTranslation": "厚生労働省の検討会は、日常薬と同等の医薬品への追加負担からがん患者を除外することを提案した。",
+      "vocabNote": "exempt = 免除する / extra charge = 追加料金"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-10",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "将棋の西山朋佳女流三冠が女性初のプロ棋士を目指して白玲戦に臨む。",
+      "hiragana": "しょうぎのにしやまともかじょりゅうさんかんがじょせい初のぷろきしをめざしてはくれいせんにのぞむ。",
+      "explanation": "女性初のプロ棋士誕生がかかるタイトル戦の開幕を前に意気込みを語りました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "将棋の西山朋佳女流三冠が女性初のプロ棋士を目指して挑むタイトル戦は[ ？ ]戦である。",
+      "fullSentenceKanji": "将棋の西山朋佳女流三冠が女性初のプロ棋士を目指して挑むタイトル戦は白玲戦である。",
+      "fullSentenceHiragana": "しょうぎのにしやまともかじょりゅうさんかんがじょせいhatsuのぷろきしをめざしていどむたいとるせんははくれいせんである。",
+      "clue": "ヒント：西山女流三冠が臨む女流タイトル戦の名称（漢字3文字）。",
+      "answerKanji": "白玲戦",
+      "answerHiragana": "はくれいせん",
+      "explanation": "将棋界の歴史的快挙となる女性プロ棋士誕生へ向けた戦いに注目が集まっています。"
+    },
+    "enNormal": {
+      "text": "Tomoka Nishiyama prepares for the Hakurei title match as she aims to become the first female professional shogi player.",
+      "jaTranslation": "西山朋佳は、女性初のプロ将棋棋士を目指し、白玲戦のタイトル戦に向けて準備を進めている。",
+      "vocabNote": "professional = プロの / aim to = 目指す"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-11",
+    "category": "国際・政治",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "イチロー氏がマリナーズOB戦のホームラン競争に参加しファンをわかせた。",
+      "hiragana": "いちろーしがまりなーずおーびーせんのほーむらんきょうそうにかんさんしふぁんをわかせた。",
+      "explanation": "創設50周年を記念したイベントで現役時代をほうふつとさせる打撃を披露しました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "アメリカ大リーグのマリナーズ創設50周年を記念したOB戦の[ ？ ]競争にイチローさんが参加した。",
+      "fullSentenceKanji": "アメリカ大リーグのマリナーズ創設50周年を記念したOB戦のホームラン競争にイチローさんが参加した。",
+      "fullSentenceHiragana": "あめりかだいりーぐのまりなーずそうせつごじっしゅうねんをきねしたおーびーせんのほーむらんきょうそうにいちろーさんがさんかした。",
+      "clue": "ヒント：野球で柵越えの本数を競う競技（カタカナ・英語表現）。",
+      "answerKanji": "ホームラン",
+      "answerHiragana": "ほーむらん",
+      "explanation": "野球殿堂入りを果たしたイチロー氏の華麗なバッティングがファンの大歓声を呼びました。"
+    },
+    "enNormal": {
+      "text": "Ichiro excited fans by participating in a home run derby for the Mariners' 50th anniversary.",
+      "jaTranslation": "イチローはマリナーズの50周年記念ホームランダービーに参加してファンを熱狂させた。",
+      "vocabNote": "home run derby = ホームラン競争 / anniversary = 周年記念"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-12",
+    "category": "国際・政治",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "韓国のサッカー協会が代表戦の審判員に関する報道について謝罪した。",
+      "hiragana": "かんこくのさっかーきょうかいがだいひょうせんのしんぱんいんにかんするほうどうについてしゃざいした。",
+      "explanation": "一連の騒動や組織運営に対する批判が高まっていることを受けて謝罪会見を行いました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "韓国サッカー協会が外国の[ ？ ]に対する不適切な接待報道をめぐり謝罪した。",
+      "fullSentenceKanji": "韓国サッカー協会が外国の審判員に対する不適切な接待報道をめぐり謝罪した。",
+      "fullSentenceHiragana": "かんこくさっかーきょうかいががいこくのしんぱんいんにたいするふてきせつなせったいほうどうをめぐりしゃざいした。",
+      "clue": "ヒント：試合でルール違反がないかジャッジする係（漢字3文字）。",
+      "answerKanji": "審判員",
+      "answerHiragana": "しんぱんいん",
+      "explanation": "サッカー協会のガバナンスや不祥事に対する世論の批判が強まっています。"
+    },
+    "enNormal": {
+      "text": "The South Korean Football Association apologized amid mounting criticism over alleged improper hospitality.",
+      "jaTranslation": "韓国サッカー協会は、不適切な接待疑惑をめぐる批判が高まる中で謝罪した。",
+      "vocabNote": "apologize = 謝罪する / mounting criticism = 高まる批判"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-13",
+    "category": "国際・政治",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "ロシアによるウクライナ侵攻が続き各地で戦闘や避難が余儀なくされている。",
+      "hiragana": "ろしあによるうくらいなしんこうがつづきかくちでせんとうやひなんがよぎなくされている。",
+      "explanation": "民間人の被害や物流インフラへの攻撃など深刻な人道危機が続いています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "ロシア軍によるウクライナへの軍事侵攻をめぐり[ ？ ]州などで被害が相次いでいる。",
+      "fullSentenceKanji": "ロシア軍によるウクライナへの軍事侵攻をめぐりキーウ州などで被害が相次いでいる。",
+      "fullSentenceHiragana": "ろしあぐんによるうくらいなへのぐんじしんこうをめぐりきーうしゅうなどでひがいがあいついでいる。",
+      "clue": "ヒント：ウクライナの首都がある州の名前（カタカナ・英語表現）。",
+      "answerKanji": "キーウ",
+      "answerHiragana": "きーう",
+      "explanation": "ウクライナ各地でインフラを標的にした戦闘や攻撃が絶えない状況です。"
+    },
+    "enNormal": {
+      "text": "The military conflict in Ukraine continues, with ongoing clashes and infrastructure attacks.",
+      "jaTranslation": "ウクライナでの軍事紛争は続いており、戦闘やインフラへの攻撃が起きている。",
+      "vocabNote": "military conflict = 軍事紛争 / infrastructure = インフラ"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-14",
+    "category": "国際・政治",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "北京のレトロ写真館が中国の若者の間で新しいトレンドとして人気を集めている。",
+      "hiragana": "ぺきのれとろしゃしんかんがちゅうごくのわかもののあいだであたらしいとれんどとしてにんきをあつめている。",
+      "explanation": "代の生活を体験できるユニークなコンセプトが若者を引きつけています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "中国の若者の間で流行している[ ？ ]を体験できる北京の写真館が人気となっている。",
+      "fullSentenceKanji": "中国の若者の間で流行しているレトロブームを体験できる北京の写真館が人気となっている。",
+      "fullSentenceHiragana": "ちゅうごくのわかもののあいだでりゅうこうしているれとろぶーむをたいけんできるぺきのしゃしんかんがにんきとなっている。",
+      "clue": "ヒント：懐かしい昔の雰囲気を楽しむ流行のこと（カタカナ語）。",
+      "answerKanji": "レトロブーム",
+      "answerHiragana": "れとろぶーむ",
+      "explanation": "時代を超えた文化体験スポットとして、各地の若者カルチャーに影響を与えています。"
+    },
+    "enNormal": {
+      "text": "Retro-style photo studios capturing past decades have become a hit among young people in Beijing.",
+      "jaTranslation": "過去の数十年代をとらえたレトロな写真館が、北京の若者の間でヒットしている。",
+      "vocabNote": "photo studio = 写真館 / hit = 人気、ヒット"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-15",
+    "category": "国際・政治",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "韓国のソウルを流れる清渓川の野外図書館が若者の癒やしスポットになっている。",
+      "hiragana": "かんこくのそうるをながれるちょんげちょんのやがいとしょかんがわかもののいやしすぽっとになっている。",
+      "explanation": "週末にオープンする開放的な空間が市民や観光客に親しまれています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "韓国の首都ソウルの人工の川である[ ？ ]に週末だけ出現する野外図書館が人気である。",
+      "fullSentenceKanji": "韓国の首都ソウルの人工の川である清渓川に週末だけ出現する野外図書館が人気である。",
+      "fullSentenceHiragana": "かんこくのしゅとそうるのじんこうのかわであるちょんげちょんにしゅうまつだけしゅつげんするやがいとしょかんがにんきである。",
+      "clue": "ヒント：ソウル市内を流れる有名な人工河川の名前（カタカナ表記）。",
+      "answerKanji": "清渓川",
+      "answerHiragana": "ちょんげちょん",
+      "explanation": "都市再生の成功例として知られる川の周辺が、文化的な憩いの場として活用されています。"
+    },
+    "enNormal": {
+      "text": "An outdoor library set up along a restored stream in Seoul has become a popular weekend spot.",
+      "jaTranslation": "ソウルの復元された小川沿いに設置された野外図書館が、人気の週末スポットになっている。",
+      "vocabNote": "restored stream = 復元された川 / outdoor library = 野外図書館"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-16",
     "category": "社会・環境",
     "date": "2026.12.14",
     "jpNormal": {
-      "kanji": "北日本や東日本を中心に大気の状態が非常に不安定となり局地的な大雨となった。",
-      "hiragana": "きたにほんやひがしにほんをちゅうしんにたいきのじょうたいがじょうふあんていとなりきょくてきなおおあめとなった。",
-      "explanation": "記録的短時間大雨情報が発表されるなど、急な天気の変化に警戒が必要です。"
+      "kanji": "北日本から西日本にかけて大気の状態が非常に不安定になり局地的な大雨となった。",
+      "hiragana": "きたにほんからにしにほんにかけてたいきのじょうたいが非常にふあんていになりきょくてきなおおあめとなった。",
+      "explanation": "記録的短時間大雨情報が発表されるなど低い土地の浸水や川の増水に警戒が必要です。"
     },
     "jpQuiz": {
-      "maskedSentence": "大気の状態が非常に不安定なため低い土地の浸水や川の[ ？ ]に注意が必要だ。",
-      "fullSentenceKanji": "大気の状態が非常に不安定なため低い土地の浸水や川の増水に注意が必要だ。",
-      "fullSentenceHiragana": "たいきのじょうたいがじょうふあんていなためひくいとちのしんすいやかわのぞうすいにちゅういがひつようだ。",
-      "clue": "ヒント：雨によって川の水面が高くなる現象（漢字2文字）。",
-      "answerKanji": "増水",
-      "answerHiragana": "ぞうすい",
-      "explanation": "大雨の際は河川の急な増水や氾濫に対する早めの避難行動が重要です。"
+      "maskedSentence": "広い範囲で大気の状態が非常に不安定になり[ ？ ]な大雨となった地域がある。",
+      "fullSentenceKanji": "広い範囲で大気の状態が非常に不安定になり局地的な大雨となった地域がある。",
+      "fullSentenceHiragana": "ひろいはんいでたいきのじょうたいが非常にふあんていになりきょくてきなおおあめとなったちいきがある。",
+      "clue": "ヒント：狭い範囲で激しく降る雨を表す言葉（漢字3文字）。",
+      "answerKanji": "局地的",
+      "answerHiragana": "きょくてき",
+      "explanation": "夏の不安定な気象により、短時間での激しい雨や落雷への警戒が呼びかけられています。"
     },
     "enNormal": {
-      "text": "Atmospheric conditions remained extremely unstable, bringing heavy localized rainfall.",
-      "jaTranslation": "大気の状態が非常に不安定なままで、局地的な大雨をもたらした。",
-      "vocabNote": "atmospheric condition = 大気の状態 / localized rainfall = 局地的な降雨"
+      "text": "Atmospheric conditions remained extremely unstable, bringing sudden torrential rain to various regions.",
+      "jaTranslation": "大気の状態が非常に不安定なままとなり、各地に突然の激しいもたらした。",
+      "vocabNote": "atmospheric condition = 大気の状態 / torrential rain = 激しい雨"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-17",
+    "category": "社会・環境",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "大型で非常に強い台風13号が沖縄本島の西の海上を進み影響が続いている。",
+      "hiragana": "おおがたで非常に強いたいふうじゅうさんごうがおきなわほんとうのにしのかいじょうをすすみえいきょうがつづいている。",
+      "explanation": "沖縄や奄美地方では暴風や高波、土砂災害に対する厳重な警戒が呼びかけられています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "沖縄本島の西の海上を進む大型で非常に強い台風[ ？ ]号の影響に警戒が必要である。",
+      "fullSentenceKanji": "沖縄本島の西の海上を進む大型で非常に強い台風13号の影響に警戒が必要である。",
+      "fullSentenceHiragana": "おきなわほんとうのにしのかいじょうをすすむおおがたで非常に強いたいふうじゅうさんごうのえいきょうにけいかいがひつでである。",
+      "clue": "ヒント：沖縄の西海上を進んだ台風の番号（漢数字）。",
+      "answerKanji": "13",
+      "answerHiragana": "じゅうさん",
+      "explanation": "台風の接近に伴い長時間の荒天が予想されるため、厳重な備えが求められます。"
+    },
+    "enNormal": {
+      "text": "A large and very strong typhoon is moving west of Okinawa, bringing prolonged severe weather.",
+      "jaTranslation": "大型で非常に強い台風が沖縄の西を進んでおり、長引く悪天候をもたらしている。",
+      "vocabNote": "typhoon = 台風 / prolonged = 長引く"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-18",
+    "category": "社会・環境",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "専門家の分析により熊本地震は日奈久断層帯の隣り合う領域で発生したと分かった。",
+      "hiragana": "せんもんかのぶんせきによりくまもとじしんはひなぐだんそうたいのとなりあうりょういきではっせいしたとわかった。",
+      "explanation": "過去の地震の活動域に隣接する場所がずれ動いたとみられ、継続的な注意が必要です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "熊本地震に関連して[ ？ ]断層帯の一部が活動したと専門家が分析している。",
+      "fullSentenceKanji": "熊本地震に関連して日奈久断層帯の一部が活動したと専門家が分析している。",
+      "fullSentenceHiragana": "くまもとじしんにかんれんしてひなぐだんそうたいのいちぶがかつどうしたとせんもんかがぶんせきしている。",
+      "clue": "ヒント：今回の地震活動で指摘された断層の名前（漢字3文字）。",
+      "answerKanji": "日奈久",
+      "answerHiragana": "ひなぐ",
+      "explanation": "活断層の動きに関する詳細な分析が進められ、防災意識の向上が促されています。"
+    },
+    "enNormal": {
+      "text": "Experts analyze that recent seismic activity occurred in an adjacent section of the Hinagu fault zone.",
+      "jaTranslation": "専門家は、最近の地震活動が日奈久断層帯の隣接する区間で発生したと分析している。",
+      "vocabNote": "seismic activity = 地震活動 / fault zone = 断層帯"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-19",
+    "category": "社会・環境",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "九州電力キューデンヴォルテクスに所属する選手が熱中症の疑いで死亡した。",
+      "hiragana": "きゅうしゅうでんりょくきゅーでんぼるてくすにしぞくするせんしがつちゅうしょうのうがいでしぼうした。",
+      "explanation": "ラグビーリーグワンのチームに所属する選手が病院搬送後に亡くなりました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "ラグビーリーグワンの選手が[ ？ ]の疑いで病院に搬送されその後死亡が確認された。",
+      "fullSentenceKanji": "ラグビーリーグワンの選手が熱中症の疑いで病院に搬送されその後死亡が確認された。",
+      "fullSentenceHiragana": "らぐびーりーぐわんのせんしゅがねっちゅうしょうのうがいでびょういにはんそうされそのごしぼうがかくにんされた。",
+      "clue": "ヒント：夏季のスポーツ活動で注意すべき体調不良の原因（漢字3文字）。",
+      "answerKanji": "熱中症",
+      "answerHiragana": "ねっちゅうしょう",
+      "explanation": "猛暑の中でのスポーツ活動における安全管理と熱中症予防の重要性が再認識されています。"
+    },
+    "enNormal": {
+      "text": "A rugby player passed away after being hospitalized with suspected heatstroke.",
+      "jaTranslation": "熱中症の疑いで入院していたラグビー選手が亡くなった。",
+      "vocabNote": "pass away = 亡くなる / heatstroke = 熱中症"
+    }
+  },
+  {
+    "id": "auto-2026.12.14-20",
+    "category": "社会・環境",
+    "date": "2026.12.14",
+    "jpNormal": {
+      "kanji": "お盆休みをふるさとや行楽地で過ごす人たちで高速道路や新幹線が混雑した。",
+      "hiragana": "おぼんやすみをふるさとやこうらくちですごすひとたちでこうそくどうろやしんかんせんがこんざつした。",
+      "explanation": "下り列車のピークを迎え各地で交通網の混雑が最高潮に達しました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "お盆休みを控えて新幹線の[ ？ ]列車では多くの座席が満席となった。",
+      "fullSentenceKanji": "お盆休みを控えて新幹線の下り列車では多くの座席が満席となった。",
+      "fullSentenceHiragana": "おぼんやすみをひかえてしんかんせんのくだりれっしゃではおおくのざせきがまんせきとなった。",
+      "clue": "ヒント：都市部から地方へ向かう方向を表す言葉（漢字2文字）。",
+      "answerKanji": "下り",
+      "answerHiragana": "くだり",
+      "explanation": "帰省ラッシュに伴い、高速道路の渋滞や公共交通機関の混雑がピークとなりました。"
+    },
+    "enNormal": {
+      "text": "Outbound trains and highways became heavily congested as people traveled for the Obon holiday.",
+      "jaTranslation": "お盆の帰省客で、下りの列車や高速道路が激しく混雑した。",
+      "vocabNote": "outbound = 下りの、都市から離れる / congested = 混雑した"
     }
   }
 ]
