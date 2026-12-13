@@ -19,7 +19,8 @@ RSS_FEEDS = [
 ]
 
 OUTPUT_FILE = "news_data.json"
-MODEL_NAME = "gemini-4-hydrogen"
+PRIMARY_MODEL = "gemini-4-hydrogen"
+BACKUP_MODEL = "gemini-3.5-flash-lite"
 
 
 # ==============================================================================
@@ -99,6 +100,36 @@ def is_valid_hiragana_reading(text: str) -> bool:
     return bool(re.fullmatch(r"[ぁ-んー、。・！？]+", text))
 
 
+def call_gemini_with_retry(client: genai.Client, prompt: str):
+    """503混雑エラー時に自動リトライ＆バックアップモデルへ切り替える堅牢な呼び出し"""
+    attempts = [
+        (PRIMARY_MODEL, 10),
+        (PRIMARY_MODEL, 20),
+        (BACKUP_MODEL, 0),
+    ]
+    last_err = None
+    for idx, (model_name, wait_sec) in enumerate(attempts):
+        try:
+            print(f"  -> APIリクエスト ({idx+1}/{len(attempts)}): {model_name}")
+            return client.models.generate_content(
+                model=model_name,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=list[TypingQuestionItem],
+                    temperature=0.2,
+                    max_output_tokens=8192,
+                ),
+            )
+        except Exception as e:
+            last_err = e
+            print(f"  [WARN] {model_name} 失敗: {e}")
+            if wait_sec > 0:
+                print(f"  -> {wait_sec}秒待機して再試行します...")
+                time.sleep(wait_sec)
+    raise last_err
+
+
 def generate_category_questions(client: genai.Client, category: str, articles: list, today_str: str):
     """1ジャンル分（5問）を安全・確実に生成する"""
     prompt = f"""
@@ -120,17 +151,7 @@ def generate_category_questions(client: genai.Client, category: str, articles: l
 {json.dumps(articles, ensure_ascii=False, indent=2)}
 """
 
-    response = client.models.generate_content(
-        model=MODEL_NAME,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema=list[TypingQuestionItem],
-            temperature=0.2,
-            max_output_tokens=8192,
-        ),
-    )
-
+    response = call_gemini_with_retry(client, prompt)
     raw_questions = json.loads(response.text)
     validated = []
 
@@ -185,7 +206,7 @@ def main():
         items = generate_category_questions(client, category, articles, today_str)
         print(f" -> [{category}] 検証済み {len(items)}問 作成完了！")
         all_validated_questions.extend(items)
-        time.sleep(2)
+        time.sleep(3)
 
     if not all_validated_questions:
         raise RuntimeError("有効な問題が1件も生成できなかったため保存を中止しました。")
