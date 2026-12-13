@@ -16,10 +16,9 @@ RSS_FEEDS = [
 ]
 
 OUTPUT_FILE = "news_data.json"
-MAX_KEEP_ITEMS = 30  # JSONに保持する最大問題数（古いものから自動削除）
 
 
-def fetch_latest_headlines(per_category=2):
+def fetch_latest_headlines(per_category=7):
     """NHKのRSSフィードから最新ニュースの見出しと概要を取得する"""
     articles = []
     for category, url in RSS_FEEDS:
@@ -49,15 +48,15 @@ def generate_typing_questions(articles):
 
     prompt = f"""
 あなたは時事ニュース学習タイピングアプリの作問AIです。
-以下の最新ニュース一覧から、タイピング練習と時事勉強に最適な5問を作成し、指定のJSON配列フォーマットのみで出力してください。
+以下の最新ニュース一覧から、タイピング練習と時事勉強に最適な**20問（4ジャンル×各5問）**を作成し、指定のJSON配列フォーマットのみで出力してください。
 
 【厳守ルール】
-1. jpNormal.hiragana と jpQuiz.fullSentenceHiragana と jpQuiz.answerHiragana は、必ず「ひらがな・カタカナ（長音ー）・句読点（、。）・半角英数字」のみで構成し、漢字・スペース・カギ括弧「」は絶対に含めないこと。
-2. jpQuiz.maskedSentence は重要キーワード1箇所だけを `[ ？ ]` に置き換えた文にすること（カギ括弧「」は使わない）。
-3. jpQuiz.fullSentenceKanji は `[ ？ ]` に answerKanji を当てはめた完全な文にすること。
-4. jpQuiz.fullSentenceHiragana の中に、必ず jpQuiz.answerHiragana がそのままの文字列で含まれていること。
-5. enNormal.text は自然な英語ニュース要約1文（60〜110文字程度）、enNormal.jaTranslation はその自然な日本語訳にすること。
-6. category は必ず「経済・ビジネス」「テクノロジー・AI」「国際・政治」「社会・環境」のいずれかにすること。
+1. 4ジャンル（「経済・ビジネス」「テクノロジー・AI」「国際・政治」「社会・環境」）からそれぞれ正確に5問ずつ、合計20問作成すること。
+2. jpNormal.hiragana と jpQuiz.fullSentenceHiragana と jpQuiz.answerHiragana は、必ず「ひらがな・カタカナ（長音ー）・句読点（、。）・半角英数字」のみで構成し、漢字・スペース・カギ括弧「」は絶対に含めないこと。
+3. jpQuiz.maskedSentence は重要キーワード1箇所だけを `[ ？ ]` に置き換えた文にすること（カギ括弧「」は使わない）。
+4. jpQuiz.fullSentenceKanji は `[ ？ ]` に answerKanji を当てはめた完全な文にすること。
+5. jpQuiz.fullSentenceHiragana の中に、必ず jpQuiz.answerHiragana がそのままの文字列で含まれていること。
+6. enNormal.text は自然な英語ニュース要約1文（60〜110文字程度）、enNormal.jaTranslation はその自然な日本語訳にすること。
 7. date は "{today_str}" にすること。
 
 【元ニュース一覧】
@@ -98,6 +97,7 @@ def generate_typing_questions(articles):
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
             temperature=0.4,
+            max_output_tokens=16384,
         ),
     )
 
@@ -109,29 +109,19 @@ def generate_typing_questions(articles):
 
 def main():
     print("1. 最新ニュースRSSを取得中...")
-    articles = fetch_latest_headlines(per_category=2)
+    articles = fetch_latest_headlines(per_category=7)
     if not articles:
         print("記事が取得できなかったため終了します。")
         return
 
-    print(f"2. {len(articles)}件の記事からGeminiで問題生成中...")
+    print(f"2. {len(articles)}件の記事からGeminiで20問（4ジャンル×5問）生成中...")
     new_items = generate_typing_questions(articles)
 
-    # 既存の news_data.json があれば読み込んで先頭に新しい問題を追加
-    existing_items = []
-    if os.path.exists(OUTPUT_FILE):
-        try:
-            with open(OUTPUT_FILE, "r", encoding="utf-8") as f:
-                existing_items = json.load(f)
-        except Exception:
-            existing_items = []
-
-    merged = (new_items + existing_items)[:MAX_KEEP_ITEMS]
-
+    # 毎日フレッシュな問題にするため、前日の問題は残さず最新20問で丸ごと上書き
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(merged, f, ensure_ascii=False, indent=2)
+        json.dump(new_items, f, ensure_ascii=False, indent=2)
 
-    print(f"3. 完了！ {len(new_items)}問を追加し、計{len(merged)}問を {OUTPUT_FILE} に保存しました。")
+    print(f"3. 完了！ 最新の {len(new_items)}問 で {OUTPUT_FILE} を更新しました。")
 
 
 if __name__ == "__main__":
