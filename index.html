@@ -1,0 +1,1469 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NewsType AI | 時事ニュース × タイピング学習</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans JP', sans-serif;
+      background-color: #0b0f19;
+      color: #e2e8f0;
+      overflow-x: hidden;
+    }
+    .font-mono-code {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    /* Custom subtle grid background */
+    .bg-editorial-grid {
+      background-image: radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    /* Caret blink animation */
+    @keyframes caretPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    .typing-caret {
+      animation: caretPulse 1s infinite;
+    }
+    /* Shake animation on typo */
+    @keyframes shakeError {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-4px); }
+      75% { transform: translateX(4px); }
+    }
+    .animate-shake {
+      animation: shakeError 0.18s ease-in-out;
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-editorial-grid min-h-screen flex flex-col selection:bg-amber-500/30 selection:text-amber-200">
+
+  <!-- Top Navigation Bar -->
+  <header class="border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-md sticky top-0 z-30">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <!-- Brand Logo -->
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 to-orange-600 flex items-center justify-center shadow-lg shadow-amber-500/20 text-slate-950 font-extrabold text-lg">
+          N
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-extrabold tracking-tight text-white text-lg">NewsType <span class="text-amber-400">AI</span></span>
+            <span class="hidden sm:inline-block text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700">2026 Edition</span>
+          </div>
+          <p class="text-[11px] text-slate-400 hidden sm:block">時事ニュース要約 × スマートタイピング学習</p>
+        </div>
+      </div>
+
+      <!-- Right Controls -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Sound Effects Toggle -->
+        <button id="btn-toggle-sfx" onclick="toggleSfx()" title="打鍵音・効果音のON/OFF" class="p-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 transition flex items-center gap-1.5 text-xs font-medium">
+          <span id="sfx-icon">🔊</span>
+          <span class="hidden md:inline" id="sfx-label">効果音 ON</span>
+        </button>
+
+        <!-- Daily Edition Status Badge -->
+        <div id="edition-status-badge" class="px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 text-xs font-semibold flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          <span id="edition-status-text">厳選時事エディション</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 flex flex-col gap-6">
+
+    <!-- Mode & Category Selector Bar -->
+    <section class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-slate-900/70 border border-slate-800/90 p-3 sm:p-4 rounded-2xl backdrop-blur-sm">
+      <!-- 3 Game Modes -->
+      <div class="grid grid-cols-3 gap-1.5 bg-slate-950 p-1.5 rounded-xl border border-slate-800/80 w-full md:w-auto">
+        <button onclick="selectMode('jp_normal')" id="tab-jp_normal" class="mode-tab px-3 py-2 rounded-lg text-xs sm:text-sm font-bold transition flex flex-col sm:flex-row items-center justify-center gap-1.5">
+          <span>🇯🇵</span>
+          <span>日本語通常</span>
+        </button>
+        <button onclick="selectMode('jp_quiz')" id="tab-jp_quiz" class="mode-tab px-3 py-2 rounded-lg text-xs sm:text-sm font-bold transition flex flex-col sm:flex-row items-center justify-center gap-1.5">
+          <span>💡</span>
+          <span>日本語クイズ</span>
+        </button>
+        <button onclick="selectMode('en_normal')" id="tab-en_normal" class="mode-tab px-3 py-2 rounded-lg text-xs sm:text-sm font-bold transition flex flex-col sm:flex-row items-center justify-center gap-1.5">
+          <span>🇺🇸</span>
+          <span>英語ニュース</span>
+        </button>
+      </div>
+
+      <!-- Category Filter & Question Count -->
+      <div class="flex items-center justify-between md:justify-end gap-2 flex-wrap">
+        <select id="category-select" onchange="changeCategory(this.value)" class="bg-slate-950 border border-slate-800 text-slate-200 text-xs sm:text-sm rounded-xl px-3 py-2 focus:outline-none focus:border-amber-400">
+          <option value="ALL">📚 全ジャンル (ミックス)</option>
+          <option value="経済・ビジネス">📈 経済・ビジネス</option>
+          <option value="テクノロジー・AI">🤖 テクノロジー・AI</option>
+          <option value="国際・政治">🌍 国際・政治</option>
+          <option value="社会・環境">🌱 社会・環境</option>
+        </select>
+
+        <button onclick="resetSession()" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs sm:text-sm font-semibold transition flex items-center gap-1">
+          <span>↻</span>
+          <span>リセット</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Live Telemetry HUD (WPM, Accuracy, Combo, Progress) -->
+    <section class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+      <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-3.5 flex flex-col justify-between">
+        <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">スピード (KPM / WPM)</span>
+        <div class="flex items-baseline gap-2 mt-1">
+          <span id="stat-kpm" class="text-2xl sm:text-3xl font-extrabold text-amber-400 font-mono-code">0</span>
+          <span class="text-xs text-slate-400 font-mono-code">打/分 (<span id="stat-wpm">0</span> WPM)</span>
+        </div>
+      </div>
+
+      <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-3.5 flex flex-col justify-between">
+        <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">正確率 (Accuracy)</span>
+        <div class="flex items-baseline gap-1 mt-1">
+          <span id="stat-acc" class="text-2xl sm:text-3xl font-extrabold text-emerald-400 font-mono-code">100</span>
+          <span class="text-sm text-emerald-400/80 font-bold">%</span>
+        </div>
+      </div>
+
+      <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-3.5 flex flex-col justify-between">
+        <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">連続コンボ (Combo)</span>
+        <div class="flex items-baseline gap-1.5 mt-1">
+          <span id="stat-combo" class="text-2xl sm:text-3xl font-extrabold text-sky-400 font-mono-code">0</span>
+          <span class="text-xs text-slate-400">combo</span>
+        </div>
+      </div>
+
+      <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-3.5 flex flex-col justify-between">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">進捗 (Session)</span>
+          <span id="stat-progress-text" class="text-xs font-bold text-slate-300 font-mono-code">1 / 5</span>
+        </div>
+        <div class="w-full bg-slate-800 h-2.5 rounded-full overflow-hidden mt-2">
+          <div id="stat-progress-bar" class="bg-gradient-to-r from-amber-400 to-orange-500 h-full rounded-full transition-all duration-300" style="width: 20%;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Game Arena Card -->
+    <section id="game-arena" class="relative bg-slate-900/90 border border-slate-800 rounded-3xl p-5 sm:p-8 shadow-2xl flex flex-col gap-6 transition-all">
+
+      <!-- Top News Metadata & TTS Audio Button -->
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/80 pb-4">
+        <div class="flex items-center gap-2.5 flex-wrap">
+          <span id="news-category-badge" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">
+            テクノロジー・AI
+          </span>
+          <span id="news-date-badge" class="text-xs text-slate-400 font-mono-code">
+            2026.12 NEWS BRIEF
+          </span>
+          <span id="mode-description-pill" class="text-xs px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300">
+            要約文をローマ字でタイピング
+          </span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <!-- Hint button specifically for Quiz Mode -->
+          <button id="btn-quiz-hint" onclick="revealQuizHint()" class="hidden px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-300 text-xs font-bold transition flex items-center gap-1">
+            <span>🔍</span>
+            <span>読み・頭文字ヒント</span>
+          </button>
+
+          <!-- Translation Toggle button specifically for English Mode -->
+          <button id="btn-toggle-en-ja" onclick="toggleEnTranslation()" class="hidden px-3 py-1.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 text-xs font-bold transition flex items-center gap-1.5">
+            <span id="en-ja-toggle-icon">🇯🇵</span>
+            <span id="en-ja-toggle-label">日本語訳 ON</span>
+          </button>
+
+          <!-- Web Speech API TTS Button -->
+          <button id="btn-tts" onclick="speakCurrentNews()" class="px-3.5 py-1.5 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/30 text-sky-300 text-xs font-bold transition flex items-center gap-1.5">
+            <span>🗣️</span>
+            <span>音声読み上げ</span>
+          </button>
+
+          <!-- Skip Question -->
+          <button onclick="skipQuestion()" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-medium transition">
+            スキップ →
+          </button>
+        </div>
+      </div>
+
+      <!-- News Headline / Context Box -->
+      <div class="space-y-4">
+        <!-- Context / Sub-headline -->
+        <div id="news-context-box" class="bg-slate-950/70 border border-slate-800/80 rounded-2xl p-4 sm:p-5">
+          <div class="flex items-center gap-2 text-xs font-bold text-slate-400 mb-1.5">
+            <span>📰</span>
+            <span id="context-label">AIニュース要約トピック</span>
+          </div>
+          <!-- Primary Display Sentence (Kanji or Masked Quiz Sentence or English Context) -->
+          <p id="news-main-sentence" class="text-lg sm:text-2xl font-bold text-white leading-relaxed tracking-wide">
+            読み込み中...
+          </p>
+
+          <!-- Dedicated Japanese Translation Card for English Mode -->
+          <div id="en-translation-box" class="hidden mt-3.5 pt-3.5 border-t border-slate-800/90 space-y-2">
+            <div class="flex items-start gap-2.5 bg-emerald-950/35 border border-emerald-500/25 rounded-xl px-3.5 py-2.5">
+              <span class="shrink-0 text-[11px] font-extrabold px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 mt-0.5">
+                🇯🇵 日本語訳
+              </span>
+              <p id="en-ja-translation-text" class="text-sm sm:text-base font-medium text-emerald-100 leading-relaxed"></p>
+            </div>
+          </div>
+
+          <!-- Sub-note / Quiz Clue / English Vocab -->
+          <p id="news-sub-clue" class="text-xs sm:text-sm text-slate-400 mt-2.5 leading-relaxed hidden"></p>
+        </div>
+
+        <!-- Typing Target Display Area -->
+        <div id="typing-box" onclick="focusHiddenInput()" class="cursor-text bg-slate-950 border-2 border-slate-800 focus-within:border-amber-400/80 rounded-2xl p-5 sm:p-6 transition-all relative overflow-hidden">
+          <!-- Focus Overlay Prompt if blurred -->
+          <div id="focus-overlay" class="hidden absolute inset-0 bg-slate-950/85 backdrop-blur-[2px] z-10 flex flex-col items-center justify-center text-center p-4">
+            <p class="text-sm sm:text-base font-bold text-amber-300 mb-1">クリックまたは任意のキーを押してタイピング再開</p>
+            <p class="text-xs text-slate-400">キーボード入力に直接反応します（IMEはオフ推奨）</p>
+          </div>
+
+          <!-- Hiragana Reading Guide (for Japanese modes) -->
+          <div id="hiragana-guide" class="text-sm sm:text-base font-medium text-slate-400 mb-2 tracking-wider min-h-[1.5rem]"></div>
+
+          <!-- Romaji / English Character Stream -->
+          <div id="romaji-display" class="font-mono-code text-xl sm:text-2xl md:text-3xl font-bold tracking-wider break-all leading-relaxed select-none min-h-[2.5rem]">
+          </div>
+
+          <!-- Hidden Input for Mobile & Desktop Key Capture -->
+          <input
+            type="text"
+            id="hidden-typing-input"
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="off"
+            spellcheck="false"
+            class="opacity-0 absolute inset-0 w-full h-full cursor-text"
+            aria-label="タイピング入力欄"
+          />
+        </div>
+      </div>
+
+      <!-- Bottom Quick Tips & Mobile Helper -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-400 pt-1">
+        <div class="flex items-center gap-3 flex-wrap">
+          <span>💡 <strong class="text-slate-300">柔軟ローマ字対応:</strong> <code class="text-amber-300/90">shi/si</code>, <code class="text-amber-300/90">chi/ti</code>, <code class="text-amber-300/90">tsu/tu</code>, <code class="text-amber-300/90">fu/hu</code>, <code class="text-amber-300/90">nn/n</code> 自動判定</span>
+        </div>
+        <div class="text-slate-500 font-mono-code">
+          [Tab] 音声読み上げ / [Esc] リセット
+        </div>
+      </div>
+    </section>
+
+    <!-- Results & News Study Review Screen (Hidden during active play) -->
+    <section id="results-screen" class="hidden bg-slate-900/95 border border-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800 pb-5">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-400">SESSION COMPLETE</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">ニュース学習＆タイピング結果</h2>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <button onclick="resetSession()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm shadow-lg shadow-amber-500/20 transition">
+            もう一度プレイする ↻
+          </button>
+        </div>
+      </div>
+
+      <!-- Summary Metrics -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <div class="bg-slate-950 border border-slate-800 rounded-2xl p-4">
+          <div class="text-xs text-slate-400">平均スピード</div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-amber-400 font-mono-code mt-1"><span id="res-kpm">0</span> <span class="text-xs font-normal text-slate-400">打/分</span></div>
+        </div>
+        <div class="bg-slate-950 border border-slate-800 rounded-2xl p-4">
+          <div class="text-xs text-slate-400">平均WPM</div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-white font-mono-code mt-1" id="res-wpm">0</div>
+        </div>
+        <div class="bg-slate-950 border border-slate-800 rounded-2xl p-4">
+          <div class="text-xs text-slate-400">正確率</div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 font-mono-code mt-1"><span id="res-acc">100</span>%</div>
+        </div>
+        <div class="bg-slate-950 border border-slate-800 rounded-2xl p-4">
+          <div class="text-xs text-slate-400">最大コンボ</div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-sky-400 font-mono-code mt-1" id="res-max-combo">0</div>
+        </div>
+      </div>
+
+      <!-- Learned News Digest List -->
+      <div class="space-y-3">
+        <h3 class="text-sm font-bold text-slate-300 flex items-center gap-2">
+          <span>📚</span>
+          <span>今回タイピングした時事ニュースの復習ノート</span>
+        </h3>
+        <div id="review-list" class="space-y-3 max-h-[380px] overflow-y-auto pr-1">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Custom Toast Notification -->
+  <div id="toast-box" class="fixed bottom-5 right-5 z-50 pointer-events-none transition-all duration-300 opacity-0 translate-y-2">
+    <div id="toast-content" class="bg-slate-800 border border-slate-700 text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-2xl shadow-xl flex items-center gap-2">
+    </div>
+  </div>
+
+  <script>
+    /**
+     * ============================================================================
+     * 1. CURATED 2026 CURRENT AFFAIRS NEWS DATABASE (3 MODES READY OUT-OF-THE-BOX)
+     * ============================================================================
+     */
+    const BUILTIN_NEWS = [
+      // --- 経済・ビジネス ---
+      {
+        id: 'eco-1',
+        category: '経済・ビジネス',
+        date: '2026.12',
+        jpNormal: {
+          kanji: '日銀が政策金利の引き上げを議論し、企業の賃上げ持続性が焦点となっている。',
+          hiragana: 'にちぎんがせいさくきんりのひきあげをぎろんし、きぎょうのちんあげじぞくせいがしょうてんとなっている。',
+          explanation: '金融正常化に向け、春闘での継続的な賃上げと物価目標の安定達成が注目されています。'
+        },
+        jpQuiz: {
+          maskedSentence: '中央銀行が景気や物価を安定させるために誘導する短期金利の目標を「[ ？ ]」と呼ぶ。',
+          fullSentenceKanji: '中央銀行が景気や物価を安定させるために誘導する短期金利の目標を「政策金利」と呼ぶ。',
+          fullSentenceHiragana: 'ちゅうおうぎんこうがけいきやぶっかをあんていさせるためにゆうどうするたんききんりのもくひょうを「せいさくきんり」とよぶ。',
+          clue: 'ヒント：日銀の金融政策決定会合で引き上げや維持が議論される最重要指標（漢字4文字）。',
+          answerKanji: '政策金利',
+          answerHiragana: 'せいさくきんり',
+          explanation: '政策金利が上がると住宅ローンや企業の借入金利が上昇し、インフレ抑制に働きます。'
+        },
+        enNormal: {
+          text: 'Central banks are closely watching wage growth before adjusting benchmark interest rates.',
+          jaTranslation: '中央銀行は政策金利（基準金利）を調整する前に、賃金の伸びを注意深く見守っている。',
+          vocabNote: 'central bank = 中央銀行 / benchmark interest rate = 政策金利（基準金利） / wage growth = 賃金の伸び'
+        }
+      },
+      {
+        id: 'eco-2',
+        category: '経済・ビジネス',
+        date: '2026.12',
+        jpNormal: {
+          kanji: '国内の半導体サプライチェーン強化に向け、官民連携の大規模投資が加速している。',
+          hiragana: 'こくないのはんどうたいさぷらいちぇーんきょうかにむけ、かんみんれんけいのだいきぼとうしがかそくしている。',
+          explanation: '経済安全保障の観点から、次世代半導体の国内生産拠点の整備が進められています。'
+        },
+        jpQuiz: {
+          maskedSentence: '原材料の調達から製造や物流までの一連の供給網を「[ ？ ]」と呼ぶ。',
+          fullSentenceKanji: '原材料の調達から製造や物流までの一連の供給網を「サプライチェーン」と呼ぶ。',
+          fullSentenceHiragana: 'げんざいりょうのちょうたつからせいぞうやぶつりゅうまでのいちれんのきょうきゅうもうを「さぷらいちぇーん」とよぶ。',
+          clue: 'ヒント：カタカナ8文字（英語で Supply Chain）。地政学リスク対策で再構築が急がれています。',
+          answerKanji: 'サプライチェーン',
+          answerHiragana: 'さぷらいちぇーん',
+          explanation: '特定の国に依存しすぎない強靭なサプライチェーンの構築が企業の重要課題です。'
+        },
+        enNormal: {
+          text: 'Public and private investments are accelerating to strengthen domestic chip supply chains.',
+          jaTranslation: '国内の半導体サプライチェーン（供給網）を強化するため、官民の投資が加速している。',
+          vocabNote: 'public and private = 官民の / chip = 半導体（semiconductor） / domestic = 国内の'
+        }
+      },
+      {
+        id: 'eco-3',
+        category: '経済・ビジネス',
+        date: '2026.12',
+        jpNormal: {
+          kanji: '東証の資本効率改善要請を受け、自社株買いや増配を発表する上場企業が相次ぐ。',
+          hiragana: 'とうしょうのしほんこうりつかいぜんようせいをうけ、じしゃかぶがいやぞうはいをはっぴょうするじょうじょうきぎょうがあいつぐ。',
+          explanation: 'PBR（株価純資産倍率）1倍割れ解消を目指し、株主還元を強化する動きが定着しています。'
+        },
+        jpQuiz: {
+          maskedSentence: '企業が自社の株式を市場から買い戻す株主還元策は「[ ？ ]」と呼ばれる。',
+          fullSentenceKanji: '企業が自社の株式を市場から買い戻す株主還元策は「自社株買い」と呼ばれる。',
+          fullSentenceHiragana: 'きぎょうがじしゃのかぶしきをしじょうからかいもどすかぶぬしかんげんさくは「じしゃかぶがい」とよばれる。',
+          clue: 'ヒント：漢字5文字。配当金の増加（増配）と並ぶ代表的な株主還元手法です。',
+          answerKanji: '自社株買い',
+          answerHiragana: 'じしゃかぶがい',
+          explanation: '市場に出回る株式数が減ることで1株あたり利益（EPS）が向上し、株価上昇要因になります。'
+        },
+        enNormal: {
+          text: 'Japanese listed companies are boosting share buybacks to improve capital efficiency.',
+          jaTranslation: '日本のの上場企業は資本効率を高めるため、自社株買いを増やしている。',
+          vocabNote: 'listed company = 上場企業 / share buyback = 自社株買い / capital efficiency = 資本効率'
+        }
+      },
+
+      // --- テクノロジー・AI ---
+      {
+        id: 'tech-1',
+        category: 'テクノロジー・AI',
+        date: '2026.12',
+        jpNormal: {
+          kanji: '自律的にタスクを計画して実行するAIエージェントが企業の業務システムに普及し始めた。',
+          hiragana: 'じりつてきにたすくをけいかくしてじっこうするえーあいえーじぇんとがきぎょうのぎょうむしすてむにふきゅうしはじめた。',
+          explanation: '単なるチャット応答を超え、複数のアプリを操作して業務を完結させるAIが主流になっています。'
+        },
+        jpQuiz: {
+          maskedSentence: '人間の指示をもとに自律的に手順を考えて目標を達成するAIを「[ ？ ]」と呼ぶ。',
+          fullSentenceKanji: '人間の指示をもとに自律的に手順を考えて目標を達成するAIを「AIエージェント」と呼ぶ。',
+          fullSentenceHiragana: 'にんげんのしじをもとにじりつてきにてじゅんをかんがえてもくひょうをたっせいするえーあいを「えーあいえーじぇんと」とよぶ。',
+          clue: 'ヒント：AI＋カタカナ6文字（代理人・代行者の意味）。',
+          answerKanji: 'AIエージェント',
+          answerHiragana: 'えーあいえーじぇんと',
+          explanation: 'AIエージェントは資料作成、日程調整、データ分析などの複数工程を自律的に連携実行します。'
+        },
+        enNormal: {
+          text: 'Autonomous AI agents are transforming enterprise workflows by executing complex tasks.',
+          jaTranslation: '自律型AIエージェントは複雑なタスクを実行することで、企業の業務フローを変革している。',
+          vocabNote: 'autonomous = 自律的な / enterprise workflow = 企業の業務フロー'
+        }
+      },
+      {
+        id: 'tech-2',
+        category: 'テクノロジー・AI',
+        date: '2026.12',
+        jpNormal: {
+          kanji: '生成AIの学習や推論に伴うデータセンターの電力消費急増が新たな課題となっている。',
+          hiragana: 'せいせいえーあいのがくしゅうやすいろんにともなうでーたせんたーのでんりょくしょうひきゅうぞうがあらたなかだいとなっている。',
+          explanation: '高性能GPUの稼働に莫大な電力が必要なため、省電力チップや再エネ調達が進んでいます。'
+        },
+        jpQuiz: {
+          maskedSentence: '学習済みAIモデルを使って新しい入力データから回答を導き出す処理は「[ ？ ]」だ。',
+          fullSentenceKanji: '学習済みAIモデルを使って新しい入力データから回答を導き出す処理は「推論」だ。',
+          fullSentenceHiragana: 'がくしゅうずみえーあいもでるをつかってあたらしいにゅうりょくでーたからかいとうをみちびきだすしょりは「すいろん」だ。',
+          clue: 'ヒント：漢字2文字。「学習（トレーニング）」と対になるAIの重要プロセスです。',
+          answerKanji: '推論',
+          answerHiragana: 'すいろん',
+          explanation: 'AIの普及に伴い、学習だけでなく日々の「推論」にかかる計算コストと電力の最適化が重要です。'
+        },
+        enNormal: {
+          text: 'Rising power demand from AI data centers is driving investment in clean energy grids.',
+          jaTranslation: 'AIデータセンターによる電力需要の増加が、クリーンエネルギー送電網への投資を促している。',
+          vocabNote: 'power demand = 電力需要 / grid = 送電網'
+        }
+      },
+      {
+        id: 'tech-3',
+        category: 'テクノロジー・AI',
+        date: '2026.12',
+        jpNormal: {
+          kanji: '量子コンピュータの誤り訂正技術が進展し、創薬や材料開発への実用化に期待が高まる。',
+          hiragana: 'りょうしこんぴゅーたのあやまりていせいぎじゅつがしんてんし、そうやくやざいりょうかいはつへのじつようかにきたいがたかまる。',
+          explanation: 'ノイズによる計算エラーを修正する技術が向上し、スーパーコンピュータを超える領域が見え始めています。'
+        },
+        jpQuiz: {
+          maskedSentence: '量子力学の性質を利用し従来のスパコンを凌ぐ超高速計算を目指す次世代機は「[ ？ ]」。',
+          fullSentenceKanji: '量子力学の性質を利用し従来のスパコンを凌ぐ超高速計算を目指す次世代機は「量子コンピュータ」。',
+          fullSentenceHiragana: 'りょうしりきがくのせいしつをりようしじゅうらいのすぱこんをしのぐちょうこうそくけいさんをめざすじせだいきは「りょうしこんぴゅーた」。',
+          clue: 'ヒント：漢字2文字＋カタカナ6文字（Quantum Computer）。',
+          answerKanji: '量子コンピュータ',
+          answerHiragana: 'りょうしこんぴゅーた',
+          explanation: '量子ビット（キュービット）を用い、分子シミュレーションや暗号解読などで革新が期待されます。'
+        },
+        enNormal: {
+          text: 'Breakthroughs in quantum error correction bring practical drug discovery closer to reality.',
+          jaTranslation: '量子誤り訂正技術の飛躍的進歩により、実用的な創薬が現実味を帯びてきている。',
+          vocabNote: 'breakthrough = 飛躍的進歩 / drug discovery = 創薬'
+        }
+      },
+
+      // --- 国際・政治 ---
+      {
+        id: 'pol-1',
+        category: '国際・政治',
+        date: '2026.12',
+        jpNormal: {
+          kanji: '国際会議でAIの安全性基準や偽情報対策に関するグローバルなルール作りが議論された。',
+          hiragana: 'こくさいかいぎでえーあいのあんぜんせいきじゅんやにせじょうほうたいさくにかんするぐろーばるなるーるづくりがぎろんされた。',
+          explanation: '技術革新の促進と、著作権保護・ディープフェイク規制のバランスをどう取るかが焦点です。'
+        },
+        jpQuiz: {
+          maskedSentence: 'AI技術を用いて本物そっくりの偽動画や偽音声を作成する技術を「[ ？ ]」と呼ぶ。',
+          fullSentenceKanji: 'AI技術を用いて本物そっくりの偽動画や偽音声を作成する技術を「ディープフェイク」と呼ぶ。',
+          fullSentenceHiragana: 'えーあいぎじゅつをもちいてほんものそっくりのにせどうがやにせおんせいをさくせいするぎじゅつを「でぃーぷふぇいく」とよぶ。',
+          clue: 'ヒント：カタカナ9文字（Deepfake）。選挙や詐欺への悪用防止が国際課題です。',
+          answerKanji: 'ディープフェイク',
+          answerHiragana: 'でぃーぷふぇいく',
+          explanation: 'コンテンツの来歴を証明する電子透かし技術の導入などが各国で進められています。'
+        },
+        enNormal: {
+          text: 'World leaders gathered to establish global safety standards against AI-generated deepfakes.',
+          jaTranslation: '世界の首脳が集まり、AI生成のディープフェイクに対する世界的な安全基準を策定した。',
+          vocabNote: 'establish = 策定する・確立する / safety standards = 安全基準'
+        }
+      },
+      {
+        id: 'pol-2',
+        category: '国際・政治',
+        date: '2026.12',
+        jpNormal: {
+          kanji: '重要鉱物や先端技術の輸出管理をめぐり、各国が経済安全保障戦略の見直しを進めている。',
+          hiragana: 'じゅうようこうぶつやせんたんぎじゅつのゆしゅつかんりをめぐり、かっこくがけいざいあんぜんほしょうせんりゃくのみなおしをすすめている。',
+          explanation: 'EVバッテリーや半導体に不可欠なレアアースなどの安定確保が外交の重要テーマです。'
+        },
+        jpQuiz: {
+          maskedSentence: '経済活動や供給網を通じて国家の独立や平和を守る戦略を「[ ？ ]」と呼ぶ。',
+          fullSentenceKanji: '経済活動や供給網を通じて国家の独立や平和を守る戦略を「経済安全保障」と呼ぶ。',
+          fullSentenceHiragana: 'けいざいかつどうやきょうきゅうもうをつうじてこっかのどくりつやへいわをまもるせんりゃくを「けいざいあんぜんほしょう」とよぶ。',
+          clue: 'ヒント：漢字6文字（「経済」＋「安全保障」）。',
+          answerKanji: '経済安全保障',
+          answerHiragana: 'けいざいあんぜんほしょう',
+          explanation: '重要物資の確保や基幹インフラの保護、先端技術の流出防止などが柱となっています。'
+        },
+        enNormal: {
+          text: 'Nations are securing critical minerals to bolster economic security and clean tech.',
+          jaTranslation: '各国は経済安全保障とクリーン技術を強化するため、重要鉱物の確保を進めている。',
+          vocabNote: 'critical minerals = 重要鉱物 / bolster = 強化する・支える'
+        }
+      },
+
+      // --- 社会・環境 ---
+      {
+        id: 'soc-1',
+        category: '社会・環境',
+        date: '2026.12',
+        jpNormal: {
+          kanji: '深刻化する人手不足を補うため、物流や建設現場で自動運転とロボットの導入が広がる。',
+          hiragana: 'しんこくかするひとでぶそくをおぎなうため、ぶつりゅうやけんせつげんばでじどううんてんとろぼっとのどうにゅうがひろがる。',
+          explanation: '少子高齢化に伴う労働力不足への対策として、フィジカルAIやロボティクス活用が急務です。'
+        },
+        jpQuiz: {
+          maskedSentence: '限定領域でシステムがすべての運転操作を担う自動運転は「[ ？ ]」と呼ばれる。',
+          fullSentenceKanji: '限定領域でシステムがすべての運転操作を担う自動運転は「レベル4」と呼ばれる。',
+          fullSentenceHiragana: 'げんていりょういきでしすてむがすべてのうんてんそうさをになうじどううんてんは「れべる4」とよばれる。',
+          clue: 'ヒント：カタカナ3文字＋半角数字1文字（レベル＋数字）。',
+          answerKanji: 'レベル4',
+          answerHiragana: 'れべる4',
+          explanation: 'レベル4は限定領域内でドライバー不要の自動運転が可能となり、無人配送や移動サービスで活用されます。'
+        },
+        enNormal: {
+          text: 'Autonomous trucks and robotics are helping logistics firms overcome severe labor shortages.',
+          jaTranslation: '自動運転トラックとロボット技術が、物流企業の深刻な人手不足の克服を助けている。',
+          vocabNote: 'logistics = 物流 / labor shortage = 人手不足'
+        }
+      },
+      {
+        id: 'soc-2',
+        category: '社会・環境',
+        date: '2026.12',
+        jpNormal: {
+          kanji: '企業に温室効果ガスの排出量開示を求める基準が厳格化し、脱炭素経営が本格化している。',
+          hiragana: 'きぎょうにおんしつこうかがすのはいしゅつりょうかいじをもとめるきじゅんがげんかくかし、だつたんそけいえいがほんかくかしている。',
+          explanation: '自社だけでなく取引先を含めたサプライチェーン全体の排出量把握が求められています。'
+        },
+        jpQuiz: {
+          maskedSentence: '温室効果ガスの排出量と吸収量を差し引き実質ゼロにする目標は「[ ？ ]」だ。',
+          fullSentenceKanji: '温室効果ガスの排出量と吸収量を差し引き実質ゼロにする目標は「カーボンニュートラル」だ。',
+          fullSentenceHiragana: 'おんしつこうかがすのはいしゅつりょうときゅうしゅうりょうをさしひきじっしつぜろにするもくひょうは「かーぼんにゅーとらる」だ。',
+          clue: 'ヒント：カタカナ9文字（Carbon Neutral）。2050年までの達成が国際目標です。',
+          answerKanji: 'カーボンニュートラル',
+          answerHiragana: 'かーぼんにゅーとらる',
+          explanation: '再生可能エネルギーの導入や省エネ技術によってCO2実質ゼロを目指す取り組みです。'
+        },
+        enNormal: {
+          text: 'Stricter climate disclosure rules are pushing corporations toward carbon neutrality.',
+          jaTranslation: 'より厳格な気候変動情報開示ルールが、企業をカーボンニュートラルへと後押ししている。',
+          vocabNote: 'disclosure = 情報開示 / carbon neutrality = カーボンニュートラル'
+        }
+      }
+    ];
+
+    /**
+     * ============================================================================
+     * 2. FLEXIBLE JAPANESE HIRAGANA -> ROMAJI PARSER ENGINE (ENHANCED)
+     * ============================================================================
+     * Supports standard & variant Japanese romaji inputs:
+     * - si/shi/ci, ti/chi, tu/tsu, hu/fu, zi/ji, di/ji, du/zu
+     * - Single 'n' auto-completion when followed by non-ambiguous consonant (e.g. kinri)
+     * - Double consonant sokuon 'っ' (e.g. kk, tt, ss, etc.) + ltu/xtu/ltsu
+     * - Digraphs (kya, sha/sya, cha/tya/cya, ja/zya/jya, fa/fua, thi/texi, etc.)
+     */
+    const KANA_MAP = {
+      'あ': ['a'], 'い': ['i'], 'う': ['u', 'wu'], 'え': ['e'], 'お': ['o'],
+      'か': ['ka', 'ca'], 'き': ['ki'], 'く': ['ku', 'cu', 'qu'], 'け': ['ke'], 'こ': ['ko', 'co'],
+      'さ': ['sa'], 'し': ['shi', 'si', 'ci'], 'す': ['su'], 'せ': ['se', 'ce'], 'そ': ['so'],
+      'た': ['ta'], 'ち': ['chi', 'ti'], 'つ': ['tsu', 'tu'], 'て': ['te'], 'と': ['to'],
+      'な': ['na'], 'に': ['ni'], 'ぬ': ['nu'], 'ね': ['ne'], 'の': ['no'],
+      'は': ['ha'], 'ひ': ['hi'], 'ふ': ['fu', 'hu'], 'へ': ['he'], 'ほ': ['ho'],
+      'ま': ['ma'], 'み': ['mi'], 'む': ['mu'], 'め': ['me'], 'も': ['mo'],
+      'や': ['ya'], 'ゆ': ['yu'], 'よ': ['yo'],
+      'ら': ['ra'], 'り': ['ri'], 'る': ['ru'], 'れ': ['re'], 'ろ': ['ro'],
+      'わ': ['wa'], 'を': ['wo'], 'ん': ['nn', 'n', "n'"],
+      'が': ['ga'], 'ぎ': ['gi'], 'ぐ': ['gu'], 'げ': ['ge'], 'ご': ['go'],
+      'ざ': ['za'], 'じ': ['ji', 'zi'], 'ず': ['zu'], 'ぜ': ['ze'], 'ぞ': ['zo'],
+      'だ': ['da'], 'ぢ': ['di', 'ji'], 'づ': ['du', 'zu'], 'で': ['de'], 'ど': ['do'],
+      'ば': ['ba'], 'び': ['bi'], 'ぶ': ['bu'], 'べ': ['be'], 'ぼ': ['bo'],
+      'ぱ': ['pa'], 'ぴ': ['pi'], 'ぷ': ['pu'], 'ぺ': ['pe'], 'ぽ': ['po'],
+      'ぁ': ['la', 'xa'], 'ぃ': ['li', 'xi'], 'ぅ': ['lu', 'xu'], 'ぇ': ['le', 'xe'], 'ぉ': ['lo', 'xo'],
+      'ゃ': ['lya', 'xya'], 'ゅ': ['lyu', 'xyu'], 'ょ': ['lyo', 'xyo'],
+      'っ': ['ltu', 'xtu', 'ltsu'],
+      'きゃ': ['kya', 'kilya', 'kixya'], 'きゅ': ['kyu', 'kilyu', 'kixyu'], 'きょ': ['kyo', 'kilyo', 'kixyo'],
+      'しゃ': ['sha', 'sya', 'shilya', 'shixya', 'silya', 'sixya'],
+      'しゅ': ['shu', 'syu', 'shilyu', 'shixyu', 'silyu', 'sixyu'],
+      'しょ': ['sho', 'syo', 'shilyo', 'shixyo', 'silyo', 'sixyo'],
+      'ちゃ': ['cha', 'tya', 'cya', 'chilya', 'chixya', 'tilya', 'tixya'],
+      'ちゅ': ['chu', 'tyu', 'cyu', 'chilyu', 'chixyu', 'tilyu', 'tixyu'],
+      'ちょ': ['cho', 'tyo', 'cyo', 'chilyo', 'chixyo', 'tilyo', 'tixyo'],
+      'にゃ': ['nya', 'nilya', 'nixya'], 'にゅ': ['nyu', 'nilyu', 'nixyu'], 'にょ': ['nyo', 'nilyo', 'nixyo'],
+      'ひゃ': ['hya', 'hilya', 'hixya'], 'ひゅ': ['hyu', 'hilyu', 'hixyu'], 'ひょ': ['hyo', 'hilyo', 'hixyo'],
+      'みゃ': ['mya', 'milya', 'mixya'], 'みゅ': ['myu', 'milyu', 'mixyu'], 'みょ': ['myo', 'milyo', 'mixyo'],
+      'りゃ': ['rya', 'rilya', 'rixya'], 'りゅ': ['ryu', 'rilyu', 'rixyu'], 'りょ': ['ryo', 'rilyo', 'rixyo'],
+      'ぎゃ': ['gya', 'gilya', 'gixya'], 'ぎゅ': ['gyu', 'gilyu', 'gixyu'], 'ぎょ': ['gyo', 'gilyo', 'gixyo'],
+      'じゃ': ['ja', 'zya', 'jya', 'jilya', 'jixya', 'zilya', 'zixya'],
+      'じゅ': ['ju', 'zyu', 'jyu', 'jilyu', 'jixyu', 'zilyu', 'zixyu'],
+      'じょ': ['jo', 'zyo', 'jyo', 'jilyo', 'jixyo', 'zilyo', 'zixyo'],
+      'しぇ': ['she', 'sye', 'shile', 'shixe', 'sile', 'sixe'],
+      'ちぇ': ['che', 'tye', 'cye', 'chile', 'chixe', 'tile', 'tixe'],
+      'じぇ': ['je', 'zye', 'jye', 'jile', 'jixe', 'zile', 'zixe'],
+      'にぇ': ['nye', 'nile', 'nixe'],
+      'ひぇ': ['hye', 'hile', 'hixe'],
+      'みぇ': ['mye', 'mile', 'mixe'],
+      'りぇ': ['rye', 'rile', 'rixe'],
+      'ぎぇ': ['gye', 'gile', 'gixe'],
+      'ぢゃ': ['dya', 'dilya', 'dixya'], 'ぢゅ': ['dyu', 'dilyu', 'dixyu'], 'ぢょ': ['dyo', 'dilyo', 'dixyo'],
+      'びゃ': ['bya', 'bilya', 'bixya'], 'びゅ': ['byu', 'bilya', 'bixyu'], 'びょ': ['byo', 'bilyo', 'bixyo'], 'びぇ': ['bye', 'bile', 'bixe'],
+      'ぴゃ': ['pya', 'pilya', 'pixya'], 'ぴゅ': ['pyu', 'pilya', 'pixyu'], 'ぴょ': ['pyo', 'pilyo', 'pixyo'], 'ぴぇ': ['pye', 'pile', 'pixe'],
+      'ふぁ': ['fa', 'fua', 'huxa', 'fula'], 'ふぃ': ['fi', 'fui', 'huxi', 'fuli'],
+      'ふぇ': ['fe', 'fue', 'huxe', 'fule'], 'ふぉ': ['fo', 'fuo', 'huxo', 'fulo'],
+      'てぃ': ['thi', 'texi', 'teli'], 'でぃ': ['dhi', 'dexi', 'deli'],
+      'とぅ': ['twu', 'toxu', 'tolu'], 'どぅ': ['dwu', 'doxu', 'dolu'],
+      'うぃ': ['wi', 'uxi', 'uli'], 'うぇ': ['we', 'uxe', 'ule'], 'うぉ': ['who', 'uxo', 'ulo'],
+      'くぁ': ['qa', 'kwa', 'kuxa', 'kula'], 'くぃ': ['qi', 'kwi', 'kuxi', 'kuli'],
+      'くぇ': ['qe', 'kwe', 'kuxe', 'kule'], 'くぉ': ['qo', 'kwo', 'kuxo', 'kulo'],
+      'つぁ': ['tsa', 'tuxa', 'tsuxa'], 'つぃ': ['tsi', 'tuxi', 'tsuxi'],
+      'つぇ': ['tse', 'tuxe', 'tsuxe'], 'つぉ': ['tso', 'tuxo', 'tsuxo'],
+      'ゔぁ': ['va', 'vuxa'], 'ゔぃ': ['vi', 'vuxi'], 'ゔ': ['vu'], 'ゔぇ': ['ve', 'vuxe'], 'ゔぉ': ['vo', 'vuxo'],
+      'ー': ['-'], '、': [','], '。': ['.'], '・': ['/'], '「': ['['], '」': [']'],
+      '（': ['('], '）': [')'], '！': ['!'], '？': ['?'], ' ': [' ']
+    };
+
+    /**
+     * Tokenizes a hiragana string into chunks, each with allowed romaji spellings.
+     * Supports marking masked ranges (for Quiz mode) so answer romaji is hidden until typed!
+     */
+    function tokenizeHiragana(hiraganaStr, maskRange = null) {
+      const tokens = [];
+      let i = 0;
+      const s = hiraganaStr.trim();
+
+      while (i < s.length) {
+        const ch = s[i];
+        const next = s[i + 1] || '';
+        const pair = ch + next;
+        const isMasked = maskRange ? (i >= maskRange.start && i < maskRange.end) : false;
+
+        // 1. Handle sokuon 'っ' followed by a consonant-starting kana
+        if (ch === 'っ' && next && KANA_MAP[next]) {
+          const nextPair = next + (s[i + 2] || '');
+          const targetKana = KANA_MAP[nextPair] ? nextPair : next;
+          const targetRomajis = KANA_MAP[targetKana];
+          const firstChars = [...new Set(targetRomajis.map(r => r[0]))];
+          const consonantStarts = firstChars.filter(c => !'aiueon'.includes(c));
+
+          if (consonantStarts.length > 0) {
+            tokens.push({
+              kana: 'っ',
+              options: [...consonantStarts, 'ltu', 'xtu', 'ltsu'],
+              currentOptionIndex: 0,
+              typed: '',
+              isMasked,
+              canSingleN: false
+            });
+            i += 1;
+            continue;
+          }
+        }
+
+        // 2. Handle digraphs (e.g., きゃ, しゃ, ふぁ)
+        if (next && KANA_MAP[pair]) {
+          tokens.push({
+            kana: pair,
+            options: [...KANA_MAP[pair]],
+            currentOptionIndex: 0,
+            typed: '',
+            isMasked,
+            canSingleN: false
+          });
+          i += 2;
+          continue;
+        }
+
+        // 3. Handle 'ん':
+        // If followed by a kana that does NOT start with vowel/y/n, a single 'n' is valid
+        // AND when user types 'n' followed by that next consonant (e.g. 'kinri'), 'n' auto-completes!
+        if (ch === 'ん') {
+          const nextPair = next + (s[i + 2] || '');
+          const nextKey = KANA_MAP[nextPair] ? nextPair : next;
+          const nextOptions = nextKey ? (KANA_MAP[nextKey] || [nextKey.toLowerCase()]) : [];
+          const nextStarts = nextOptions.map(o => o[0]);
+          const isAmbiguous = !next || nextStarts.some(c => 'aiueoyn'.includes(c));
+
+          tokens.push({
+            kana: 'ん',
+            options: isAmbiguous ? ['nn', "n'"] : ['n', 'nn', "n'"],
+            currentOptionIndex: 0,
+            typed: '',
+            isMasked,
+            canSingleN: !isAmbiguous
+          });
+          i += 1;
+          continue;
+        }
+
+        // 4. Single kana or alphanumeric/punctuation character
+        if (KANA_MAP[ch]) {
+          tokens.push({
+            kana: ch,
+            options: [...KANA_MAP[ch]],
+            currentOptionIndex: 0,
+            typed: '',
+            isMasked,
+            canSingleN: false
+          });
+        } else {
+          const lower = ch.toLowerCase();
+          tokens.push({
+            kana: ch,
+            options: [lower],
+            currentOptionIndex: 0,
+            typed: '',
+            isMasked,
+            canSingleN: false
+          });
+        }
+        i += 1;
+      }
+      return tokens;
+    }
+
+    /**
+     * ============================================================================
+     * 3. WEB AUDIO API SYNTHESIZER (MECHANICAL KEY CLICK & CHIMES)
+     * ============================================================================
+     */
+    let audioCtx = null;
+    let sfxEnabled = true;
+
+    function initAudio() {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+    }
+
+    function playKeySound(isCorrect) {
+      if (!sfxEnabled) return;
+      try {
+        initAudio();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        const now = audioCtx.currentTime;
+        if (isCorrect) {
+          // Crisp mechanical switch click
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(520 + Math.random() * 80, now);
+          osc.frequency.exponentialRampToValueAtTime(140, now + 0.035);
+          gain.gain.setValueAtTime(0.14, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.035);
+          osc.start(now);
+          osc.stop(now + 0.038);
+        } else {
+          // Subtle low thud on typo
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(145, now);
+          osc.frequency.linearRampToValueAtTime(95, now + 0.09);
+          gain.gain.setValueAtTime(0.16, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.09);
+          osc.start(now);
+          osc.stop(now + 0.095);
+        }
+      } catch (e) {}
+    }
+
+    function playCompleteChime() {
+      if (!sfxEnabled) return;
+      try {
+        initAudio();
+        const notes = [523.25, 659.25, 783.99, 1046.50]; // C5, E5, G5, C6
+        notes.forEach((freq, idx) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          const start = audioCtx.currentTime + idx * 0.055;
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, start);
+          gain.gain.setValueAtTime(0.12, start);
+          gain.gain.exponentialRampToValueAtTime(0.001, start + 0.25);
+          osc.start(start);
+          osc.stop(start + 0.26);
+        });
+      } catch (e) {}
+    }
+
+    function toggleSfx() {
+      sfxEnabled = !sfxEnabled;
+      document.getElementById('sfx-icon').textContent = sfxEnabled ? '🔊' : '🔇';
+      document.getElementById('sfx-label').textContent = sfxEnabled ? '効果音 ON' : '効果音 OFF';
+      showToast(sfxEnabled ? '打鍵効果音をONにしました' : '打鍵効果音をOFFにしました');
+    }
+
+    /**
+     * ============================================================================
+     * 4. GAME STATE & CORE ENGINE
+     * ============================================================================
+     */
+    const QUESTIONS_PER_SESSION = 5;
+
+    const state = {
+      mode: 'jp_normal', // 'jp_normal' | 'jp_quiz' | 'en_normal'
+      category: 'ALL',
+      allNews: [...BUILTIN_NEWS],
+      sessionQueue: [],
+      currentIndex: 0,
+      tokens: [],
+      currentTokenIdx: 0,
+      englishTarget: '',
+      englishTypedIdx: 0,
+      quizHintLevel: 0,
+      showEnTranslation: true,
+      startTime: null,
+      totalCorrectKeys: 0,
+      totalWrongKeys: 0,
+      combo: 0,
+      maxCombo: 0,
+      completedItems: []
+    };
+
+    // Initialize on load (with optional external news_data.json support for daily updates)
+    window.addEventListener('DOMContentLoaded', async () => {
+      updateModeTabStyles();
+      await loadExternalNewsIfAvailable();
+      resetSession();
+      setupKeyboardListeners();
+    });
+
+    /**
+     * Loads external './news_data.json' if placed in the same directory (e.g. updated daily via GitHub Actions).
+     * Falls back silently to BUILTIN_NEWS when running standalone or before creating news_data.json.
+     */
+    async function loadExternalNewsIfAvailable() {
+      try {
+        const res = await fetch(`./news_data.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) return;
+        const externalData = await res.json();
+        if (Array.isArray(externalData) && externalData.length > 0) {
+          state.allNews = [...externalData, ...BUILTIN_NEWS];
+          const badgeText = document.getElementById('edition-status-text');
+          if (badgeText) {
+            badgeText.textContent = `最新ニュース配信中 (${externalData.length}件追加)`;
+          }
+        }
+      } catch (e) {
+        // Standalone mode (no external JSON yet) - continue smoothly with BUILTIN_NEWS
+      }
+    }
+
+    function selectMode(newMode) {
+      state.mode = newMode;
+      updateModeTabStyles();
+      resetSession();
+    }
+
+    function changeCategory(newCat) {
+      state.category = newCat;
+      resetSession();
+    }
+
+    function updateModeTabStyles() {
+      const modes = ['jp_normal', 'jp_quiz', 'en_normal'];
+      modes.forEach(m => {
+        const el = document.getElementById(`tab-${m}`);
+        if (m === state.mode) {
+          el.className = 'mode-tab px-3 py-2 rounded-lg text-xs sm:text-sm font-extrabold transition flex flex-col sm:flex-row items-center justify-center gap-1.5 bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20';
+        } else {
+          el.className = 'mode-tab px-3 py-2 rounded-lg text-xs sm:text-sm font-bold transition flex flex-col sm:flex-row items-center justify-center gap-1.5 text-slate-400 hover:text-white hover:bg-slate-900';
+        }
+      });
+    }
+
+    function resetSession() {
+      window.speechSynthesis && window.speechSynthesis.cancel();
+
+      // Filter news by category
+      let pool = state.allNews;
+      if (state.category !== 'ALL') {
+        const filtered = state.allNews.filter(item => item.category === state.category);
+        if (filtered.length > 0) {
+          pool = filtered;
+        } else {
+          showToast('該当ジャンルの問題がまだないため全ジャンルから出題します');
+          document.getElementById('category-select').value = 'ALL';
+          state.category = 'ALL';
+        }
+      }
+
+      // Shuffle and pick up to QUESTIONS_PER_SESSION
+      const shuffled = [...pool].sort(() => Math.random() - 0.5);
+      state.sessionQueue = shuffled.slice(0, Math.min(QUESTIONS_PER_SESSION, shuffled.length));
+      state.currentIndex = 0;
+      state.startTime = null;
+      state.totalCorrectKeys = 0;
+      state.totalWrongKeys = 0;
+      state.combo = 0;
+      state.maxCombo = 0;
+      state.completedItems = [];
+
+      document.getElementById('results-screen').classList.add('hidden');
+      document.getElementById('game-arena').classList.remove('hidden');
+
+      loadCurrentQuestion();
+      updateHudStats();
+      focusHiddenInput();
+    }
+
+    function loadCurrentQuestion() {
+      const item = state.sessionQueue[state.currentIndex];
+      if (!item) return;
+
+      state.quizHintLevel = 0;
+      document.getElementById('news-category-badge').textContent = item.category;
+      document.getElementById('news-date-badge').textContent = `${item.date} NEWS BRIEF`;
+
+      const mainSentenceEl = document.getElementById('news-main-sentence');
+      const subClueEl = document.getElementById('news-sub-clue');
+      const hiraganaEl = document.getElementById('hiragana-guide');
+      const hintBtn = document.getElementById('btn-quiz-hint');
+      const enJaToggleBtn = document.getElementById('btn-toggle-en-ja');
+      const enTranslationBox = document.getElementById('en-translation-box');
+      const enJaTranslationText = document.getElementById('en-ja-translation-text');
+      const modePill = document.getElementById('mode-description-pill');
+      const contextLabel = document.getElementById('context-label');
+
+      if (state.mode === 'jp_normal') {
+        modePill.textContent = '日本語通常：要約文をローマ字入力';
+        contextLabel.textContent = 'AI時事ニュース要約（漢字・原文）';
+        hintBtn.classList.add('hidden');
+        enJaToggleBtn.classList.add('hidden');
+        enTranslationBox.classList.add('hidden');
+        subClueEl.classList.add('hidden');
+
+        mainSentenceEl.textContent = item.jpNormal.kanji;
+        hiraganaEl.textContent = item.jpNormal.hiragana;
+
+        state.tokens = tokenizeHiragana(item.jpNormal.hiragana);
+        state.currentTokenIdx = 0;
+      } else if (state.mode === 'jp_quiz') {
+        modePill.textContent = '日本語クイズ：穴あきを含む文章全体をタイピング';
+        contextLabel.textContent = '穴埋め時事クイズ（[ ？ ] を推理して文章全体を打とう）';
+        hintBtn.classList.remove('hidden');
+        enJaToggleBtn.classList.add('hidden');
+        enTranslationBox.classList.add('hidden');
+        // Highlight [ ？ ] nicely (without surrounding 「」 brackets)
+        const cleanMaskedSentence = item.jpQuiz.maskedSentence.replace(/「\[ ？ \]」/g, '[ ？ ]').replace(/[「」]/g, '');
+        const formattedMasked = cleanMaskedSentence.replace(
+          '[ ？ ]',
+          '<span class="inline-block px-2.5 py-0.5 mx-1 rounded-lg bg-amber-500/20 border border-amber-400/50 text-amber-300 font-extrabold">[ ？ ]</span>'
+        );
+        mainSentenceEl.innerHTML = formattedMasked;
+        subClueEl.textContent = item.jpQuiz.clue;
+
+        // Build full-sentence hiragana without 「」 brackets so brackets don't need to be typed
+        const rawFullHira = item.jpQuiz.fullSentenceHiragana || item.jpQuiz.answerHiragana;
+        const fullHira = rawFullHira.replace(/[「」]/g, '');
+        const ansHira = item.jpQuiz.answerHiragana.replace(/[「」]/g, '');
+        const ansStart = fullHira.indexOf(ansHira);
+        const maskRange = ansStart !== -1 ? { start: ansStart, end: ansStart + ansHira.length } : { start: 0, end: fullHira.length };
+
+        // Mask the answer portion in the hiragana guide so it's NOT spoiled!
+        if (ansStart !== -1) {
+          const prefixHira = fullHira.slice(0, ansStart);
+          const maskedDots = '●'.repeat(ansHira.length);
+          const suffixHira = fullHira.slice(ansStart + ansHira.length);
+          hiraganaEl.innerHTML = `${escapeHtml(prefixHira)}<span class="text-amber-300 font-bold tracking-widest mx-0.5">[${maskedDots}]</span>${escapeHtml(suffixHira)}`;
+        } else {
+          hiraganaEl.textContent = '🔒 ヒントボタンで読み仮名を表示できます';
+        }
+
+        state.tokens = tokenizeHiragana(fullHira, maskRange);
+        state.currentTokenIdx = 0;
+      } else if (state.mode === 'en_normal') {
+        modePill.textContent = '英語ニュース：英文＋日本語訳で学習';
+        contextLabel.textContent = 'Global News English Summary（英語ニュース要約）';
+        hintBtn.classList.add('hidden');
+        enJaToggleBtn.classList.remove('hidden');
+        subClueEl.classList.remove('hidden');
+
+        mainSentenceEl.textContent = item.enNormal.text;
+        enJaTranslationText.textContent = item.enNormal.jaTranslation;
+        updateEnTranslationVisibility();
+
+        subClueEl.innerHTML = `<span class="text-amber-300/90 font-semibold">📖 重要語彙:</span> ${escapeHtml(item.enNormal.vocabNote)}`;
+        hiraganaEl.textContent = 'Type the English news summary below:';
+
+        state.englishTarget = item.enNormal.text;
+        state.englishTypedIdx = 0;
+      }
+
+      renderTypingStream();
+      updateProgressBar();
+    }
+
+    function toggleEnTranslation() {
+      state.showEnTranslation = !state.showEnTranslation;
+      updateEnTranslationVisibility();
+      showToast(state.showEnTranslation ? '🇯🇵 日本語訳を表示しました' : '🙈 日本語訳を非表示にしました');
+      focusHiddenInput();
+    }
+
+    function updateEnTranslationVisibility() {
+      const box = document.getElementById('en-translation-box');
+      const label = document.getElementById('en-ja-toggle-label');
+      const btn = document.getElementById('btn-toggle-en-ja');
+
+      if (state.showEnTranslation && state.mode === 'en_normal') {
+        box.classList.remove('hidden');
+        label.textContent = '日本語訳 ON';
+        btn.classList.remove('bg-slate-800', 'text-slate-400', 'border-slate-700');
+        btn.classList.add('bg-emerald-500/15', 'text-emerald-300', 'border-emerald-500/40');
+      } else {
+        box.classList.add('hidden');
+        label.textContent = '日本語訳 OFF';
+        btn.classList.remove('bg-emerald-500/15', 'text-emerald-300', 'border-emerald-500/40');
+        btn.classList.add('bg-slate-800', 'text-slate-400', 'border-slate-700');
+      }
+    }
+
+    function revealQuizHint() {
+      const item = state.sessionQueue[state.currentIndex];
+      if (!item || state.mode !== 'jp_quiz') return;
+
+      const hiraganaEl = document.getElementById('hiragana-guide');
+      state.quizHintLevel++;
+
+      const fullHira = (item.jpQuiz.fullSentenceHiragana || item.jpQuiz.answerHiragana).replace(/[「」]/g, '');
+      const ansHira = item.jpQuiz.answerHiragana.replace(/[「」]/g, '');
+      const ansStart = fullHira.indexOf(ansHira);
+
+      if (state.quizHintLevel === 1) {
+        if (ansStart !== -1) {
+          const prefixHira = fullHira.slice(0, ansStart);
+          const suffixHira = fullHira.slice(ansStart + ansHira.length);
+          hiraganaEl.innerHTML = `${escapeHtml(prefixHira)}<span class="text-amber-300 font-bold underline decoration-amber-400/60 mx-0.5">${escapeHtml(ansHira)}</span>${escapeHtml(suffixHira)}`;
+        } else {
+          hiraganaEl.textContent = `💡 読み仮名ヒント: ${ansHira}`;
+        }
+        showToast('💡 穴埋め部分の読み仮名ヒントを表示しました');
+      } else {
+        // Unmask romaji characters in tokens as level 2 hint
+        state.tokens.forEach(t => { t.isMasked = false; });
+        renderTypingStream();
+        showToast('🔓 答えのローマ字ガイドを表示しました');
+      }
+      focusHiddenInput();
+    }
+
+    function renderTypingStream() {
+      const displayEl = document.getElementById('romaji-display');
+      if (!displayEl) return;
+
+      if (state.mode === 'en_normal') {
+        const target = state.englishTarget || '';
+        const idx = state.englishTypedIdx;
+        const typedPart = escapeHtml(target.slice(0, idx));
+        const currentChar = target[idx] !== undefined ? escapeHtml(target[idx] === ' ' ? '␣' : target[idx]) : '';
+        const remainingPart = escapeHtml(target.slice(idx + 1));
+
+        displayEl.innerHTML =
+          `<span class="text-emerald-400">${typedPart}</span>` +
+          (currentChar ? `<span class="bg-amber-400/25 text-amber-300 border-b-2 border-amber-400 px-0.5 rounded typing-caret">${currentChar}</span>` : '') +
+          `<span class="text-slate-500">${remainingPart}</span>`;
+        return;
+      }
+
+      // Japanese modes (jp_normal & jp_quiz)
+      let html = '';
+      state.tokens.forEach((token, idx) => {
+        const activeOption = token.options[token.currentOptionIndex] || token.options[0];
+        if (idx < state.currentTokenIdx) {
+          html += `<span class="text-emerald-400">${escapeHtml(token.typed || activeOption)}</span>`;
+        } else if (idx === state.currentTokenIdx) {
+          const typed = escapeHtml(token.typed);
+          const rawNextChar = activeOption[token.typed.length] || '';
+          const rawRest = activeOption.slice(token.typed.length + 1);
+
+          // If masked in Quiz mode, show '●' for untyped characters so answer isn't spoiled!
+          const displayNextChar = token.isMasked && rawNextChar ? '●' : rawNextChar;
+          const displayRest = token.isMasked ? '●'.repeat(rawRest.length) : rawRest;
+
+          html += `<span class="text-emerald-400">${typed}</span>`;
+          if (displayNextChar) {
+            html += `<span class="bg-amber-400/25 text-amber-300 border-b-2 border-amber-400 px-0.5 rounded typing-caret">${escapeHtml(displayNextChar)}</span>`;
+          }
+          html += `<span class="${token.isMasked ? 'text-amber-400/60' : 'text-slate-400'}">${escapeHtml(displayRest)}</span>`;
+        } else {
+          const displayFull = token.isMasked ? '●'.repeat(activeOption.length) : activeOption;
+          html += `<span class="${token.isMasked ? 'text-amber-400/50' : 'text-slate-500'}">${escapeHtml(displayFull)}</span>`;
+        }
+      });
+      displayEl.innerHTML = html;
+    }
+
+    function processKeyInput(rawChar) {
+      if (!document.getElementById('results-screen').classList.contains('hidden')) return;
+      if (!rawChar || rawChar.length !== 1) return;
+
+      if (!state.startTime) {
+        state.startTime = Date.now();
+      }
+
+      if (state.mode === 'en_normal') {
+        const expected = state.englishTarget[state.englishTypedIdx];
+        if (!expected) return;
+
+        if (rawChar === expected) {
+          state.englishTypedIdx++;
+          state.totalCorrectKeys++;
+          state.combo++;
+          state.maxCombo = Math.max(state.maxCombo, state.combo);
+          playKeySound(true);
+          renderTypingStream();
+          updateHudStats();
+
+          if (state.englishTypedIdx >= state.englishTarget.length) {
+            handleQuestionComplete();
+          }
+        } else {
+          handleTypo();
+        }
+        return;
+      }
+
+      // Japanese Romaji evaluation (flexible option matching + smart 'n' handling)
+      const ch = rawChar.toLowerCase();
+      const token = state.tokens[state.currentTokenIdx];
+      if (!token) return;
+
+      // Special smart handling for 'ん' when user already typed one 'n' (e.g. 'kinri'):
+      // If user types 'n' or "'" -> completes 'ん' as 'nn' or "n'".
+      // If user types the first letter of the NEXT token -> auto-commits 'ん' as 'n' and processes key for next token!
+      if (token.kana === 'ん' && token.typed === 'n' && token.canSingleN && ch !== 'n' && ch !== "'") {
+        const nextToken = state.tokens[state.currentTokenIdx + 1];
+        if (nextToken && nextToken.options.some(opt => opt.startsWith(ch))) {
+          token.currentOptionIndex = token.options.indexOf('n');
+          state.currentTokenIdx++;
+          // Recursively process this key for the next token!
+          processKeyInput(rawChar);
+          return;
+        }
+      }
+
+      const candidate = token.typed + ch;
+      const matchingOptionIdx = token.options.findIndex(opt => opt.startsWith(candidate));
+
+      if (matchingOptionIdx !== -1) {
+        token.currentOptionIndex = matchingOptionIdx;
+        token.typed = candidate;
+        state.totalCorrectKeys++;
+        state.combo++;
+        state.maxCombo = Math.max(state.maxCombo, state.combo);
+        playKeySound(true);
+
+        // Advance token if exact match completed (except when 'ん' has typed 'n' and can still accept second 'n')
+        const matchedOption = token.options[matchingOptionIdx];
+        const canExtendN = (token.kana === 'ん' && candidate === 'n' && token.options.includes('nn'));
+        if (matchedOption === candidate && !canExtendN) {
+          state.currentTokenIdx++;
+        }
+
+        renderTypingStream();
+        updateHudStats();
+
+        if (state.currentTokenIdx >= state.tokens.length) {
+          handleQuestionComplete();
+        }
+      } else {
+        handleTypo();
+      }
+    }
+
+    function handleTypo() {
+      state.totalWrongKeys++;
+      state.combo = 0;
+      playKeySound(false);
+      updateHudStats();
+
+      const typingBox = document.getElementById('typing-box');
+      typingBox.classList.remove('animate-shake', 'border-rose-500');
+      void typingBox.offsetWidth; // trigger reflow
+      typingBox.classList.add('animate-shake', 'border-rose-500');
+      setTimeout(() => {
+        typingBox.classList.remove('border-rose-500');
+      }, 220);
+    }
+
+    function handleQuestionComplete() {
+      playCompleteChime();
+      const finishedItem = state.sessionQueue[state.currentIndex];
+      state.completedItems.push(finishedItem);
+
+      // Brief visual flash of full answer in quiz mode
+      if (state.mode === 'jp_quiz') {
+        const mainSentenceEl = document.getElementById('news-main-sentence');
+        const cleanMasked = finishedItem.jpQuiz.maskedSentence.replace(/「\[ ？ \]」/g, '[ ？ ]').replace(/[「」]/g, '');
+        mainSentenceEl.innerHTML = cleanMasked.replace(
+          '[ ？ ]',
+          `<span class="inline-block px-2.5 py-0.5 mx-1 rounded-lg bg-emerald-500/20 border border-emerald-400 text-emerald-300 font-extrabold">${finishedItem.jpQuiz.answerKanji}</span>`
+        );
+      }
+
+      setTimeout(() => {
+        state.currentIndex++;
+        if (state.currentIndex < state.sessionQueue.length) {
+          loadCurrentQuestion();
+        } else {
+          showSessionResults();
+        }
+      }, 380);
+    }
+
+    function skipQuestion() {
+      const skippedItem = state.sessionQueue[state.currentIndex];
+      if (skippedItem) {
+        state.completedItems.push(skippedItem);
+      }
+      state.currentIndex++;
+      if (state.currentIndex < state.sessionQueue.length) {
+        loadCurrentQuestion();
+      } else {
+        showSessionResults();
+      }
+      focusHiddenInput();
+    }
+
+    function updateProgressBar() {
+      const total = state.sessionQueue.length || 1;
+      const current = Math.min(state.currentIndex + 1, total);
+      document.getElementById('stat-progress-text').textContent = `${current} / ${total}`;
+      const pct = ((state.currentIndex) / total) * 100;
+      document.getElementById('stat-progress-bar').style.width = `${Math.max(8, pct)}%`;
+    }
+
+    function updateHudStats() {
+      const elapsedMinutes = state.startTime ? Math.max((Date.now() - state.startTime) / 60000, 0.01) : 0;
+      const kpm = elapsedMinutes > 0 ? Math.round(state.totalCorrectKeys / elapsedMinutes) : 0;
+      const wpm = Math.round(kpm / 5);
+      const totalAttempts = state.totalCorrectKeys + state.totalWrongKeys;
+      const acc = totalAttempts > 0 ? Math.round((state.totalCorrectKeys / totalAttempts) * 100) : 100;
+
+      document.getElementById('stat-kpm').textContent = kpm;
+      document.getElementById('stat-wpm').textContent = wpm;
+      document.getElementById('stat-acc').textContent = acc;
+      document.getElementById('stat-combo').textContent = state.combo;
+    }
+
+    // Periodic timer update for live KPM/WPM
+    setInterval(() => {
+      if (state.startTime && document.getElementById('results-screen').classList.contains('hidden')) {
+        updateHudStats();
+      }
+    }, 500);
+
+    function showSessionResults() {
+      document.getElementById('stat-progress-bar').style.width = '100%';
+      document.getElementById('game-arena').classList.add('hidden');
+      document.getElementById('results-screen').classList.remove('hidden');
+
+      const elapsedMinutes = state.startTime ? Math.max((Date.now() - state.startTime) / 60000, 0.02) : 0.1;
+      const kpm = Math.round(state.totalCorrectKeys / elapsedMinutes);
+      const wpm = Math.round(kpm / 5);
+      const totalAttempts = state.totalCorrectKeys + state.totalWrongKeys;
+      const acc = totalAttempts > 0 ? Math.round((state.totalCorrectKeys / totalAttempts) * 100) : 100;
+
+      document.getElementById('res-kpm').textContent = kpm;
+      document.getElementById('res-wpm').textContent = wpm;
+      document.getElementById('res-acc').textContent = acc;
+      document.getElementById('res-max-combo').textContent = state.maxCombo;
+
+      const reviewList = document.getElementById('review-list');
+      reviewList.innerHTML = state.completedItems.map((item, idx) => {
+        if (state.mode === 'jp_normal') {
+          return `
+            <div class="bg-slate-950/90 border border-slate-800 rounded-2xl p-4 space-y-1.5">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-amber-400">#${idx + 1} ${item.category}</span>
+                <button onclick="speakText('${escapeAttr(item.jpNormal.kanji)}', 'ja-JP')" class="text-xs text-sky-400 hover:underline">🔊 聴く</button>
+              </div>
+              <p class="text-sm sm:text-base font-bold text-white">${escapeHtml(item.jpNormal.kanji)}</p>
+              <p class="text-xs text-slate-400">💡 ${escapeHtml(item.jpNormal.explanation)}</p>
+            </div>
+          `;
+        } else if (state.mode === 'jp_quiz') {
+          const solved = item.jpQuiz.maskedSentence.replace('[ ？ ]', `【${item.jpQuiz.answerKanji}】`);
+          return `
+            <div class="bg-slate-950/90 border border-slate-800 rounded-2xl p-4 space-y-1.5">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-amber-400">#${idx + 1} ${item.category}</span>
+                <span class="text-xs font-bold text-emerald-400">正解: ${escapeHtml(item.jpQuiz.answerKanji)}（${escapeHtml(item.jpQuiz.answerHiragana)}）</span>
+              </div>
+              <p class="text-sm sm:text-base font-bold text-white">${escapeHtml(solved)}</p>
+              <p class="text-xs text-slate-400">💡 ${escapeHtml(item.jpQuiz.explanation)}</p>
+            </div>
+          `;
+        } else {
+          return `
+            <div class="bg-slate-950/90 border border-slate-800 rounded-2xl p-4 space-y-1.5">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-amber-400">#${idx + 1} ${item.category}</span>
+                <button onclick="speakText('${escapeAttr(item.enNormal.text)}', 'en-US')" class="text-xs text-sky-400 hover:underline">🔊 Listen</button>
+              </div>
+              <p class="text-sm sm:text-base font-bold text-white font-mono-code">${escapeHtml(item.enNormal.text)}</p>
+              <p class="text-xs text-emerald-300">🇯🇵 ${escapeHtml(item.enNormal.jaTranslation)}</p>
+              <p class="text-xs text-slate-400">📖 ${escapeHtml(item.enNormal.vocabNote)}</p>
+            </div>
+          `;
+        }
+      }).join('');
+    }
+
+    /**
+     * ============================================================================
+     * 5. KEYBOARD & FOCUS MANAGEMENT
+     * ============================================================================
+     */
+    function focusHiddenInput() {
+      const inp = document.getElementById('hidden-typing-input');
+      if (inp) inp.focus();
+    }
+
+    function setupKeyboardListeners() {
+      const hiddenInput = document.getElementById('hidden-typing-input');
+      const focusOverlay = document.getElementById('focus-overlay');
+
+      hiddenInput.addEventListener('focus', () => {
+        focusOverlay.classList.add('hidden');
+      });
+
+      hiddenInput.addEventListener('blur', () => {
+        focusOverlay.classList.remove('hidden');
+      });
+
+      // Capture typing via hidden input (works on mobile & desktop)
+      hiddenInput.addEventListener('input', (e) => {
+        const val = hiddenInput.value;
+        if (val && val.length > 0) {
+          for (const ch of val) {
+            processKeyInput(ch);
+          }
+          hiddenInput.value = '';
+        }
+      });
+
+      // Global shortcuts (Tab for TTS, Esc for Reset, auto-focus on keypress)
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'Tab') {
+          e.preventDefault();
+          speakCurrentNews();
+          return;
+        }
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          resetSession();
+          return;
+        }
+        if (document.activeElement !== hiddenInput && e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) {
+          focusHiddenInput();
+        }
+      });
+    }
+
+    /**
+     * ============================================================================
+     * 6. WEB SPEECH API (TEXT-TO-SPEECH NEWS READER)
+     * ============================================================================
+     */
+    function speakCurrentNews() {
+      const item = state.sessionQueue[state.currentIndex];
+      if (!item) return;
+
+      if (state.mode === 'jp_normal') {
+        speakText(item.jpNormal.kanji, 'ja-JP');
+      } else if (state.mode === 'jp_quiz') {
+        // Read clue without spoiling answer
+        const safeText = item.jpQuiz.maskedSentence.replace('[ ？ ]', 'まるまる');
+        speakText(safeText, 'ja-JP');
+      } else {
+        speakText(item.enNormal.text, 'en-US');
+      }
+      focusHiddenInput();
+    }
+
+    function speakText(text, lang) {
+      if (!('speechSynthesis' in window)) {
+        showToast('お使いのブラウザは音声読み上げに対応していません');
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = lang;
+      utterance.rate = lang === 'en-US' ? 0.95 : 1.05;
+      window.speechSynthesis.speak(utterance);
+      showToast('🗣️ ニュース音声を読み上げ中...');
+    }
+
+    /**
+     * ============================================================================
+     * 7. UTILITIES
+     * ============================================================================
+     */
+    let toastTimer = null;
+    function showToast(message) {
+      const box = document.getElementById('toast-box');
+      const content = document.getElementById('toast-content');
+      content.textContent = message;
+      box.classList.remove('opacity-0', 'translate-y-2');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.add('opacity-0', 'translate-y-2');
+      }, 2600);
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return str
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function escapeAttr(str) {
+      if (!str) return '';
+      return str.replace(/'/g, "\\'").replace(/"/g, '&quot;');
+    }
+  </script>
+</body>
+</html>
