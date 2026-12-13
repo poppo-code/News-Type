@@ -1,4 +1,5 @@
 import os
+import re
 import json
 import datetime
 import feedparser
@@ -16,6 +17,9 @@ RSS_FEEDS = [
 ]
 
 OUTPUT_FILE = "news_data.json"
+
+# あなたのプランで最高性能の最新モデル（gemini-4-hydrogen）を使用
+MODEL_NAME = "gemini-4-hydrogen"
 
 
 def fetch_latest_headlines(per_category=7):
@@ -35,8 +39,36 @@ def fetch_latest_headlines(per_category=7):
     return articles
 
 
+def katakana_to_hiragana(text: str) -> str:
+    """カタカナをひらがなに正規化し、不要な空白やカギ括弧を除去する"""
+    if not text:
+        return ""
+    zen_to_han = str.maketrans(
+        "０１２３４５６７８９ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ",
+        "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
+    )
+    text = text.translate(zen_to_han)
+    result = []
+    for ch in text:
+        code = ord(ch)
+        if 0x30A1 <= code <= 0x30F6:
+            result.append(chr(code - 0x60))
+        else:
+            result.append(ch)
+    cleaned = "".join(result)
+    cleaned = re.sub(r"[「」『』\s　]", "", cleaned)
+    return cleaned
+
+
+def is_valid_hiragana_reading(text: str) -> bool:
+    """読み仮名に漢字や未変換の英数字が残っていないか厳格チェックする"""
+    if not text:
+        return False
+    return bool(re.fullmatch(r"[ぁ-んー、。・！？]+", text))
+
+
 def generate_typing_questions(articles):
-    """Gemini APIを使って、取得したニュースをタイピング3モード用のJSONに変換する"""
+    """Gemini 4 Hydrogen で20問（4ジャンル×5問）を高精度に生成する"""
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
         raise RuntimeError("環境変数 GEMINI_API_KEY が設定されていません。")
@@ -47,17 +79,20 @@ def generate_typing_questions(articles):
     ).strftime("%Y.%m.%d")
 
     prompt = f"""
-あなたは時事ニュース学習タイピングアプリの作問AIです。
+あなたはプロの日本語校正者兼・時事ニュースタイピングアプリの作問AIです。
 以下の最新ニュース一覧から、タイピング練習と時事勉強に最適な**20問（4ジャンル×各5問）**を作成し、指定のJSON配列フォーマットのみで出力してください。
 
-【厳守ルール】
-1. 4ジャンル（「経済・ビジネス」「テクノロジー・AI」「国際・政治」「社会・環境」）からそれぞれ正確に5問ずつ、合計20問作成すること。
-2. jpNormal.hiragana と jpQuiz.fullSentenceHiragana と jpQuiz.answerHiragana は、必ず「ひらがな・カタカナ（長音ー）・句読点（、。）・半角英数字」のみで構成し、漢字・スペース・カギ括弧「」は絶対に含めないこと。
-3. jpQuiz.maskedSentence は重要キーワード1箇所だけを `[ ？ ]` に置き換えた文にすること（カギ括弧「」は使わない）。
-4. jpQuiz.fullSentenceKanji は `[ ？ ]` に answerKanji を当てはめた完全な文にすること。
-5. jpQuiz.fullSentenceHiragana の中に、必ず jpQuiz.answerHiragana がそのままの文字列で含まれていること。
-6. enNormal.text は自然な英語ニュース要約1文（60〜110文字程度）、enNormal.jaTranslation はその自然な日本語訳にすること。
-7. date は "{today_str}" にすること。
+【最優先・絶対厳守ルール（ふりがな・ローマ字ズレ防止）】
+1. 4ジャンル（「経済・ビジネス」「テクノロジー・AI」「国際・政治」「社会・環境」）からそれぞれ5問ずつ、合計20問作成すること。
+2. `jpNormal.hiragana` と `jpQuiz.fullSentenceHiragana` と `jpQuiz.answerHiragana` は、**100%純粋なひらがな（と長音「ー」、句読点「、。」）のみ**で書くこと。
+   - **数字は必ず読み方のひらがなに展開すること**（例：`10%` → `じゅっぱーせんと`、`2026年` → `にせんにじゅうろくねん`、`3社` → `さんしゃ`）。
+   - **アルファベット・略語も必ず発音通りのひらがなに展開すること**（例：`AI` → `えーあい`、`GDP` → `じーでぃーぴー`、`IT` → `あいてぃー`、`EV` → `いーぶい`）。
+   - **漢字・半角英数字・全角英数字・スペース・カギ括弧「」は1文字も残さないこと。**
+   - 文脈に即した正しい読み仮名にすること（例：「行う」→「おこなう」、「市場」→「しじょう」または「いちば」、「日本」→「にほん」）。
+3. `jpQuiz.maskedSentence` は重要キーワード1箇所だけを `[ ？ ]` に置き換えた文にすること（カギ括弧「」は使わない）。
+4. `jpQuiz.fullSentenceHiragana` の中に、必ず `jpQuiz.answerHiragana` が完全一致の文字列として含まれていること。
+5. `enNormal.text` は自然な英語ニュース要約1文（60〜110文字程度）、`enNormal.jaTranslation` はその自然な日本語訳にすること。
+6. `date` は "{today_str}" にすること。
 
 【元ニュース一覧】
 {json.dumps(articles, ensure_ascii=False, indent=2)}
@@ -91,20 +126,48 @@ def generate_typing_questions(articles):
 ]
 """
 
+    print(f"モデル [{MODEL_NAME}] で作問を実行中...")
     response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
+        model=MODEL_NAME,
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
-            temperature=0.4,
+            temperature=0.2,
             max_output_tokens=16384,
         ),
     )
 
-    new_questions = json.loads(response.text)
-    if not isinstance(new_questions, list):
-        raise ValueError("Geminiの応答がJSON配列ではありませんでした。")
-    return new_questions
+    raw_questions = json.loads(response.text)
+    if not isinstance(raw_questions, list) or len(raw_questions) == 0:
+        raise RuntimeError("JSON配列が空でした。")
+
+    print(f"モデル [{MODEL_NAME}] で {len(raw_questions)}問 の生成に成功！")
+
+    validated_questions = []
+    for idx, item in enumerate(raw_questions):
+        try:
+            jp_norm_hira = katakana_to_hiragana(item["jpNormal"]["hiragana"])
+            jp_quiz_full_hira = katakana_to_hiragana(item["jpQuiz"]["fullSentenceHiragana"])
+            jp_quiz_ans_hira = katakana_to_hiragana(item["jpQuiz"]["answerHiragana"])
+
+            if not (is_valid_hiragana_reading(jp_norm_hira)
+                    and is_valid_hiragana_reading(jp_quiz_full_hira)
+                    and is_valid_hiragana_reading(jp_quiz_ans_hira)):
+                print(f"[SKIP] #{idx+1} 読み仮名に不正文字が残っていたため除外: {jp_norm_hira}")
+                continue
+
+            if jp_quiz_ans_hira not in jp_quiz_full_hira:
+                print(f"[SKIP] #{idx+1} クイズの答えひらがなが全文と一致しないため除外")
+                continue
+
+            item["jpNormal"]["hiragana"] = jp_norm_hira
+            item["jpQuiz"]["fullSentenceHiragana"] = jp_quiz_full_hira
+            item["jpQuiz"]["answerHiragana"] = jp_quiz_ans_hira
+            validated_questions.append(item)
+        except Exception as e:
+            print(f"[SKIP] #{idx+1} フォーマット検証エラー: {e}")
+
+    return validated_questions
 
 
 def main():
@@ -114,14 +177,16 @@ def main():
         print("記事が取得できなかったため終了します。")
         return
 
-    print(f"2. {len(articles)}件の記事からGeminiで20問（4ジャンル×5問）生成中...")
+    print(f"2. {len(articles)}件の記事から {MODEL_NAME} で20問を生成中...")
     new_items = generate_typing_questions(articles)
 
-    # 毎日フレッシュな問題にするため、前日の問題は残さず最新20問で丸ごと上書き
+    if not new_items:
+        raise RuntimeError("有効な問題が0件だったため保存を中止しました。")
+
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(new_items, f, ensure_ascii=False, indent=2)
 
-    print(f"3. 完了！ 最新の {len(new_items)}問 で {OUTPUT_FILE} を更新しました。")
+    print(f"3. 完了！ 検証済みの最新 {len(new_items)}問 で {OUTPUT_FILE} を更新しました。")
 
 
 if __name__ == "__main__":
