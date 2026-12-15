@@ -1,37 +1,5 @@
 [
   {
-    "id": "auto-2026.12.14-経済・ビジネス-c8701a4b",
-    "category": "経済・ビジネス",
-    "date": "2026.12.12",
-    "jpNormal": {
-      "kanji": "この報告は、令和8年4月1日以降令和8年9月30日までの間を中心として取りまとめられました。",
-      "hiragana": "このほうこくは、れいわはちねんしがつついたちいこうれいわはちねんくがつさんじゅうにちまでのあいだをちゅうしんとしてとりまとめられました。",
-      "explanation": "令和8年12月の報告資料として公表されたもので、令和8年4月1日以降令和8年9月30日までの間を中心に取りまとめられました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "破綻金融機関の処理措置に関する報告の所管は、金融庁の銀行・証券監督局総務課[ ？ ]です。",
-      "fullSentenceKanji": "破綻金融機関の処理措置に関する報告の所管は、金融庁の銀行・証券監督局総務課信用機構対応室です。",
-      "fullSentenceHiragana": "はたんきんゆうきかんのしょりそちにかんするほうこくのしょかんは、きんゆうちょうのぎんこうしょうけんかんとくきょくそうむかしんようきこうたいおうしつです。",
-      "clue": "今回の報告を所管する担当部署（漢字7文字）",
-      "answerKanji": "信用機構対応室",
-      "answerHiragana": "しんようきこうたいおうしつ",
-      "explanation": "銀行・証券監督局総務課信用機構対応室が所管しており、金融行政等の一般的な質問は金融サービス利用者相談室で受け付けています。"
-    },
-    "enNormal": {
-      "text": "The Financial Services Agency compiled the report covering April 1 to September 30, Reiwa 8.",
-      "jaTranslation": "金融庁は、令和8年4月1日以降、9月30日までの期間を対象として報告を取りまとめました。",
-      "vocabNote": "compile（取りまとめる）、cover（〜を対象とする）、period（期間）"
-    },
-    "delivered": "2026.12.14",
-    "source": {
-      "name": "金融庁",
-      "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
-      "license": "PDL1.0",
-      "attribution": "出典：金融庁『破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。』（https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html）を加工してAIで作成"
-    }
-  },
-  {
     "id": "auto-2026.12.14-テクノロジー・AI-d6629229",
     "category": "テクノロジー・AI",
     "date": "2026.12.15",
@@ -61,70 +29,6 @@
       "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html",
       "license": "PDL1.0",
       "attribution": "出典：総務省『「AIによるリスク」の検討ワーキンググループ（第4回）』（https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-国際・政治-e27415e9",
-    "category": "国際・政治",
-    "date": "2026.12.11",
-    "jpNormal": {
-      "kanji": "街路や公園など4事業の17都市における進捗率の平均は72.0%となり、下水道事業は計画の見直しで低下した。",
-      "hiragana": "がいろやこうえんなどよんじぎょうのじゅうななとしにおけるしんちょくりつのへいきんはななじゅうにてんぜろぱーせんととなり、げすいどうじぎょうはけいかくのみなおしでていかした。",
-      "explanation": "街路・下水道・土地区画整理・公園の4事業が対象で、下水道事業では複数都市における全体計画の見直しが影響しました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "下水道事業では、複数都市における[ ？ ]の見直しにより、事業の進捗率が低下した。",
-      "fullSentenceKanji": "下水道事業では、複数都市における全体計画の見直しにより、事業の進捗率が低下した。",
-      "fullSentenceHiragana": "げすいどうじぎょうでは、ふくすうとしにおけるぜんたいけいかくのみなおしにより、じぎょうのしんちょくりつがていかした。",
-      "clue": "部分的なものではなく、事業全体の枠組みを示す計画を指す言葉です。",
-      "answerKanji": "全体計画",
-      "answerHiragana": "ぜんたいけいかく",
-      "explanation": "17都市における街路・下水道・土地区画整理・公園の4事業の平均進捗率は72.0%で、下水道事業では全体計画の見直しが低下要因となりました。"
-    },
-    "enNormal": {
-      "text": "Four projects across 17 cities averaged 72.0% progress, while sewerage progress fell due to plan revisions.",
-      "jaTranslation": "17都市における4事業の平均進捗率は72.0%で、下水道事業は計画の見直しにより進捗率が低下しました。",
-      "vocabNote": "average: 平均する / sewerage: 下水道 / plan revision: 計画の見直し"
-    },
-    "delivered": "2026.12.14",
-    "source": {
-      "name": "国土交通省",
-      "title": "広島平和記念都市建設事業進捗状況報告書等の国会報告について",
-      "url": "http://www.mlit.go.jp/report/press/toshi07_hh_000304.html",
-      "license": "PDL1.0",
-      "attribution": "出典：国土交通省『広島平和記念都市建設事業進捗状況報告書等の国会報告について』（http://www.mlit.go.jp/report/press/toshi07_hh_000304.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-社会・環境-0e7f130e",
-    "category": "社会・環境",
-    "date": "2026.12.11",
-    "jpNormal": {
-      "kanji": "12月10日にタスクフォースは東京電力福島第一原子力発電所を訪れ、高台から廃炉の進捗状況や関連設備を現場確認しました。",
-      "hiragana": "じゅうにがつとおかにたすくふぉーすはとうきょうでんりょくふくしまだいいちげんしりょくはつでんしょをおとずれ、たかだいからはいろのしんちょくじょうきょうやかんれんせつびをげんばかくにんしました。",
-      "explanation": "IAEAタスクフォースは12月10日に現地調査を行い、ALPS処理水移送建屋や放水立坑といった関連設備に加え、タンクの解体を実施中のJ8エリアや解体が完了したJ9エリアを確認しました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "タスクフォースは1号機から4号機までを俯瞰できる高台を訪れ、[ ？ ]の進捗状況について東京電力から説明を受けました。",
-      "fullSentenceKanji": "タスクフォースは1号機から4号機までを俯瞰できる高台を訪れ、廃炉の進捗状況について東京電力から説明を受けました。",
-      "fullSentenceHiragana": "たすくふぉーすはいちごうきからよんごうきまでをふかんできるたかだいをおとずれ、はいろのしんちょくじょうきょうについてとうきょうでんりょくからせつめいをうけました。",
-      "clue": "原子炉の運転を終了し解体や整理を進めること",
-      "answerKanji": "廃炉",
-      "answerHiragana": "はいろ",
-      "explanation": "現地調査では、1号機から4号機までを俯瞰できるブルーデッキと呼ばれる高台を訪れ、東京電力から廃炉の進捗状況や現地の最新状況について説明を受けました。"
-    },
-    "enNormal": {
-      "text": "The task force inspected the Fukushima Daiichi nuclear plant and checked the progress of decommissioning.",
-      "jaTranslation": "タスクフォースは福島第一原子力発電所を視察し、廃炉の進捗状況を確認しました。",
-      "vocabNote": "inspect: 視察する、検査する / decommissioning: 廃炉"
-    },
-    "delivered": "2026.12.14",
-    "source": {
-      "name": "経済産業省",
-      "title": "IAEAタスクフォースにより、放出開始後7回目となるALPS処理水の海洋放出に関する安全性レビューミッションが行われました",
-      "url": "https://www.meti.go.jp/press/2026/12/20261211001.html",
-      "license": "PDL1.0",
-      "attribution": "出典：経済産業省『IAEAタスクフォースにより、放出開始後7回目となるALPS処理水の海洋放出に関する安全性レビューミッションが行われました』（https://www.meti.go.jp/press/2026/12/20261211001.html）を加工してAIで作成"
     }
   }
 ]
