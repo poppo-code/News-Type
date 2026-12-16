@@ -1,34 +1,34 @@
 [
   {
-    "id": "auto-2026.12.14-テクノロジー・AI-d6629229",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.15",
+    "id": "auto-2026.12.16-経済・ビジネス-db731624",
+    "category": "経済・ビジネス",
+    "date": "2026.12.16",
     "jpNormal": {
-      "kanji": "第4回の議題には、AIエージェント等とフィジカルAIのリスクについての項目があります。",
-      "hiragana": "だいよんかいのぎだいには、えーあいえーじぇんととうとふぃじかるえーあいのりすくについてのこうもくがあります。",
-      "explanation": "総務省の第4回ワーキンググループでは、AIエージェント等とフィジカルAIのリスクについてが議題の一つとして挙げられています。"
+      "kanji": "次年度の実施計画の策定に向けて、評価対象とする施策や方法について意見を広く募集している。",
+      "hiragana": "じねんどのじっしけいかくのさくていにむけて、ひょうかたいしょうとするせさくやほうほうについていけいをひろくぼしゅうしている。",
+      "explanation": "次年度の実施計画に向けて意見を募集していることについての説明文です。"
     },
     "jpQuiz": {
-      "maskedSentence": "各リスクに対する対策について取り上げられ、資料として[ ？ ]のリスク対策一覧が示されています。",
-      "fullSentenceKanji": "各リスクに対する対策について取り上げられ、資料として構成員限りのリスク対策一覧が示されています。",
-      "fullSentenceHiragana": "かくりすくにたいするたいさくについてとりあげられ、しりょうとしてこうせいいんかぎりのりすくたいさくいちらんがしめされています。",
-      "clue": "会議のメンバーのみに限定されていることを示す表現（漢字5文字）",
-      "answerKanji": "構成員限り",
-      "answerHiragana": "こうせいいんかぎり",
-      "explanation": "第4回では各リスクに対する対策が議題とされており、資料1の事務局説明資料および資料2の別添リスク対策一覧はいずれも構成員限りとされています。"
+      "maskedSentence": "金融庁は次年度の実施計画の参考とするため、広く[ ？ ]を募集することとしました。",
+      "fullSentenceKanji": "金融庁は次年度の実施計画の参考とするため、広くご意見を募集することとしました。",
+      "fullSentenceHiragana": "きんゆうちょうはじねんどのじっしけいかくのさんこうとするため、ひろくごいけんをぼしゅうすることとしました。",
+      "clue": "施策や測定指標について一般から広く募るものです",
+      "answerKanji": "ご意見",
+      "answerHiragana": "ごいけん",
+      "explanation": "実施計画等の参考とするため、評価対象の施策等について広く意見を募集しています。"
     },
     "enNormal": {
-      "text": "The fourth meeting agenda covers risks of AI agents and physical AI along with risk countermeasures.",
-      "jaTranslation": "第4回会合の議題は、AIエージェントとフィジカルAIのリスクおよびリスク対策を扱っています。",
-      "vocabNote": "agenda: 議題 / physical AI: フィジカルAI / countermeasure: 対策"
+      "text": "The agency decided to collect public opinions widely regarding the evaluation methods.",
+      "jaTranslation": "同庁は評価方法に関して広く意見を募集することに決定しました。",
+      "vocabNote": "collect opinions: 意見を募集する、regarding: 〜に関して"
     },
-    "delivered": "2026.12.14",
+    "delivered": "2026.12.16",
     "source": {
-      "name": "総務省",
-      "title": "「AIによるリスク」の検討ワーキンググループ（第4回）",
-      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html",
+      "name": "金融庁",
+      "title": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/20261215/20261215.html",
       "license": "PDL1.0",
-      "attribution": "出典：総務省『「AIによるリスク」の検討ワーキンググループ（第4回）』（https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html）を加工してAIで作成"
+      "attribution": "出典：金融庁『「令和８年度金融庁政策評価実施計画」の策定について公表しました。』（https://www.fsa.go.jp/news/r8/20261215/20261215.html）を加工してAIで作成"
     }
   }
 ]
