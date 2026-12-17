@@ -30,5 +30,101 @@
       "license": "PDL1.0",
       "attribution": "出典：金融庁『「令和８年度金融庁政策評価実施計画」の策定について公表しました。』（https://www.fsa.go.jp/news/r8/20261215/20261215.html）を加工してAIで作成"
     }
+  },
+  {
+    "id": "auto-2026.12.17-経済・ビジネス-1a113801",
+    "category": "経済・ビジネス",
+    "date": "2026.12.17",
+    "jpNormal": {
+      "kanji": "金融庁の広報誌では、監査監督機関国際フォーラム代表理事会の日本開催やフランスビジネススクールの来訪が取り上げられています。",
+      "hiragana": "きんゆうちょうのこうほうしでは、かんさかんとくきかんこくさいふぉーらむだいひょうりじかいのにほんかいさいやふらんすびじねすすくーるのらいほうがとりあげられています。",
+      "explanation": "第280号では、監査監督機関国際フォーラム（IFIAR）代表理事会及びグローバル監査品質WGの日本開催や、フランスビジネススクールESCPの来訪が掲載されています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "金融庁広報誌の連載企画では、金融庁職員が[ ？ ]について国際部門編として語っています。",
+      "fullSentenceKanji": "金融庁広報誌の連載企画では、金融庁職員が金融行政の実務について国際部門編として語っています。",
+      "fullSentenceHiragana": "きんゆうちょうこうほうしのれんさいきかくでは、きんゆうちょうしょくいんがきんゆうぎょうせいのじつむについてこくさいぶもんへんとしてかたっています。",
+      "clue": "金融庁の現場における実際の業務",
+      "answerKanji": "金融行政の実務",
+      "answerHiragana": "きんゆうぎょうせいのじつむ",
+      "explanation": "第280号の連載企画として、金融庁職員が金融行政の実務を語る国際部門編の第一回が公開されています。"
+    },
+    "enNormal": {
+      "text": "Issue 280 covers the IFIAR board meeting in Japan and a visit by French business school ESCP.",
+      "jaTranslation": "第280号では、日本でのIFIAR代表理事会やフランスのビジネススクールESCPの来訪が取り上げられています。",
+      "vocabNote": "cover: 取り上げる、扱う / board meeting: 理事会 / visit: 来訪"
+    },
+    "delivered": "2026.12.17",
+    "source": {
+      "name": "金融庁",
+      "title": "金融庁広報誌アクセスＦＳＡ第280号（2026年12月号）を発行しました。",
+      "url": "https://www.fsa.go.jp/access/index.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『金融庁広報誌アクセスＦＳＡ第280号（2026年12月号）を発行しました。』（https://www.fsa.go.jp/access/index.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.17-テクノロジー・AI-e26f1582",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.17",
+    "jpNormal": {
+      "kanji": "ガイドブックでは、安全性優先や人間中心などの基本方針をまとめています。",
+      "hiragana": "がいどぶっくでは、あんぜんせいゆうせんやにんげんちゅうしんなどのきほんほうしんをまとめています。",
+      "explanation": "AI駆動開発における4つの基本方針についての説明です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "本ガイドブックは考え方とルールと[ ？ ]の2部で構成されています。",
+      "fullSentenceKanji": "本ガイドブックは考え方とルールと実践のための参考例とチェックリストの2部で構成されています。",
+      "fullSentenceHiragana": "ほんがいどぶっくはかんがえかたかるとるーるとじっせんのためのさんこうれいとちぇっくりすとのにぶでこうせいされています。",
+      "clue": "ガイドブックの第2部の名称に含まれる要素",
+      "answerKanji": "実践のための参考例とチェックリスト",
+      "answerHiragana": "じっせんのためのさんこうれいとちぇっくりすと",
+      "explanation": "ガイドブックの構成は考え方とルール、および実践のための参考例とチェックリストの2部から成り立っています。"
+    },
+    "enNormal": {
+      "text": "The guideline consists of two parts including basic rules and reference examples with checklists.",
+      "jaTranslation": "このガイドラインは、基本ルールとチェックリスト付きの参考例を含む2部で構成されています。",
+      "vocabNote": "consist of: 構成されている, reference example: 参考例"
+    },
+    "delivered": "2026.12.17",
+    "source": {
+      "name": "デジタル庁",
+      "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
+      "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します』（https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.17-社会・環境-1e545f5d",
+    "category": "社会・環境",
+    "date": "2026.12.16",
+    "jpNormal": {
+      "kanji": "NIPPON防災資産の第３回認定式が十二月二十一日に開催されます。",
+      "hiragana": "にっぽんぼうさいしさんのだいさんかいにんていしきがじゅうにがつにじゅういちにちにかいさいされます。",
+      "explanation": "NIPPON防災資産の第３回認定式が１２月２１日に開催される予定です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "NIPPON防災資産の第３回認定式は[ ？ ]に開催されます。",
+      "fullSentenceKanji": "NIPPON防災資産の第３回認定式は１２月２１日に開催されます。",
+      "fullSentenceHiragana": "にっぽんぼうさいしさんのだいさんかいにんていしきはじゅうにがつにじゅういちにちにかいさいされます。",
+      "clue": "認定式が開催される日",
+      "answerKanji": "１２月２１日",
+      "answerHiragana": "じゅうにがつにじゅういちにち",
+      "explanation": "第３回認定式は１２月２１日に開催されます。"
+    },
+    "enNormal": {
+      "text": "The third certification ceremony for Nippon disaster prevention assets will be held on December twenty first.",
+      "jaTranslation": "NIPPON防災資産の第３回認定式が１２月２１日に開催されます。",
+      "vocabNote": "certification ceremony is 認定式."
+    },
+    "delivered": "2026.12.17",
+    "source": {
+      "name": "国土交通省",
+      "title": "「NIPPON防災資産」の第３回認定式を開催します〜新たに４件を認定し、災害の記憶と教訓を未来へ〜",
+      "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001378.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『「NIPPON防災資産」の第３回認定式を開催します〜新たに４件を認定し、災害の記憶と教訓を未来へ〜』（http://www.mlit.go.jp/report/press/mizukokudo03_hh_001378.html）を加工してAIで作成"
+    }
   }
 ]

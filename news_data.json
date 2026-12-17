@@ -1,5 +1,101 @@
 [
   {
+    "id": "auto-2026.12.17-経済・ビジネス-17eacd7b",
+    "category": "経済・ビジネス",
+    "date": "2026.12.17",
+    "jpNormal": {
+      "kanji": "金融庁は2026年12月17日、ウェブサイト上の広報誌アクセスFSAの第280号を発行しました。",
+      "hiragana": "きんゆうちょうはにせんにじゅうろくねんじゅうにがつじゅうしちにち、うぇぶさいとじょうのこうほうしあくせすえふえすえーのだいにひゃくはちじゅうごうをはっこうしました。",
+      "explanation": "金融庁は、同庁のホットな情報に直ちにアクセスできるウェブサイト上の広報誌としてアクセスFSAを公開しており、2026年12月17日に第280号を発行しました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "金融庁の広報誌では、[ ？ ]の促進と金融の円滑化に関する意見交換会の開催が扱われています。",
+      "fullSentenceKanji": "金融庁の広報誌では、事業者支援の促進と金融の円滑化に関する意見交換会の開催が扱われています。",
+      "fullSentenceHiragana": "きんゆうちょうのこうほうしでは、じぎょうしゃしえんのそくしんときんゆうのえんかつかにかんするいけんこうかんかいのかいさいがあつかわれています。",
+      "clue": "事業を行う者へのサポート",
+      "answerKanji": "事業者支援",
+      "answerHiragana": "じぎょうしゃしえん",
+      "explanation": "2026年12月17日発行の第280号には、事業者支援の促進及び金融の円滑化に関する意見交換会の開催がHTML版とPDF版で掲載されています。"
+    },
+    "enNormal": {
+      "text": "The Financial Services Agency published issue 280 of Access FSA on its website on December 17, 2026.",
+      "jaTranslation": "金融庁は2026年12月17日、ウェブサイト上でアクセスFSA第280号を発行しました。",
+      "vocabNote": "publish: 発行する / issue: 号 / website: ウェブサイト"
+    },
+    "delivered": "2026.12.17",
+    "source": {
+      "name": "金融庁",
+      "title": "金融庁広報誌アクセスＦＳＡ第280号（2026年12月号）を発行しました。",
+      "url": "https://www.fsa.go.jp/access/index.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『金融庁広報誌アクセスＦＳＡ第280号（2026年12月号）を発行しました。』（https://www.fsa.go.jp/access/index.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.17-テクノロジー・AI-fe8b19e6",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.17",
+    "jpNormal": {
+      "kanji": "デジタル庁は、政府情報システム開発における実践的な指針としてAI駆動開発実践ガイドブックを公表しました。",
+      "hiragana": "でじたるちょうは、せいふじょうほうししすてむかいはつにおけるじっせんてきなししんとしてえあいくどうかいはつじっせんがいどぶっくをこうひょうしました。",
+      "explanation": "デジタル庁が公開したAI駆動開発実践ガイドブックについての概要文です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "政府情報システムの開発において、判断と責任は[ ？ ]が負うという考え方が示されています。",
+      "fullSentenceKanji": "政府情報システムの開発において、判断と責任は人間が負うという考え方が示されています。",
+      "fullSentenceHiragana": "せいふじょうほうしすてむのかいはつにおいて、はんだんともせきにんはにんげんがおうというかんがえかたがしめされています。",
+      "clue": "AIに開発作業を担わせる一方で、判断と責任を持つ主体",
+      "answerKanji": "人間",
+      "answerHiragana": "にんげん",
+      "explanation": "AIに作業を多く担わせる一方で、判断と責任は人間が負うことが基本方針として掲げられています。"
+    },
+    "enNormal": {
+      "text": "The Digital Agency has published a practical guide for developing government information systems using AI.",
+      "jaTranslation": "デジタル庁は、AIを活用した政府情報システム開発のための実践的なガイドを公表しました。",
+      "vocabNote": "Digital Agency: デジタル庁, practical guide: 実践的なガイド"
+    },
+    "delivered": "2026.12.17",
+    "source": {
+      "name": "デジタル庁",
+      "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
+      "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します』（https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.17-社会・環境-93513ac6",
+    "category": "社会・環境",
+    "date": "2026.12.16",
+    "jpNormal": {
+      "kanji": "国土交通省などは新たに４件をNIPPON防災資産に認定しました。",
+      "hiragana": "こくどこうつうしょうなどはあらたによんけんをにっぽんぼうさいしさんにしたいにんていしました。",
+      "explanation": "国土交通省などが新たに４件をNIPPON防災資産として認定したことを示しています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "防災庁及び国土交通省は新たに[ ？ ]をNIPPON防災資産として認定します。",
+      "fullSentenceKanji": "防災庁及び国土交通省は新たに４件をNIPPON防災資産として認定します。",
+      "fullSentenceHiragana": "ぼうさいちょうおよびこくどこうつうしょうはあらたによんけんをにっぽんぼうさいしさんとしてにんていします。",
+      "clue": "新たに認定される件数",
+      "answerKanji": "４件",
+      "answerHiragana": "よんけん",
+      "explanation": "新たに４件がNIPPON防災資産として認定されます。"
+    },
+    "enNormal": {
+      "text": "The Ministry of Land, Infrastructure, Transport and Tourism will certify four new disaster prevention assets.",
+      "jaTranslation": "国土交通省などは新たに４件の防災資産を認定します。",
+      "vocabNote": "Ministry of Land, Infrastructure, Transport and Tourism is 国土交通省."
+    },
+    "delivered": "2026.12.17",
+    "source": {
+      "name": "国土交通省",
+      "title": "「NIPPON防災資産」の第３回認定式を開催します〜新たに４件を認定し、災害の記憶と教訓を未来へ〜",
+      "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001378.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『「NIPPON防災資産」の第３回認定式を開催します〜新たに４件を認定し、災害の記憶と教訓を未来へ〜』（http://www.mlit.go.jp/report/press/mizukokudo03_hh_001378.html）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2026.12.16-経済・ビジネス-ffd15881",
     "category": "経済・ビジネス",
     "date": "2026.12.16",
