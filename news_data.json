@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-2026.12.18-経済・ビジネス-9bbcb397",
+    "category": "経済・ビジネス",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "総務省自治大学校の庶務課は、研修運営や連絡調整などを担う非常勤職員を募集している。",
+      "hiragana": "そうむしょうじちだいがっこうのしょむかは、けんしゅううんえいやれんらくちょうせいなどをになうひじょうきんしょくいんをぼしゅうしている。",
+      "explanation": "総務省の自治大学校庶務課では、研修の実施や外部講師との調整、旅費及び謝金の支払い業務などを行う非常勤職員を募集している。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "応募には行政機関や一般企業などでの[ ？ ]が合わせて2年以上必要で、パソコン操作も求められる。",
+      "fullSentenceKanji": "応募には行政機関や一般企業などでの実務経験が合わせて2年以上必要で、パソコン操作も求められる。",
+      "fullSentenceHiragana": "おうぼにはぎょうせいきかんやいっぱんきぎょうなどでのじつむけいけんがあわせてにねんいじょうひつようで、ぱそこんそうさももとめられる。",
+      "clue": "行政機関や一般企業での経験を指す言葉",
+      "answerKanji": "実務経験",
+      "answerHiragana": "じつむけいけん",
+      "explanation": "応募要件として、行政機関または一般企業等における実務経験が合わせて2年以上あることや、Wordなどのパソコン操作ができることが挙げられている。"
+    },
+    "enNormal": {
+      "text": "The Local Autonomy College seeks part-time staff with at least two years of work experience.",
+      "jaTranslation": "自治大学校は、少なくとも2年の実務経験を持つ非常勤職員を募集している。",
+      "vocabNote": "part-time staff（非常勤職員）、at least（少なくとも）、work experience（実務経験）"
+    },
+    "delivered": "2026.12.18",
+    "source": {
+      "name": "総務省",
+      "title": "自治大学校庶務課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02jichidai01_04000060.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『自治大学校庶務課 非常勤職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02jichidai01_04000060.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.18-テクノロジー・AI-08f1e1d9",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "総務省の検討会は令和8年5月以降の議論を踏まえ、報告書案を取りまとめた。",
+      "hiragana": "そうむしょうのけんとうかいはれいわはちねんごがついこうのぎろんをふまえ、ほうこくしょあんをとりまとめた。",
+      "explanation": "総務省の検討会が令和8年5月以降の議論を踏まえて取りまとめた報告書案について、広く意見が募集されている。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "総務省は[ ？ ]への対処を強化する報告書案について、令和9年1月18日まで意見を募集する。",
+      "fullSentenceKanji": "総務省は権利侵害情報への対処を強化する報告書案について、令和9年1月18日まで意見を募集する。",
+      "fullSentenceHiragana": "そうむしょうはけんりしんがいじょうほうへのたいしょをきょうかするほうこくしょあんについて、れいわきゅうねんいちがつじゅうはちにちまでいけんをぼしゅうする。",
+      "clue": "デジタル空間で他者の権利を損なう情報を指す6文字の漢字",
+      "answerKanji": "権利侵害情報",
+      "answerHiragana": "けんりしんがいじょうほう",
+      "explanation": "令和8年12月19日から令和9年1月18日まで、e-Govのパブリックコメント欄への掲載や窓口での配布を通じて意見募集が行われる。"
+    },
+    "enNormal": {
+      "text": "Japan's ministry is seeking public comments on a draft report to address rights-infringing information.",
+      "jaTranslation": "日本の総務省は、権利侵害情報への対処に関する報告書案への意見募集を行っている。",
+      "vocabNote": "seek public comments（意見を募集する）、draft report（報告書案）、rights-infringing（権利を侵害する）"
+    },
+    "delivered": "2026.12.18",
+    "source": {
+      "name": "総務省",
+      "title": "「デジタル空間における情報流通の諸課題への対処に関する検討会 権利侵害情報への対処の強化等に関する報告書（案）」についての意見募集",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/02ryutsu02_04000623.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『「デジタル空間における情報流通の諸課題への対処に関する検討会 権利侵害情報への対処の強化等に関する報告書（案）」についての意見募集』（https://www.soumu.go.jp/menu_news/s-news/02ryutsu02_04000623.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.18-国際・政治-f989ab57",
+    "category": "国際・政治",
+    "date": "2026.12.17",
+    "jpNormal": {
+      "kanji": "住友商事などの日本企業連合4社が運営に参画するバングラデシュの首都ダッカの空港第3ターミナルが、12月16日に先行開業しました。",
+      "hiragana": "すみともしょうじなどのにほんきぎょうれんごうよんしゃがうんえいにさんかくするばんぐらでしゅのしゅとだっかのくうこうだいさんたーみなるが、じゅうにがつじゅうろくにちにせんこうかいぎょうしました。",
+      "explanation": "ハズラット・シャージャラール国際空港の第3ターミナルが先行開業し、同日に記念式典が行われました。日本企業連合による海外空港の運営が開始されています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "日本企業連合が設立した会社は、バングラデシュ民間航空局との間で15年間の[ ？ ]契約を結んでいます。",
+      "fullSentenceKanji": "日本企業連合が設立した会社は、バングラデシュ民間航空局との間で15年間のコンセッション契約を結んでいます。",
+      "fullSentenceHiragana": "にほんきぎょうれんごうがせつりつしたかいしゃは、ばんぐらでしゅみんかんこうくうきょくとのあいだでじゅうごねんかんのこんせっしょんけいやくをむすんでいます。",
+      "clue": "公共施設などの運営権に関する契約形態（カタカナ6文字）",
+      "answerKanji": "コンセッション",
+      "answerHiragana": "こんせっしょん",
+      "explanation": "日本企業連合4社が設立したDIATが第3ターミナル等の運営や維持管理等を担い、バングラデシュの航空分野の更なる発展と地域の連結性強化に寄与することが期待されます。"
+    },
+    "enNormal": {
+      "text": "Four Japanese companies began operating a new airport terminal in Dhaka, Bangladesh, under a 15-year contract.",
+      "jaTranslation": "日本企業4社が、15年契約のもとバングラデシュのダッカにある新しい空港ターミナルの運営を開始しました。",
+      "vocabNote": "operate (〜を運営する), terminal (ターミナル), contract (契約)"
+    },
+    "delivered": "2026.12.18",
+    "source": {
+      "name": "国土交通省",
+      "title": "バングラデシュ人民共和国ハズラット・シャージャラール国際空港 第３ターミナル先行開業に係る記念式典が開催されました〜日本企業連合による海外空港の運営が開始〜",
+      "url": "http://www.mlit.go.jp/report/press/kouku09_hh_000345.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『バングラデシュ人民共和国ハズラット・シャージャラール国際空港 第３ターミナル先行開業に係る記念式典が開催されました〜日本企業連合による海外空港の運営が開始〜』（http://www.mlit.go.jp/report/press/kouku09_hh_000345.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.18-社会・環境-57881a07",
+    "category": "社会・環境",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "国土交通省は宅配便の多様な受取方法の普及に向けたガイドラインを策定しました。",
+      "hiragana": "こくどこうつうしょうはたくはいびんのたようなうけとりほうほうのふきゅうにむけたがいどらいんをさくていしました。",
+      "explanation": "国土交通省が宅配便の受取方法を多様化するためのガイドラインを策定したという発表です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "近年、電子商取引の拡大等を背景に、宅配便の取扱個数が高い水準で推移する一方、トラックドライバーの[ ？ ]や物流の持続可能性の確保が課題となっています。",
+      "fullSentenceKanji": "近年、電子商取引の拡大等を背景に、宅配便の取扱個数が高い水準で推移する一方、トラックドライバーの負担軽減や物流の持続可能性の確保が課題となっています。",
+      "fullSentenceHiragana": "きんねん、でんししょうとりひきのかくだいとうをはいけいに、たくはいびんのとりあつかいこすうがたかいすいじゅんですいしいするいっぽう、とらっくどらいばーのふたんけいげんやぶつりゅうのじぞくかのうせいのかくほがかだいとなっています。",
+      "clue": "トラックドライバーにかかる重みを軽くすること",
+      "answerKanji": "負担軽減",
+      "answerHiragana": "ふたんけいげん",
+      "explanation": "電子商取引の拡大により宅配便の取扱個数が増加し、ドライバーの負担軽減が大きな課題となっています。"
+    },
+    "enNormal": {
+      "text": "The Ministry of Land, Infrastructure, Transport and Tourism has formulated guidelines to promote various delivery receiving methods.",
+      "jaTranslation": "国土交通省は、多様な宅配便の受取方法の普及に向けたガイドラインを策定しました。",
+      "vocabNote": "formulate: 策定する, guideline: ガイドライン, promote: 促進する"
+    },
+    "delivered": "2026.12.18",
+    "source": {
+      "name": "国土交通省",
+      "title": "宅配便の多様な受取方法の普及に向けたガイドラインを策定しました〜宅配便サービスの持続可能性の確保に向けて〜",
+      "url": "http://www.mlit.go.jp/report/press/tokatsu01_hh_001056.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『宅配便の多様な受取方法の普及に向けたガイドラインを策定しました〜宅配便サービスの持続可能性の確保に向けて〜』（http://www.mlit.go.jp/report/press/tokatsu01_hh_001056.html）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2026.12.17-経済・ビジネス-17eacd7b",
     "category": "経済・ビジネス",
     "date": "2026.12.17",
