@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-2026.12.19-経済・ビジネス-937a6574",
+    "category": "経済・ビジネス",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "防衛省と経済産業省は、中長期的な目指すべき姿と施策を示す防衛産業基盤戦略を公表しました。",
+      "hiragana": "ぼうえいしょうとけいざいさんぎょうしょうは、ちゅうちょうきてきなめざすべきすがたとしさくをしめすぼうえいさんぎょうきばんせんりゃくをこうひょうしました。",
+      "explanation": "12月18日、防衛省と経済産業省は我が国の防衛産業基盤の中長期的な姿や実現に向けた施策を示す戦略を新たに策定・公表しました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "防衛省と経済産業省は、[ ？ ]を踏まえた防衛産業基盤戦略を策定しました。",
+      "fullSentenceKanji": "防衛省と経済産業省は、安全保障関連三文書を踏まえた防衛産業基盤戦略を策定しました。",
+      "fullSentenceHiragana": "ぼうえいしょうとけいざいさんぎょうしょうは、あんぜんほしょうかんれんさんぶんしょをふまえたぼうえいさんぎょうきばんせんりゃくをさくていしました。",
+      "clue": "本戦略を策定する上で踏まえられた安全保障に関する三つの文書",
+      "answerKanji": "安全保障関連三文書",
+      "answerHiragana": "あんぜんほしょうかんれんさんぶんしょ",
+      "explanation": "継戦能力の確保や新しい戦い方への対応、防衛と経済の好循環の実現に向け、作り続ける力と変わり続ける力を備えた基盤への変革を目指します。"
+    },
+    "enNormal": {
+      "text": "Japan's defense and industry ministries jointly formulated a new defense industrial base strategy.",
+      "jaTranslation": "日本の防衛省と経済産業省は、新たな防衛産業基盤戦略を共同で策定しました。",
+      "vocabNote": "formulate: 策定する / defense industrial base: 防衛産業基盤"
+    },
+    "delivered": "2026.12.19",
+    "source": {
+      "name": "経済産業省",
+      "title": "「防衛産業基盤戦略」を策定しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261218003.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『「防衛産業基盤戦略」を策定しました』（https://www.meti.go.jp/press/2026/12/20261218003.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.19-テクノロジー・AI-3120deac",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "経済産業省とNEDOは、フィジカルAIの基盤となるマルチモーダル基盤モデル開発事業を推進しています。",
+      "hiragana": "けいざいさんぎょうしょうとねどは、ふぃじかるえーあいのはきばんとなるまるちもーだるきばんもでるかいはつじぎょうをすいしんしています。",
+      "explanation": "経済産業省とNEDOが連携して推進するFRONTiaプロジェクトの概要についての説明です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "経済産業省は、[ ？ ]株式会社が開発した2種類のモデルの提供を開始しました。",
+      "fullSentenceKanji": "経済産業省は、Noetra株式会社が開発した2種類のモデルの提供を開始しました。",
+      "fullSentenceHiragana": "けいざいさんぎょうしょうは、のえとらかぶしきがいしゃがかいはしたにしゅるいのもでるのていきをかいししました。",
+      "clue": "モデルを開発した企業の名前",
+      "answerKanji": "Noetra",
+      "answerHiragana": "のえとら",
+      "explanation": "本文において、Noetra株式会社が2種類のモデルを開発し提供開始すると述べられています。"
+    },
+    "enNormal": {
+      "text": "The Ministry of Economy, Trade and Industry announced the release of models developed under the FRONTia project.",
+      "jaTranslation": "経済産業省はフロンティアプロジェクトのもとで開発されたモデルのリリースを発表しました。",
+      "vocabNote": "announce: 発表する、release: リリース・提供"
+    },
+    "delivered": "2026.12.19",
+    "source": {
+      "name": "経済産業省",
+      "title": "「AIロボット・フィジカルAIを見据えたマルチモーダル基盤モデル開発事業（FRONTiaプロジェクト）」で2026年度に開発したモデルを提供開始します",
+      "url": "https://www.meti.go.jp/press/2026/12/20261218004.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『「AIロボット・フィジカルAIを見据えたマルチモーダル基盤モデル開発事業（FRONTiaプロジェクト）」で2026年度に開発したモデルを提供開始します』（https://www.meti.go.jp/press/2026/12/20261218004.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.19-国際・政治-776bb2b0",
+    "category": "国際・政治",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "消防庁は、大規模な林野火災の発災時に使う消火剤や資機材の保管に関し、SGH防災サポート財団と業務連携協定を結ぶこととした。",
+      "hiragana": "しょうぼうちょうは、だいきぼなりんやかさいのはっさいじにつかうしょうかざいやしきざいのほかんにかんし、えすじーえいちぼうさいさぽーとざいだんとぎょうむれんけいきょうていをむすぶこととした。",
+      "explanation": "消防庁は、大規模な林野火災の発災時に使う消火剤や資機材の保管等について、公益財団法人SGH防災サポート財団と業務連携協定を締結することを発表しました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "消防庁は、大規模な[ ？ ]の発災時に使用する消火剤や資機材の保管等について、財団と業務連携協定を締結することとした。",
+      "fullSentenceKanji": "消防庁は、大規模な林野火災の発災時に使用する消火剤や資機材の保管等について、財団と業務連携協定を締結することとした。",
+      "fullSentenceHiragana": "しょうぼうちょうは、だいきぼなりんやかさいのはっさいじにしようするしょうかざいやしきざいのほかんとうについて、ざいだんとぎょうむれんけいきょうていをていけつすることとした。",
+      "clue": "森林や原野などで発生する火災を指す言葉（漢字4文字）",
+      "answerKanji": "林野火災",
+      "answerHiragana": "りんやかさい",
+      "explanation": "大規模な林野火災の発災時に使う消火剤や資機材の保管等に関して、消防庁と公益財団法人SGH防災サポート財団が業務連携協定を締結することとされました。"
+    },
+    "enNormal": {
+      "text": "The Fire and Disaster Management Agency will sign a deal to store forest fire supplies.",
+      "jaTranslation": "消防庁は、林野火災用の資機材を保管する協定を締結する予定です。",
+      "vocabNote": "store: 保管する / forest fire: 林野火災 / supplies: 資機材・備品"
+    },
+    "delivered": "2026.12.19",
+    "source": {
+      "name": "総務省",
+      "title": "林野火災用消火剤の保管・輸送に係る業務連携協定の締結",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001326.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『林野火災用消火剤の保管・輸送に係る業務連携協定の締結』（https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001326.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.19-社会・環境-dabdd012",
+    "category": "社会・環境",
+    "date": "2026.12.19",
+    "jpNormal": {
+      "kanji": "北海道東方沖の地震で強い揺れを観測した地域では、地盤が緩み土砂災害の危険が高まっている。",
+      "hiragana": "ほっかいどうとうほうおきのじしんでつよいゆれをかんそくしたちいきでは、じばんがゆるみどしゃさいがいのきけんがたかまっている。",
+      "explanation": "令和8年12月18日の地震により北海道で最大震度5強を観測し、揺れの大きかった地域では地盤が脆弱になっている可能性が高いと発表されました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "国土交通省は揺れの大きかった北海道の市町村で、土砂災害に関する警報の[ ？ ]を引き下げて運用する。",
+      "fullSentenceKanji": "国土交通省は揺れの大きかった北海道の市町村で、土砂災害に関する警報の発表基準を引き下げて運用する。",
+      "fullSentenceHiragana": "こくどこうつうしょうはゆれのおおきかったほっかいどうのしちょうそんで、どしゃさいがいにかんするけいほうのはっぴょうきじゅんをひきさげてうんようする。",
+      "clue": "警報などを出すために用いる水準のこと（漢字4文字）",
+      "answerKanji": "発表基準",
+      "answerHiragana": "はっぴょうきじゅん",
+      "explanation": "地震による地盤の緩みを考慮し、当分の間は通常よりも引き下げた暫定基準で警報などが運用されます。"
+    },
+    "enNormal": {
+      "text": "Landslide warning criteria were lowered in Hokkaido areas shaken by the recent earthquake.",
+      "jaTranslation": "最近の地震で揺れた北海道の地域において、土砂災害警報の基準が引き下げられました。",
+      "vocabNote": "landslide warning: 土砂災害警報 / criteria: 基準（単数形は criterion）"
+    },
+    "delivered": "2026.12.19",
+    "source": {
+      "name": "国土交通省",
+      "title": "令和8年12月18日21時55分頃の北海道東方沖の地震に伴う土砂災害に関する警報等の暫定的な運用について",
+      "url": "http://www.mlit.go.jp/report/press/sabo01_hh_000224.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『令和8年12月18日21時55分頃の北海道東方沖の地震に伴う土砂災害に関する警報等の暫定的な運用について』（http://www.mlit.go.jp/report/press/sabo01_hh_000224.html）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2026.12.18-経済・ビジネス-9bbcb397",
     "category": "経済・ビジネス",
     "date": "2026.12.18",

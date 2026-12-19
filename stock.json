@@ -254,5 +254,133 @@
       "license": "PDL1.0",
       "attribution": "出典：国土交通省『宅配便の多様な受取方法の普及に向けたガイドラインを策定しました〜宅配便サービスの持続可能性の確保に向けて〜』（http://www.mlit.go.jp/report/press/tokatsu01_hh_001056.html）を加工してAIで作成"
     }
+  },
+  {
+    "id": "auto-2026.12.19-経済・ビジネス-97736ad1",
+    "category": "経済・ビジネス",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "防衛産業基盤整備機構の設立を通じて、スタートアップなど多様な主体の参画を促進します。",
+      "hiragana": "ぼうえいさんぎょうきばんせいびきこうのせつりつをつうじて、すたーとあっぷなどたようなしゅたいのさんかくをそくしんします。",
+      "explanation": "仮称である防衛産業基盤整備機構を設立し、スタートアップや中堅・中小企業、国立研究開発法人などの参画を促す方針です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "生産基盤強化や業界再編、[ ？ ]を推進し、強靱な防衛産業基盤の構築を目指します。",
+      "fullSentenceKanji": "生産基盤強化や業界再編、防衛装備移転を推進し、強靱な防衛産業基盤の構築を目指します。",
+      "fullSentenceHiragana": "せいさんきばんきょうかやぎょうかいさいへん、ぼうえいそうびいてんをすいしんし、きょうじんなぼうえいさんぎょうきばんのこうちくをめざします。",
+      "clue": "防衛産業基盤整備機構の設立を通じて推進される施策の一つ（漢字6文字）",
+      "answerKanji": "防衛装備移転",
+      "answerHiragana": "ぼうえいそうびいてん",
+      "explanation": "防衛・民生分野間のスピンオン・スピンオフなども推進し、強靱で国際競争力を備えた防衛産業基盤の構築を目指しています。"
+    },
+    "enNormal": {
+      "text": "The strategy promotes participation by startups and defense equipment transfers to build a resilient base.",
+      "jaTranslation": "本戦略は、強靱な基盤を構築するため、スタートアップの参画や防衛装備移転を推進しています。",
+      "vocabNote": "resilient: 強靱な / equipment transfer: 装備移転"
+    },
+    "delivered": "2026.12.19",
+    "source": {
+      "name": "経済産業省",
+      "title": "「防衛産業基盤戦略」を策定しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261218003.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『「防衛産業基盤戦略」を策定しました』（https://www.meti.go.jp/press/2026/12/20261218003.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.19-テクノロジー・AI-f35b73dd",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "2026年12月22日にFRONTiaプロジェクトに関する成果報告会が開催されます。",
+      "hiragana": "にせんにじゅうろくねんじゅうにがつにじゅうににちにふろんてぃあぷろじょくにかんするせいかほうこくかいがかいさいされます。",
+      "explanation": "2026年12月22日に成果報告会が開催されるという情報です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "開発したモデルを活用し、製造業等の産業競争力強化や[ ？ ]の実現を目指します。",
+      "fullSentenceKanji": "開発したモデルを活用し、製造業等の産業競争力強化やGXの実現を目指します。",
+      "fullSentenceHiragana": "かいはしたもでるをかつようし、せいぞうぎょうとうのさんぎょうきょうそうりょくきょうかやじーえっくすのじつげんをめざします。",
+      "clue": "産業競争力強化とともに目指す取り組みのアルファベット表記",
+      "answerKanji": "GX",
+      "answerHiragana": "じーえっくす",
+      "explanation": "モデルの活用によって製造業等の産業競争力強化やGXの実現を目指すとしています。"
+    },
+    "enNormal": {
+      "text": "A progress report meeting for the FRONTia project will be held on December 22, 2026.",
+      "jaTranslation": "2026年12月22日にフロンティアプロジェクトの成果報告会が開催されます。",
+      "vocabNote": "progress report meeting: 成果報告会、hold: 開催する"
+    },
+    "delivered": "2026.12.19",
+    "source": {
+      "name": "経済産業省",
+      "title": "「AIロボット・フィジカルAIを見据えたマルチモーダル基盤モデル開発事業（FRONTiaプロジェクト）」で2026年度に開発したモデルを提供開始します",
+      "url": "https://www.meti.go.jp/press/2026/12/20261218004.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『「AIロボット・フィジカルAIを見据えたマルチモーダル基盤モデル開発事業（FRONTiaプロジェクト）」で2026年度に開発したモデルを提供開始します』（https://www.meti.go.jp/press/2026/12/20261218004.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.19-国際・政治-753ea4dc",
+    "category": "国際・政治",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "連携協定の業務には、消防庁が保有する消火剤や消防資機材の無償での保管や、指定する地点への輸送などが含まれる。",
+      "hiragana": "れんけいきょうていのぎょうむには、しょうぼうちょうがほゆうするしょうかざいやしょうぼうしきざいのむしょうでのほかんや、していするちてんへのゆそうなどがふくまれる。",
+      "explanation": "協定に基づく業務として、消防庁が保有する消火剤や消防資機材の無償での保管業務、指定地点への輸送業務、その他消防庁が必要とする業務が挙げられています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "業務連携協定において、消防庁が保有する消火剤及び消防資機材の保管業務は[ ？ ]とされている。",
+      "fullSentenceKanji": "業務連携協定において、消防庁が保有する消火剤及び消防資機材の保管業務は無償提供とされている。",
+      "fullSentenceHiragana": "ぎょうむれんけいきょうていにおいて、しょうぼうちょうがほゆうするしょうかざいおよびしょうぼうしきざいのほかんぎょうむはむしょうていきょうとされている。",
+      "clue": "対価を求めずに提供すること（漢字4文字）",
+      "answerKanji": "無償提供",
+      "answerHiragana": "むしょうていきょう",
+      "explanation": "今回の業務連携協定では、消防庁が保有する消火剤及び消防資機材の保管業務は無償提供とされており、あわせて消防庁が指定する地点への輸送業務なども含まれます。"
+    },
+    "enNormal": {
+      "text": "The agreement covers free storage of firefighting supplies and transport to designated points.",
+      "jaTranslation": "この協定には、消防資機材の無償での保管と指定された地点への輸送が含まれます。",
+      "vocabNote": "storage: 保管 / transport: 輸送 / designated: 指定された"
+    },
+    "delivered": "2026.12.19",
+    "source": {
+      "name": "総務省",
+      "title": "林野火災用消火剤の保管・輸送に係る業務連携協定の締結",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001326.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『林野火災用消火剤の保管・輸送に係る業務連携協定の締結』（https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001326.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.19-社会・環境-1e38f820",
+    "category": "社会・環境",
+    "date": "2026.12.19",
+    "jpNormal": {
+      "kanji": "警戒を高めるため、レベル4やレベル3の警報とレベル2の注意報に暫定基準が設けられた。",
+      "hiragana": "けいかいをたかめるため、れべるよんやれべるさんのけいほうとれべるにのちゅういほうにざんていきじゅんがもうけられた。",
+      "explanation": "揺れの大きかった地域では通常よりも警戒を高める必要があり、レベル2から4の注意報や警報に暫定基準が適用されます。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "北海道で[ ？ ]を観測した地震を受け、雨による土砂災害への警戒が高められている。",
+      "fullSentenceKanji": "北海道で最大震度5強を観測した地震を受け、雨による土砂災害への警戒が高められている。",
+      "fullSentenceHiragana": "ほっかいどうでさいだいしんどごきょうをかんそくしたじしんをうけ、あめによるどしゃさいがいへのけいかいがたかめられている。",
+      "clue": "今回の地震で北海道において観測された最も強い揺れの階級",
+      "answerKanji": "最大震度5強",
+      "answerHiragana": "さいだいしんどごきょう",
+      "explanation": "令和8年12月18日21時55分頃の北海道東方沖の地震では、北海道で最大震度5強が観測され、地盤が脆弱になっている可能性が高いとされています。"
+    },
+    "enNormal": {
+      "text": "Officials will keep studying post-quake rainfall and landslides while using provisional standards.",
+      "jaTranslation": "関係当局は暫定基準を運用しながら、地震後の降雨と土砂災害について引き続き調査を行います。",
+      "vocabNote": "provisional: 暫定的な / post-quake: 地震後の / rainfall: 降雨"
+    },
+    "delivered": "2026.12.19",
+    "source": {
+      "name": "国土交通省",
+      "title": "令和8年12月18日21時55分頃の北海道東方沖の地震に伴う土砂災害に関する警報等の暫定的な運用について",
+      "url": "http://www.mlit.go.jp/report/press/sabo01_hh_000224.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『令和8年12月18日21時55分頃の北海道東方沖の地震に伴う土砂災害に関する警報等の暫定的な運用について』（http://www.mlit.go.jp/report/press/sabo01_hh_000224.html）を加工してAIで作成"
+    }
   }
 ]
