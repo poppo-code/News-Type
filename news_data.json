@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-2026.12.20-経済・ビジネス-873c414f",
+    "category": "経済・ビジネス",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "赤澤経済産業大臣が韓国の産業通商部長官と会談し日韓経済関係の協力強化について意見を交わしました。",
+      "hiragana": "あかざわけいざいさんぎょうだいじんがかんこくのさんぎょうつうしょうぶちょうかんとかいだんしにっかんけいざいかんけいのきょうりょくきょうかについていけんをかわしました。",
+      "explanation": "赤澤経済産業大臣と韓国の産業通商部長官が会談を行い、日韓経済関係の協力強化について意見交換したニュースです。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "赤澤経済産業大臣は韓国の産業通商部長官と会談を行い、[ ？ ]の協力強化について意見交換を行いました。",
+      "fullSentenceKanji": "赤澤経済産業大臣は韓国の産業通商部長官と会談を行い、日韓経済関係の協力強化について意見交換を行いました。",
+      "fullSentenceHiragana": "あかざわけいざいさんぎょうだいじんはかんこくのさんぎょうつうしょうぶちょうかんとかいだんをおこない、にっかんけいざいかんけいのきょうりょくきょうかについていけんこうかんをおこないました。",
+      "clue": "にっかんけいざいかんけい",
+      "answerKanji": "日韓経済関係",
+      "answerHiragana": "にっかんけいざいかんけい",
+      "explanation": "会談では日韓経済関係の協力の強化について意見交換が行われました。"
+    },
+    "enNormal": {
+      "text": "The Japanese Minister of Economy, Trade and Industry held a meeting with the South Korean counterpart to discuss strengthening bilateral economic cooperation.",
+      "jaTranslation": "日本の経済産業大臣が韓国の担当閣僚と会談を行い、二国間の経済協力の強化について議論しました。",
+      "vocabNote": "minister: 大臣, bilateral: 二国間の, cooperation: 協力"
+    },
+    "delivered": "2026.12.20",
+    "source": {
+      "name": "経済産業省",
+      "title": "赤澤経済産業大臣が韓国の金正官（キム・ジョングァン）産業通商部長官と会談を行いました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261218005.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『赤澤経済産業大臣が韓国の金正官（キム・ジョングァン）産業通商部長官と会談を行いました』（https://www.meti.go.jp/press/2026/12/20261218005.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.17-テクノロジー・AI-e26f1582",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.17",
+    "jpNormal": {
+      "kanji": "ガイドブックでは、安全性優先や人間中心などの基本方針をまとめています。",
+      "hiragana": "がいどぶっくでは、あんぜんせいゆうせんやにんげんちゅうしんなどのきほんほうしんをまとめています。",
+      "explanation": "AI駆動開発における4つの基本方針についての説明です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "本ガイドブックは考え方とルールと[ ？ ]の2部で構成されています。",
+      "fullSentenceKanji": "本ガイドブックは考え方とルールと実践のための参考例とチェックリストの2部で構成されています。",
+      "fullSentenceHiragana": "ほんがいどぶっくはかんがえかたかるとるーるとじっせんのためのさんこうれいとちぇっくりすとのにぶでこうせいされています。",
+      "clue": "ガイドブックの第2部の名称に含まれる要素",
+      "answerKanji": "実践のための参考例とチェックリスト",
+      "answerHiragana": "じっせんのためのさんこうれいとちぇっくりすと",
+      "explanation": "ガイドブックの構成は考え方とルール、および実践のための参考例とチェックリストの2部から成り立っています。"
+    },
+    "enNormal": {
+      "text": "The guideline consists of two parts including basic rules and reference examples with checklists.",
+      "jaTranslation": "このガイドラインは、基本ルールとチェックリスト付きの参考例を含む2部で構成されています。",
+      "vocabNote": "consist of: 構成されている, reference example: 参考例"
+    },
+    "delivered": "2026.12.20",
+    "source": {
+      "name": "デジタル庁",
+      "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
+      "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します』（https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.20-国際・政治-cc2620ef",
+    "category": "国際・政治",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "国土交通省は、広島国際空港株式会社からの旅客取扱施設利用料の上限認可申請を認可しました。",
+      "hiragana": "こくどこうつうしょうは、ひろしまこくさいくうこうかぶしきがいしゃからのりょかくとりあつかいしせつりようりょうのじょうげんにんかしんせいをにんかしました。",
+      "explanation": "国土交通省が広島国際空港の旅客取扱施設利用料の上限認可申請について認可したことを示しています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "料金の徴収開始時期は、令和九年四月一日以降の[ ？ ]からです。",
+      "fullSentenceKanji": "料金の徴収開始時期は、令和九年四月一日以降の発券分からです。",
+      "fullSentenceHiragana": "りょうきんのちょうしゅうかいしじきは、れいわきゅうねんしがついたちいこうのはっけんぶんからです。",
+      "clue": "きっぷを発行すること",
+      "answerKanji": "発券分",
+      "answerHiragana": "はっけんぶん",
+      "explanation": "料金の徴収開始時期は令和九年四月一日以降の発券分からとなります。"
+    },
+    "enNormal": {
+      "text": "The Ministry of Land, Infrastructure, Transport and Tourism approved the upper limit of passenger service facilities charges for Hiroshima International Airport.",
+      "jaTranslation": "国土交通省は広島国際空港の旅客取扱施設利用料の上限認可を承認しました。",
+      "vocabNote": "Ministry of Land, Infrastructure, Transport and Tourism は国土交通省を表します。"
+    },
+    "delivered": "2026.12.20",
+    "source": {
+      "name": "国土交通省",
+      "title": "広島国際空港（株）の旅客取扱施設利用料の上限認可について",
+      "url": "http://www.mlit.go.jp/report/press/kouku05_hh_000257.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『広島国際空港（株）の旅客取扱施設利用料の上限認可について』（http://www.mlit.go.jp/report/press/kouku05_hh_000257.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.20-社会・環境-be2fc9e7",
+    "category": "社会・環境",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "総務省は、マイナポイント第2弾事業の事務局を担っていた団体が管理するシステムで、個人情報の漏えい事案が判明したことを明らかにしました。",
+      "hiragana": "そうむしょうは、まいなぽいんとだいだいにじぎょうのじむきょくをになっていただんたいがかんりするしすてむで、こじんじょうほうのろうえいじあんなんがはんいしたことをあきらかにしました。",
+      "explanation": "総務省が公表した、マイナポイント第2弾事務局での情報漏えい事案についての説明です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "マイナポイント第2弾事業の事務局システムにおいて、[ ？ ]による不正アクセスで個人情報が漏えいしました。",
+      "fullSentenceKanji": "マイナポイント第2弾事業の事務局システムにおいて、第三者による不正アクセスで個人情報が漏えいしました。",
+      "fullSentenceHiragana": "まいなぽいんとだいだいにじぎょうのじむきょくしすてむにおいて、だいさんしゃによるふせいあくせすでこじんじょうほうがいろうえいしました。",
+      "clue": "情報を不正に取得した者のこと",
+      "answerKanji": "第三者",
+      "answerHiragana": "だいさんしゃ",
+      "explanation": "第三者による不正アクセスにより、システムから個人情報が漏えいする事案が発生しました。"
+    },
+    "enNormal": {
+      "text": "Personal information was leaked due to unauthorized access by a third party at the secretariat system for the second round of MyNa Point project.",
+      "jaTranslation": "マイナポイント第2弾事業の事務局システムにおいて、第三者による不正アクセスにより個人情報が漏えいしました。",
+      "vocabNote": "secretariat: 事務局, unauthorized access: 不正アクセス"
+    },
+    "delivered": "2026.12.20",
+    "source": {
+      "name": "総務省",
+      "title": "マイナポイント第2弾事務局における情報漏えい事案",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『マイナポイント第2弾事務局における情報漏えい事案』（https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2026.12.19-経済・ビジネス-937a6574",
     "category": "経済・ビジネス",
     "date": "2026.12.18",

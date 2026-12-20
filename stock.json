@@ -64,38 +64,6 @@
     }
   },
   {
-    "id": "auto-2026.12.17-テクノロジー・AI-e26f1582",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.17",
-    "jpNormal": {
-      "kanji": "ガイドブックでは、安全性優先や人間中心などの基本方針をまとめています。",
-      "hiragana": "がいどぶっくでは、あんぜんせいゆうせんやにんげんちゅうしんなどのきほんほうしんをまとめています。",
-      "explanation": "AI駆動開発における4つの基本方針についての説明です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "本ガイドブックは考え方とルールと[ ？ ]の2部で構成されています。",
-      "fullSentenceKanji": "本ガイドブックは考え方とルールと実践のための参考例とチェックリストの2部で構成されています。",
-      "fullSentenceHiragana": "ほんがいどぶっくはかんがえかたかるとるーるとじっせんのためのさんこうれいとちぇっくりすとのにぶでこうせいされています。",
-      "clue": "ガイドブックの第2部の名称に含まれる要素",
-      "answerKanji": "実践のための参考例とチェックリスト",
-      "answerHiragana": "じっせんのためのさんこうれいとちぇっくりすと",
-      "explanation": "ガイドブックの構成は考え方とルール、および実践のための参考例とチェックリストの2部から成り立っています。"
-    },
-    "enNormal": {
-      "text": "The guideline consists of two parts including basic rules and reference examples with checklists.",
-      "jaTranslation": "このガイドラインは、基本ルールとチェックリスト付きの参考例を含む2部で構成されています。",
-      "vocabNote": "consist of: 構成されている, reference example: 参考例"
-    },
-    "delivered": "2026.12.17",
-    "source": {
-      "name": "デジタル庁",
-      "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
-      "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
-      "license": "PDL1.0",
-      "attribution": "出典：デジタル庁『AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します』（https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79）を加工してAIで作成"
-    }
-  },
-  {
     "id": "auto-2026.12.17-社会・環境-1e545f5d",
     "category": "社会・環境",
     "date": "2026.12.16",
@@ -381,6 +349,38 @@
       "url": "http://www.mlit.go.jp/report/press/sabo01_hh_000224.html",
       "license": "PDL1.0",
       "attribution": "出典：国土交通省『令和8年12月18日21時55分頃の北海道東方沖の地震に伴う土砂災害に関する警報等の暫定的な運用について』（http://www.mlit.go.jp/report/press/sabo01_hh_000224.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.20-国際・政治-e0a7ba74",
+    "category": "国際・政治",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "旅客取扱施設利用料は、空港の旅客ターミナルビルの利用対価として航空旅客から徴収する料金です。",
+      "hiragana": "りょかくとりあつかいしせつりようりょうは、くうこうのりょかくてみなるびるがりようたいかとしてこうくうりょかくからちょうしゅうするりょうきんです。",
+      "explanation": "旅客取扱施設利用料の定義について説明しています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "国土交通省は、広島国際空港株式会社からの申請を[ ？ ]しました。",
+      "fullSentenceKanji": "国土交通省は、広島国際空港株式会社からの申請を認可しました。",
+      "fullSentenceHiragana": "こくどこうつうしょうは、ひろしまこくさいくうこうかぶしきがいしゃからのしんせいをにんかしました。",
+      "clue": "きまりや計画などを公式にみとめること",
+      "answerKanji": "認可",
+      "answerHiragana": "にんか",
+      "explanation": "国土交通省が申請に対する認可を行ったことを表す文です。"
+    },
+    "enNormal": {
+      "text": "Passenger service facilities charges are collected from airline passengers as compensation for using the airport passenger terminal building.",
+      "jaTranslation": "旅客取扱施設利用料は空港の旅客ターミナルビルを利用する対価として航空旅客から徴収されます。",
+      "vocabNote": "compensation は対価や補償を意味します。"
+    },
+    "delivered": "2026.12.20",
+    "source": {
+      "name": "国土交通省",
+      "title": "広島国際空港（株）の旅客取扱施設利用料の上限認可について",
+      "url": "http://www.mlit.go.jp/report/press/kouku05_hh_000257.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『広島国際空港（株）の旅客取扱施設利用料の上限認可について』（http://www.mlit.go.jp/report/press/kouku05_hh_000257.html）を加工してAIで作成"
     }
   }
 ]
