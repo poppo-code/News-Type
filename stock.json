@@ -382,5 +382,133 @@
       "license": "PDL1.0",
       "attribution": "出典：国土交通省『広島国際空港（株）の旅客取扱施設利用料の上限認可について』（http://www.mlit.go.jp/report/press/kouku05_hh_000257.html）を加工してAIで作成"
     }
+  },
+  {
+    "id": "auto-2026.12.21-経済・ビジネス-54a4d695",
+    "category": "経済・ビジネス",
+    "date": "2026.12.21",
+    "jpNormal": {
+      "kanji": "サービス産業動態統計調査の十月分速報に関する詳細なデータは統計局ホームページに掲載されています。",
+      "hiragana": "さーびすさんぎょうどうたいとうけいちょうさのじゅうがつぶんそくほうにかんするしょうさいなでーたはとうけいきょくほーむぺーじにけいさいされています。",
+      "explanation": "統計調査の詳しい内容が統計局のホームページに掲載されていることを説明しています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "サービス産業動態統計調査の十月分速報に関する詳細なデータは[ ？ ]ホームページに掲載されています。",
+      "fullSentenceKanji": "サービス産業動態統計調査の十月分速報に関する詳細なデータは統計局ホームページに掲載されています。",
+      "fullSentenceHiragana": "さーびすさんぎょうどうたいとうけいちょうさのじゅうがつぶんそくほうにかんするしょうさいなでーたはとうけいきょくほーむぺーじにけいさいされています。",
+      "clue": "情報をまとめる政府機関の部署名を表す漢字",
+      "answerKanji": "統計局",
+      "answerHiragana": "とうけいきょく",
+      "explanation": "ホームページの運営元である「統計局」を穴埋め問題にしています。"
+    },
+    "enNormal": {
+      "text": "Detailed data regarding the survey can be found on the website of the Statistics Bureau.",
+      "jaTranslation": "調査に関する詳細なデータは統計局のウェブサイトでご覧いただけます。",
+      "vocabNote": "detailed data (詳細なデータ), Statistics Bureau (統計局)"
+    },
+    "delivered": "2026.12.21",
+    "source": {
+      "name": "総務省",
+      "title": "「サービス産業動態統計調査」2026年（令和8年）10月分（速報）",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000352.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『「サービス産業動態統計調査」2026年（令和8年）10月分（速報）』（https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000352.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.21-テクノロジー・AI-c0cb8550",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "デジタル認証アプリはマイナアプリに統合されました。",
+      "hiragana": "でじたるにんしょうあぷりはまいなあぷりにとうごうされました。",
+      "explanation": "デジタル認証アプリがマイナアプリに統合されたという変更内容を伝えています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "二千二十六年八月二十五日にデジタル認証アプリは[ ？ ]に統合されました。",
+      "fullSentenceKanji": "二千二十六年八月二十五日にデジタル認証アプリはマイナアプリに統合されました。",
+      "fullSentenceHiragana": "にせんにじゅうろくねんがつにじゅうごにちにでじたるにんしょうあぷりはまいなあぷりにとうごうされました。",
+      "clue": "統合された先のアプリ名",
+      "answerKanji": "マイナアプリ",
+      "answerHiragana": "まいなあぷり",
+      "explanation": "二千二十六年八月二十五日にデジタル認証アプリはマイナアプリに統合されました。"
+    },
+    "enNormal": {
+      "text": "The Digital Authentication App was integrated into the Maina App in August 2026.",
+      "jaTranslation": "デジタル認証アプリは二千二十六年八月にマイナアプリに統合されました。",
+      "vocabNote": "Digital Authentication App: デジタル認証アプリ, integrate: 統合する"
+    },
+    "delivered": "2026.12.21",
+    "source": {
+      "name": "デジタル庁",
+      "title": "マイナンバーカード・インフォ（自治体向け情報）Vol.138を掲載しました",
+      "url": "https://www.digital.go.jp/policies/mynumber/local-government/info",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『マイナンバーカード・インフォ（自治体向け情報）Vol.138を掲載しました』（https://www.digital.go.jp/policies/mynumber/local-government/info）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.21-国際・政治-0aa44547",
+    "category": "国際・政治",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "新しい料金の徴収開始時期は令和九年四月一日以降の発券と搭乗分からとなります。",
+      "hiragana": "あたらしいりょうきんのちょうしゅうかいしじきはれいわきゅうねんしがつついたくいこうのはっけんととうじょうぶんからとなります。",
+      "explanation": "料金の徴収が始まる時期についての説明です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "関西国際空港の第一旅客ターミナルビル国際線の大人出発旅客の料金は[ ？ ]円です。",
+      "fullSentenceKanji": "関西国際空港の第一旅客ターミナルビル国際線の大人出発旅客の料金は3680円です。",
+      "fullSentenceHiragana": "かんさいこくさいくうこうのだいいちりょかくたーみなるびるこくさいせんのおとなしゅっぱつりょょうきゃくのりょうきんはさんぜんろっぴゃくはちじゅうえんです。",
+      "clue": "関西国際空港の第一旅客ターミナルビル国際線における大人出発旅客の料金",
+      "answerKanji": "3680",
+      "answerHiragana": "さんぜんろっぴゃくはちじゅう",
+      "explanation": "関西国際空港の第一旅客ターミナルビルにおける大人出発旅客の料金上限についてのクイズです。"
+    },
+    "enNormal": {
+      "text": "The new fee collection will start for tickets issued and flights boarded from April 1, 2027.",
+      "jaTranslation": "新しい料金の徴収は、2027年4月1日以降の発券および搭乗分から開始されます。",
+      "vocabNote": "fee collection means 料金の徴収."
+    },
+    "delivered": "2026.12.21",
+    "source": {
+      "name": "国土交通省",
+      "title": "関西エアポート（株）の旅客取扱施設利用料の上限認可について",
+      "url": "http://www.mlit.go.jp/report/press/kouku18_hh_000064.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『関西エアポート（株）の旅客取扱施設利用料の上限認可について』（http://www.mlit.go.jp/report/press/kouku18_hh_000064.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.21-社会・環境-ed3cc3ee",
+    "category": "社会・環境",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "消費者物価指数の11月の総合は、1年前に比べ2.5%の上昇となりました。",
+      "hiragana": "しょうひしゃぶっかしすうのじゅういちがつのそうごうは、いちねんまえにくらべにぱーせんとはんじょうしょうとなりました。",
+      "explanation": "十一月の消費者物価指数についての発表内容です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "生鮮食品を除く総合は、[ ？ ]の上昇となりました。",
+      "fullSentenceKanji": "生鮮食品を除く総合は、2.6%の上昇となりました。",
+      "fullSentenceHiragana": "せいせんしょくひんをのぞくそうごうは、にぱーせんとろくぱーせんとのおじょうしょうとなりました。",
+      "clue": "十一月の生鮮食品を除く総合の上昇率",
+      "answerKanji": "2.6%",
+      "answerHiragana": "にぱーせんとろくぱーせんと",
+      "explanation": "生鮮食品を除く総合の消費者物価指数は二点六パーセントの上昇となりました。"
+    },
+    "enNormal": {
+      "text": "The core consumer price index excluding fresh food rose by 2.6 percent compared to the previous year.",
+      "jaTranslation": "生鮮食品を除く消費者物価指数は、一年前と比べて二点六パーセントの上昇となりました。",
+      "vocabNote": "consumer price index = 消費者物価指数, fresh food = 生鮮食品"
+    },
+    "delivered": "2026.12.21",
+    "source": {
+      "name": "総務省",
+      "title": "藤井総務大臣閣議後記者会見の概要",
+      "url": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001602.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『藤井総務大臣閣議後記者会見の概要』（https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001602.html）を加工してAIで作成"
+    }
   }
 ]

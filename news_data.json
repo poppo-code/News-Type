@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-2026.12.21-経済・ビジネス-318b5ac0",
+    "category": "経済・ビジネス",
+    "date": "2026.12.21",
+    "jpNormal": {
+      "kanji": "総務省は、二千二十六年十月分のサービス産業動態統計調査の速報結果を公表しました。",
+      "hiragana": "そうむしょうは、にせんにじゅうろくねんじゅうがつぶんのさーびすさんぎょうどうたいとうけいちょうさのそくほうけっかをこうひょうしました。",
+      "explanation": "総務省が二千二十六年十月分のサービス産業動態統計調査の速報結果を公表したことを伝える文章です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "総務省は、二千二十六年十月分のサービス産業動態統計調査の速報結果を[ ？ ]しました。",
+      "fullSentenceKanji": "総務省は、二千二十六年十月分のサービス産業動態統計調査の速報結果を公表しました。",
+      "fullSentenceHiragana": "そうむしょうは、にせんにじゅうろくねんじゅうがつぶんのさーびすさんぎょうどうたいとうけいちょうさのそくほうけっかをこうひょうしました。",
+      "clue": "広く知らせることを表す漢字二文字の言葉",
+      "answerKanji": "公表",
+      "answerHiragana": "こうひょう",
+      "explanation": "文脈に合うように「公表」という言葉を穴埋め問題にしています。"
+    },
+    "enNormal": {
+      "text": "The Ministry of Internal Affairs and Communications released the preliminary results of the survey.",
+      "jaTranslation": "総務省は調査の速報結果を公表しました。",
+      "vocabNote": "Ministry of Internal Affairs and Communications (総務省), preliminary results (速報結果)"
+    },
+    "delivered": "2026.12.21",
+    "source": {
+      "name": "総務省",
+      "title": "「サービス産業動態統計調査」2026年（令和8年）10月分（速報）",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000352.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『「サービス産業動態統計調査」2026年（令和8年）10月分（速報）』（https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000352.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.21-テクノロジー・AI-4d17fcee",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "デジタル庁は、自治体向けにマイナンバーカードの利用促進に関するお役立ち情報を配信しています。",
+      "hiragana": "でじたるちょうは、じちたいむけにまいなんばーかーどのりようそくしんにかんするおだつじょうほうをはいしんしています。",
+      "explanation": "デジタル庁が自治体向けにマイナンバーカードの活用事例や国の施策などを配信していることを説明しています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "デジタル庁は、自治体や民間事業者向けにマイナンバーカードの利用促進に関するお役立ち情報を[ ？ ]しています。",
+      "fullSentenceKanji": "デジタル庁は、自治体や民間事業者向けにマイナンバーカードの利用促進に関するお役立ち情報を配信しています。",
+      "fullSentenceHiragana": "でじたるちょうは、じちたいやみかんじぎょうしゃむけにまいなんばーかーどのりようそくしんにかんするおだつじょうほうをはいしんしています。",
+      "clue": "情報を届けること",
+      "answerKanji": "配信",
+      "answerHiragana": "はいしん",
+      "explanation": "マイナンバーカードの活用事例や国の施策などの情報を自治体・民間事業者向けに配信しています。"
+    },
+    "enNormal": {
+      "text": "The Digital Agency provides useful information on promoting the use of My Number Cards for local governments.",
+      "jaTranslation": "デジタル庁は自治体向けにマイナンバーカードの利用促進に関するお役立ち情報を提供しています。",
+      "vocabNote": "Digital Agency: デジタル庁, local governments: 自治体"
+    },
+    "delivered": "2026.12.21",
+    "source": {
+      "name": "デジタル庁",
+      "title": "マイナンバーカード・インフォ（自治体向け情報）Vol.138を掲載しました",
+      "url": "https://www.digital.go.jp/policies/mynumber/local-government/info",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『マイナンバーカード・インフォ（自治体向け情報）Vol.138を掲載しました』（https://www.digital.go.jp/policies/mynumber/local-government/info）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.21-国際・政治-d954396c",
+    "category": "国際・政治",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "国土交通省は関西エアポート株式会社からの旅客取扱施設利用料の上限認可申請を許可しました。",
+      "hiragana": "こくどこうつうしょうはかんさいえあぽーとかぶしきがいしゃからのりょかくとりあつかいしせつりようりょうのじょうげんにんかしんせいをきょかしました。",
+      "explanation": "国土交通省が関西エアポート株式会社からの申請を認可した件についての説明です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "国土交通省は関西エアポート株式会社からの[ ？ ]の上限認可申請を認可しました。",
+      "fullSentenceKanji": "国土交通省は関西エアポート株式会社からの旅客取扱施設利用料の上限認可申請を認可しました。",
+      "fullSentenceHiragana": "こくどこうつうしょうはかんさいえあぽーとかぶしきがいしゃからのりょかくとりあつかいしせつりようりょうのじょうげんにんかしんせいをにんかしました。",
+      "clue": "空港の旅客ターミナルビル利用対価として航空旅客から徴収する料金",
+      "answerKanji": "旅客取扱施設利用料",
+      "answerHiragana": "りょかくとりあつかいしせつりようりょう",
+      "explanation": "旅客取扱施設利用料の上限認可申請について、国土交通省が認可を行ったことを表す文です。"
+    },
+    "enNormal": {
+      "text": "The Ministry of Land, Infrastructure, Transport and Tourism approved the application regarding passenger facility fees.",
+      "jaTranslation": "国土交通省は旅客施設利用料に関する申請を認可しました。",
+      "vocabNote": "Ministry of Land, Infrastructure, Transport and Tourism is 国土交通省."
+    },
+    "delivered": "2026.12.21",
+    "source": {
+      "name": "国土交通省",
+      "title": "関西エアポート（株）の旅客取扱施設利用料の上限認可について",
+      "url": "http://www.mlit.go.jp/report/press/kouku18_hh_000064.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『関西エアポート（株）の旅客取扱施設利用料の上限認可について』（http://www.mlit.go.jp/report/press/kouku18_hh_000064.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.21-社会・環境-46ed2d2a",
+    "category": "社会・環境",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "令和8年度特別交付税の12月交付額は4,037億円となりました。",
+      "hiragana": "れいわはちねんどとくべきこうふぜいのじゅうがつこうふがくはよんせんさんじゅうしなのおおくおくえんとなりました。",
+      "explanation": "総務省の記者会見における、令和八年度特別交付税の十二月交付に関する説明です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "交付額は、[ ？ ]となります。",
+      "fullSentenceKanji": "交付額は、4,037億円となります。",
+      "fullSentenceHiragana": "こうふがくは、よんせんさんじゅうななおくえんとなります。",
+      "clue": "十二月に交付される特別交付税の額",
+      "answerKanji": "4,037億円",
+      "answerHiragana": "よんせんさんじゅうななおくえん",
+      "explanation": "令和八年度特別交付税の十二月交付額は四千三十七億円です。"
+    },
+    "enNormal": {
+      "text": "The Ministry of Internal Affairs and Communications announced that the special local allocation tax for December amounted to 403.7 billion yen.",
+      "jaTranslation": "総務省は、十二月の特別交付税の交付額が四千三十七億円となったと発表しました。",
+      "vocabNote": "Ministry of Internal Affairs and Communications = 総務省, local allocation tax = 交付税"
+    },
+    "delivered": "2026.12.21",
+    "source": {
+      "name": "総務省",
+      "title": "藤井総務大臣閣議後記者会見の概要",
+      "url": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001602.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『藤井総務大臣閣議後記者会見の概要』（https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001602.html）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2026.12.20-経済・ビジネス-873c414f",
     "category": "経済・ビジネス",
     "date": "2026.12.18",
@@ -605,134 +733,6 @@
       "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001376.html",
       "license": "PDL1.0",
       "attribution": "出典：国土交通省『令和７年の水害被害額（暫定値）は全国で約3,100億円』（http://www.mlit.go.jp/report/press/mizukokudo03_hh_001376.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-経済・ビジネス-f53193be",
-    "category": "経済・ビジネス",
-    "date": "2026.12.12",
-    "jpNormal": {
-      "kanji": "金融庁は、金融機能の再生のための緊急措置に関する法律第5条の規定に基づき、破綻金融機関に関する報告を国会に提出しました。",
-      "hiragana": "きんゆうちょうは、きんゆうきのうのさいせいのためのきんきゅうそちにかんするほうりつだいごじょうのきていにもとづき、はたんきんゆうきかんにかんするほうこくをこっかいにていしゅつしました。",
-      "explanation": "金融庁が法律の規定に沿って、破綻金融機関の処理のために講じた措置の内容等に関する報告を国会へ提出したことを伝える内容です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "金融庁は、破綻金融機関の処理のために講じた措置の内容等に関する報告を[ ？ ]に提出しました。",
-      "fullSentenceKanji": "金融庁は、破綻金融機関の処理のために講じた措置の内容等に関する報告を国会に提出しました。",
-      "fullSentenceHiragana": "きんゆうちょうは、はたんきんゆうきかんのしょりのためにこうじたそちのないようとうにかんするほうこくをこっかいにていしゅつしました。",
-      "clue": "報告の提出先となった国の機関（漢字2文字）",
-      "answerKanji": "国会",
-      "answerHiragana": "こっかい",
-      "explanation": "金融機能の再生のための緊急措置に関する法律第5条の規定に基づき、金融庁は今回の報告を国会へ提出しました。"
-    },
-    "enNormal": {
-      "text": "The Financial Services Agency submitted a report on measures for failed financial institutions to the Diet.",
-      "jaTranslation": "金融庁は、破綻金融機関への措置に関する報告を国会に提出しました。",
-      "vocabNote": "failed financial institutions（破綻金融機関）、submit a report to（〜に報告を提出する）、the Diet（国会）"
-    },
-    "delivered": "2026.12.14",
-    "source": {
-      "name": "金融庁",
-      "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
-      "license": "PDL1.0",
-      "attribution": "出典：金融庁『破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。』（https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-テクノロジー・AI-16ecb6ab",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.15",
-    "jpNormal": {
-      "kanji": "総務省のAIネットワーク社会推進会議による第4回会合は、令和8年11月26日の10時から12時に設定されています。",
-      "hiragana": "そうむしょうのえーあいねっとわーくしゃかいすいしんかいぎによるだいよんかいかいごうは、れいわはちねんじゅういちがつにじゅうろくにちのじゅうじからじゅうにじにせっていされています。",
-      "explanation": "総務省のAIネットワーク社会推進会議においてAIによるリスクを検討する第4回ワーキンググループの日時は、令和8年11月26日の10時00分から12時00分とされています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "第4回の会合では、第3回の振り返りに加えてワーキンググループの[ ？ ]等が議題となっています。",
-      "fullSentenceKanji": "第4回の会合では、第3回の振り返りに加えてワーキンググループの最終成果物等が議題となっています。",
-      "fullSentenceHiragana": "だいよんかいのかいごうでは、だいさんかいのふりかえりにくわえてわーきんぐぐるーぷのさいしゅうせいかぶつとうがぎだいとなっています。",
-      "clue": "ワーキンググループが最終的にまとめる成果物のこと（漢字5文字）",
-      "answerKanji": "最終成果物",
-      "answerHiragana": "さいしゅうせいかぶつ",
-      "explanation": "第4回の議題には、第3回ワーキンググループの振り返りや、ワーキンググループの最終成果物等についての項目が含まれています。"
-    },
-    "enNormal": {
-      "text": "The Ministry of Internal Affairs and Communications listed topics for the fourth working group on AI risks.",
-      "jaTranslation": "総務省は、AIによるリスクに関する第4回ワーキンググループの議題を掲載しました。",
-      "vocabNote": "working group: ワーキンググループ、作業部会 / topic: 議題、テーマ"
-    },
-    "delivered": "2026.12.14",
-    "source": {
-      "name": "総務省",
-      "title": "「AIによるリスク」の検討ワーキンググループ（第4回）",
-      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html",
-      "license": "PDL1.0",
-      "attribution": "出典：総務省『「AIによるリスク」の検討ワーキンググループ（第4回）』（https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-国際・政治-79a9744d",
-    "category": "国際・政治",
-    "date": "2026.12.11",
-    "jpNormal": {
-      "kanji": "広島や長崎など全国17都市で進む特別都市建設事業について、14件の進捗状況報告書が国会へ報告された。",
-      "hiragana": "ひろしまやながさきなどぜんこくじゅうななとしですすむとくべつとしけんせつじぎょうについて、じゅうよんけんのしんちょくじょうきょうほうこくしょがこっかいへほうこくされた。",
-      "explanation": "戦後まもなく制定された14の法律に基づき、広島や長崎など17都市で実施されている事業の昨年度の進捗がまとめられました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "特別都市建設事業の進捗状況をまとめた14件の報告書が[ ？ ]され、内閣総理大臣から国会に報告された。",
-      "fullSentenceKanji": "特別都市建設事業の進捗状況をまとめた14件の報告書が閣議決定され、内閣総理大臣から国会に報告された。",
-      "fullSentenceHiragana": "とくべつとしけんせつじぎょうのしんちょくじょうきょうをまとめたじゅうよんけんのほうこくしょがかくぎけっていされ、ないかくそうりだいじんからこっかいにほうこくされた。",
-      "clue": "内閣が意思決定を行う際の手続きで、報告書を国会へ報告する前に行われたことです。",
-      "answerKanji": "閣議決定",
-      "answerHiragana": "かくぎけってい",
-      "explanation": "14の法律に基づく特別都市建設事業の報告書は、毎年1回、閣議決定を経て内閣総理大臣から国会へ報告されます。"
-    },
-    "enNormal": {
-      "text": "The Cabinet approved 14 progress reports on special urban projects in 17 cities to report to the Diet.",
-      "jaTranslation": "内閣は、17都市の特別都市建設事業に関する14件の進捗報告書を閣議決定し、国会へ報告しました。",
-      "vocabNote": "progress report: 進捗状況報告書 / special urban project: 特別都市建設事業 / Diet: 国会"
-    },
-    "delivered": "2026.12.14",
-    "source": {
-      "name": "国土交通省",
-      "title": "広島平和記念都市建設事業進捗状況報告書等の国会報告について",
-      "url": "http://www.mlit.go.jp/report/press/toshi07_hh_000304.html",
-      "license": "PDL1.0",
-      "attribution": "出典：国土交通省『広島平和記念都市建設事業進捗状況報告書等の国会報告について』（http://www.mlit.go.jp/report/press/toshi07_hh_000304.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-社会・環境-1e5a72f0",
-    "category": "社会・環境",
-    "date": "2026.12.11",
-    "jpNormal": {
-      "kanji": "国際原子力機関の職員5名と国際専門家9名が来日し、ALPS処理水の海洋放出について7回目の安全性レビューを行いました。",
-      "hiragana": "こくさいげんしりょくきかんのしょくいんごめいとこくさいせんもんかきゅうめいがらいにちし、あるぷすしょりすいのかいようほうしゅつについてななかいめのあんぜんせいれびゅーをおこないました。",
-      "explanation": "12月7日から11日にかけて、IAEAのグスタヴォ・カルーソ調整官を含む5名の職員と9名の国際専門家が日本を訪れ、海洋放出開始後7回目となる安全性レビューミッションを実施しました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "日本政府と東京電力は、放出実績や[ ？ ]の実績を説明し、IAEA国際安全基準に基づく取組について議論しました。",
-      "fullSentenceKanji": "日本政府と東京電力は、放出実績や海域モニタリングの実績を説明し、IAEA国際安全基準に基づく取組について議論しました。",
-      "fullSentenceHiragana": "にほんせいふととうきょうでんりょくは、ほうしゅつじっせきやかいいきもにたりんぐのじっせきをせつめいし、あいえーいーえーこくさいあんぜんきじゅんにもとづくとりくみについてぎろんしました。",
-      "clue": "海洋放出開始以降の海の状況を監視する調査",
-      "answerKanji": "海域モニタリング",
-      "answerHiragana": "かいいきもにたりんぐ",
-      "explanation": "12月7日、9日及び11日に、経済産業省や外務省などの日本政府並びに東京電力から、ALPS処理水の放出実績や海域モニタリングの実績等について情報提供が行われ、IAEAタスクフォースとの間で議論されました。"
-    },
-    "enNormal": {
-      "text": "An IAEA task force visited Japan for the seventh safety review of the ALPS treated water discharge.",
-      "jaTranslation": "IAEAタスクフォースはALPS処理水の放出に関する7回目の安全性レビューのために来日しました。",
-      "vocabNote": "task force: タスクフォース（特別作業班） / discharge: 放出、排出"
-    },
-    "delivered": "2026.12.14",
-    "source": {
-      "name": "経済産業省",
-      "title": "IAEAタスクフォースにより、放出開始後7回目となるALPS処理水の海洋放出に関する安全性レビューミッションが行われました",
-      "url": "https://www.meti.go.jp/press/2026/12/20261211001.html",
-      "license": "PDL1.0",
-      "attribution": "出典：経済産業省『IAEAタスクフォースにより、放出開始後7回目となるALPS処理水の海洋放出に関する安全性レビューミッションが行われました』（https://www.meti.go.jp/press/2026/12/20261211001.html）を加工してAIで作成"
     }
   }
 ]
