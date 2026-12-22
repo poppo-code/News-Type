@@ -160,38 +160,6 @@
     }
   },
   {
-    "id": "auto-2026.12.18-国際・政治-2d09b039",
-    "category": "国際・政治",
-    "date": "2026.12.17",
-    "jpNormal": {
-      "kanji": "第3ターミナルは1日数便の運航から始まり、今後段階的に便数を増やして2028年初頭までに全面開業する予定です。",
-      "hiragana": "だいさんたーみなるはいちにちすうびんのうんこうからはじまり、こんごだんかいてきにびんすうをふやしてにせんにじゅうはちねんしょとうまでにぜんめんかいぎょうするよていです。",
-      "explanation": "第3ターミナルは面積が224,562平方メートルで、年間1,900万人の旅客処理能力を備えています。当面は1日数便の運航から開始し、段階的に運用を拡大します。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "バングラデシュの空港第3ターミナル等の建設は、日本からの[ ？ ]によって行われました。",
-      "fullSentenceKanji": "バングラデシュの空港第3ターミナル等の建設は、日本からの円借款によって行われました。",
-      "fullSentenceHiragana": "ばんぐらでしゅのくうこうだいさんたーみなるとうのけんせつは、にほんからのえんしゃっかんによっておこなわれました。",
-      "clue": "二国間協力として相手国に資金を貸し付ける仕組み（漢字3文字）",
-      "answerKanji": "円借款",
-      "answerHiragana": "えんしゃっかん",
-      "explanation": "記念式典にはバングラデシュのミルジャ・フォクルル大統領らが出席し、日本政府からは国土交通省の鶴田国土交通審議官が祝辞を述べました。"
-    },
-    "enNormal": {
-      "text": "Terminal 3 in Dhaka opened partially on December 16 and is scheduled for full opening by early 2028.",
-      "jaTranslation": "ダッカの第3ターミナルは12月16日に先行開業し、2028年初頭までに全面開業する予定です。",
-      "vocabNote": "partially (部分的に・先行して), schedule (予定する), full opening (全面開業)"
-    },
-    "delivered": "2026.12.18",
-    "source": {
-      "name": "国土交通省",
-      "title": "バングラデシュ人民共和国ハズラット・シャージャラール国際空港 第３ターミナル先行開業に係る記念式典が開催されました〜日本企業連合による海外空港の運営が開始〜",
-      "url": "http://www.mlit.go.jp/report/press/kouku09_hh_000345.html",
-      "license": "PDL1.0",
-      "attribution": "出典：国土交通省『バングラデシュ人民共和国ハズラット・シャージャラール国際空港 第３ターミナル先行開業に係る記念式典が開催されました〜日本企業連合による海外空港の運営が開始〜』（http://www.mlit.go.jp/report/press/kouku09_hh_000345.html）を加工してAIで作成"
-    }
-  },
-  {
     "id": "auto-2026.12.18-社会・環境-4b714f9a",
     "category": "社会・環境",
     "date": "2026.12.18",
@@ -509,6 +477,70 @@
       "url": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001602.html",
       "license": "PDL1.0",
       "attribution": "出典：総務省『藤井総務大臣閣議後記者会見の概要』（https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001602.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.22-テクノロジー・AI-7c1f5b2a",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.22",
+    "jpNormal": {
+      "kanji": "情報処理安全確保支援士の登録申請は、2027年3月8日からオンラインで行うことが可能になります。",
+      "hiragana": "じょうほうしょりあんぜんかくほしえんしのとうろくしんせいは、にせんにじゅうしちねんさんがつようかからおんらいんでおこなうことがかのうになります。",
+      "explanation": "国家資格等情報連携・活用システムを活用し、個人番号で住民票などを確認することで戸籍謄本等の添付を省略できます。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "合格者の受験番号などの公示は、官報から[ ？ ]を利用した方法へ変更されます。",
+      "fullSentenceKanji": "合格者の受験番号などの公示は、官報からインターネットを利用した方法へ変更されます。",
+      "fullSentenceHiragana": "ごうかくしゃのじゅけんばんごうなどのこうじは、かんぽうからいんたーねっとをりようしたほうほうへへんこうされます。",
+      "clue": "試験の合格者公示などに官報の代わりとして利用される情報通信網",
+      "answerKanji": "インターネット",
+      "answerHiragana": "いんたーねっと",
+      "explanation": "試験の実施期日や合格者の受験番号などの公示は、独立行政法人情報処理推進機構がインターネット等を用いて行います。"
+    },
+    "enNormal": {
+      "text": "Online applications for security specialist registration will begin in March 2027.",
+      "jaTranslation": "情報処理安全確保支援士の登録に関するオンライン申請は、2027年3月に開始されます。",
+      "vocabNote": "application（申請）、registration（登録）、specialist（専門家・支援士）"
+    },
+    "delivered": "2026.12.22",
+    "source": {
+      "name": "経済産業省",
+      "title": "情報処理技術者試験の新たな試験区分体系などを公表しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261222001.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『情報処理技術者試験の新たな試験区分体系などを公表しました』（https://www.meti.go.jp/press/2026/12/20261222001.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.22-社会・環境-948ebe5e",
+    "category": "社会・環境",
+    "date": "2026.12.22",
+    "jpNormal": {
+      "kanji": "令和12年度末までに、鉄軌道駅全体で4,000番線にホームドアを整備する新たな目標が定められている。",
+      "hiragana": "れいわじゅうにねんどまつまでに、てつきどうえきぜんたいでよんせんばんせんにほーむどあをせいびするあらたなもくひょうがさだめられている。",
+      "explanation": "バリアフリー法に基づく基本方針の第四次整備目標では、鉄軌道駅全体で4,000番線、１日当たりの平均利用者数10万人以上の駅で900番線の整備を目指します。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "国土交通省は[ ？ ]に基づく基本方針で、令和12年度末までの新たな整備目標を定めている。",
+      "fullSentenceKanji": "国土交通省はバリアフリー法に基づく基本方針で、令和12年度末までの新たな整備目標を定めている。",
+      "fullSentenceHiragana": "こくどこうつうしょうはばりあふりーほうにもとづくきほんほうしんで、れいわじゅうにねんどまつまでのあらたなせいびもくひょうをさだめている。",
+      "clue": "高齢者や障害者等の移動を円滑化するための法律の略称",
+      "answerKanji": "バリアフリー法",
+      "answerHiragana": "ばりあふりーほう",
+      "explanation": "第三次整備目標では駅全体で3,085番線が整備された一方、１日平均10万人以上の駅は目標800番線を下回る702番線でした。"
+    },
+    "enNormal": {
+      "text": "Under the Barrier-Free Act, Japan set a new target to install platform doors on 4,000 railway tracks.",
+      "jaTranslation": "バリアフリー法に基づき、日本は鉄軌道駅全体で4,000番線にホームドアを整備する新たな目標を定めた。",
+      "vocabNote": "Barrier-Free Act: バリアフリー法 / target: 目標 / railway track: 番線（線路）"
+    },
+    "delivered": "2026.12.22",
+    "source": {
+      "name": "国土交通省",
+      "title": "第１回「ホームドア整備加速化協議会」の開催〜ホームドア整備のさらなる加速化に向けて官民が連携して協議〜",
+      "url": "http://www.mlit.go.jp/report/press/tetsudo04_hh_000141.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『第１回「ホームドア整備加速化協議会」の開催〜ホームドア整備のさらなる加速化に向けて官民が連携して協議〜』（http://www.mlit.go.jp/report/press/tetsudo04_hh_000141.html）を加工してAIで作成"
     }
   }
 ]

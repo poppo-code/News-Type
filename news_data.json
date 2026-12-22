@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-2026.12.22-経済・ビジネス-40a2f26a",
+    "category": "経済・ビジネス",
+    "date": "2026.12.22",
+    "jpNormal": {
+      "kanji": "横浜グリーンエクスポにおいてグリーンテック集中見本市の出展者が決定した。",
+      "hiragana": "よこはまぐりーんえきすぽにおいてぐりーんてっくしゅうちゅうみほんしのしゅつてんしゃがけっていした。",
+      "explanation": "国土交通省と農林水産省が横浜グリーンエクスポにおけるグリーンテック集中見本市の出展者を決定しました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "横浜グリーンエクスポのグリーンテック集中見本市では、民間企業等からの応募から[ ？ ]件の出展が選定された。",
+      "fullSentenceKanji": "横浜グリーンエクスポのグリーンテック集中見本市では、民間企業等からの応募から59件の出展が選定された。",
+      "fullSentenceHiragana": "よこはまぐりーんえきすぽのぐりーんてっくしゅうちゅうみほんしでは、みんかんきぎょうとうからのおうぼからごじゅうきゅうけんのしゅつてんがせんていされた。",
+      "clue": "選定された民間企業等による出展の件数",
+      "answerKanji": "59",
+      "answerHiragana": "ごじゅうきゅう",
+      "explanation": "民間企業等からの応募90件について審査を行い、59件の出展が選定されました。"
+    },
+    "enNormal": {
+      "text": "The Ministry of Land, Infrastructure, Transport and Tourism selected exhibitors for the green tech exhibition at the Yokohama Expo.",
+      "jaTranslation": "国土交通省などは横浜博覧会でのグリーンテック見本市の出展者を選定した。",
+      "vocabNote": "Exhibitor means a person or organization that exhibits."
+    },
+    "delivered": "2026.12.22",
+    "source": {
+      "name": "国土交通省",
+      "title": "グリーンテック集中見本市の出展者が決定しました！〜日本の最先端グリーンテック94件が、横浜グリーンエクスポに集結〜",
+      "url": "http://www.mlit.go.jp/report/press/toshi03_hh_000230.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『グリーンテック集中見本市の出展者が決定しました！〜日本の最先端グリーンテック94件が、横浜グリーンエクスポに集結〜』（http://www.mlit.go.jp/report/press/toshi03_hh_000230.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.22-テクノロジー・AI-e787bcb3",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.22",
+    "jpNormal": {
+      "kanji": "経済産業省は、AIなどの進化に合わせて、2027年度以降の新たな情報処理技術者試験の区分体系を発表しました。",
+      "hiragana": "けいざいさんぎょうしょうは、えーあいなどのしんかにあわせて、にせんにじゅうしちねんどいこうのあらたなじょうほうしょりぎじゅつしゃしけんのくぶんたいけいをはっぴょうしました。",
+      "explanation": "AIなどの急速な進化に伴うスキルの変化を踏まえ、応用情報技術者試験や高度試験を再編し、データマネジメント試験などを新設します。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "応用情報技術者試験や高度試験を再編し、新たに高度情報技術試験と[ ？ ]を創設します。",
+      "fullSentenceKanji": "応用情報技術者試験や高度試験を再編し、新たに高度情報技術試験とデータマネジメント試験を創設します。",
+      "fullSentenceHiragana": "おうようじょうほうぎじゅつしゃしけんやこうどしけんをさいへんし、あらたにこうどじょうほうぎじゅつしけんとでーたまねじめんとしけんをそうせつします。",
+      "clue": "高度情報技術試験とともに新設される、データに関する試験区分",
+      "answerKanji": "データマネジメント試験",
+      "answerHiragana": "でーたまねじめんとしけん",
+      "explanation": "高度情報技術試験（マネジメント、データ・AI、システム）と併せて創設され、2027年秋以降の開始が予定されています。"
+    },
+    "enNormal": {
+      "text": "METI will reorganize national IT exams from fiscal 2027 to reflect rapid advances in AI.",
+      "jaTranslation": "経済産業省は、AIの急速な進化を反映し、2027年度から国家IT試験を再編します。",
+      "vocabNote": "reorganize（再編する）、reflect（反映する）、advance（進歩・進化）"
+    },
+    "delivered": "2026.12.22",
+    "source": {
+      "name": "経済産業省",
+      "title": "情報処理技術者試験の新たな試験区分体系などを公表しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261222001.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『情報処理技術者試験の新たな試験区分体系などを公表しました』（https://www.meti.go.jp/press/2026/12/20261222001.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.18-国際・政治-2d09b039",
+    "category": "国際・政治",
+    "date": "2026.12.17",
+    "jpNormal": {
+      "kanji": "第3ターミナルは1日数便の運航から始まり、今後段階的に便数を増やして2028年初頭までに全面開業する予定です。",
+      "hiragana": "だいさんたーみなるはいちにちすうびんのうんこうからはじまり、こんごだんかいてきにびんすうをふやしてにせんにじゅうはちねんしょとうまでにぜんめんかいぎょうするよていです。",
+      "explanation": "第3ターミナルは面積が224,562平方メートルで、年間1,900万人の旅客処理能力を備えています。当面は1日数便の運航から開始し、段階的に運用を拡大します。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "バングラデシュの空港第3ターミナル等の建設は、日本からの[ ？ ]によって行われました。",
+      "fullSentenceKanji": "バングラデシュの空港第3ターミナル等の建設は、日本からの円借款によって行われました。",
+      "fullSentenceHiragana": "ばんぐらでしゅのくうこうだいさんたーみなるとうのけんせつは、にほんからのえんしゃっかんによっておこなわれました。",
+      "clue": "二国間協力として相手国に資金を貸し付ける仕組み（漢字3文字）",
+      "answerKanji": "円借款",
+      "answerHiragana": "えんしゃっかん",
+      "explanation": "記念式典にはバングラデシュのミルジャ・フォクルル大統領らが出席し、日本政府からは国土交通省の鶴田国土交通審議官が祝辞を述べました。"
+    },
+    "enNormal": {
+      "text": "Terminal 3 in Dhaka opened partially on December 16 and is scheduled for full opening by early 2028.",
+      "jaTranslation": "ダッカの第3ターミナルは12月16日に先行開業し、2028年初頭までに全面開業する予定です。",
+      "vocabNote": "partially (部分的に・先行して), schedule (予定する), full opening (全面開業)"
+    },
+    "delivered": "2026.12.22",
+    "source": {
+      "name": "国土交通省",
+      "title": "バングラデシュ人民共和国ハズラット・シャージャラール国際空港 第３ターミナル先行開業に係る記念式典が開催されました〜日本企業連合による海外空港の運営が開始〜",
+      "url": "http://www.mlit.go.jp/report/press/kouku09_hh_000345.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『バングラデシュ人民共和国ハズラット・シャージャラール国際空港 第３ターミナル先行開業に係る記念式典が開催されました〜日本企業連合による海外空港の運営が開始〜』（http://www.mlit.go.jp/report/press/kouku09_hh_000345.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.22-社会・環境-79765fac",
+    "category": "社会・環境",
+    "date": "2026.12.22",
+    "jpNormal": {
+      "kanji": "国土交通省は、ホームドア整備のさらなる加速化に向け、鉄道事業者や地方公共団体と課題を共有する協議会を開く。",
+      "hiragana": "こくどこうつうしょうは、ほーむどあせいびのさらなるかそくかにむけ、てつどうじぎょうしゃやちほうこうきょうだんたいとかだいをきょうゆうするきょうぎかいをひらく。",
+      "explanation": "ホームドア整備の進捗状況や課題を共有し、官民連携で解決策を探る第１回協議会を令和８年12月24日に開催します。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "国土交通省は、ホームドア整備の課題の解決策を[ ？ ]で探るため、第１回ホームドア整備加速化協議会を開催する。",
+      "fullSentenceKanji": "国土交通省は、ホームドア整備の課題の解決策を官民連携で探るため、第１回ホームドア整備加速化協議会を開催する。",
+      "fullSentenceHiragana": "こくどこうつうしょうは、ほーむどあせいびのかだいのかいけつさくをかんみんれんけいでさぐるため、だいいっかいほーむどあせいびかそくかきょうぎかいをかいさいする。",
+      "clue": "国や地方公共団体と民間企業が協力すること",
+      "answerKanji": "官民連携",
+      "answerHiragana": "かんみんれんけい",
+      "explanation": "鉄道利用者の安全・安心の確保に向けて、鉄道事業者と関係地方公共団体が整備の進捗や課題を共有し、対策を話し合います。"
+    },
+    "enNormal": {
+      "text": "Japan's transport ministry will hold a council meeting to accelerate platform door installation.",
+      "jaTranslation": "日本の国土交通省は、ホームドアの設置を加速させるための協議会を開催する。",
+      "vocabNote": "accelerate: 加速させる / platform door: ホームドア / installation: 設置"
+    },
+    "delivered": "2026.12.22",
+    "source": {
+      "name": "国土交通省",
+      "title": "第１回「ホームドア整備加速化協議会」の開催〜ホームドア整備のさらなる加速化に向けて官民が連携して協議〜",
+      "url": "http://www.mlit.go.jp/report/press/tetsudo04_hh_000141.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『第１回「ホームドア整備加速化協議会」の開催〜ホームドア整備のさらなる加速化に向けて官民が連携して協議〜』（http://www.mlit.go.jp/report/press/tetsudo04_hh_000141.html）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2026.12.21-経済・ビジネス-318b5ac0",
     "category": "経済・ビジネス",
     "date": "2026.12.21",
