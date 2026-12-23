@@ -542,5 +542,101 @@
       "license": "PDL1.0",
       "attribution": "出典：国土交通省『第１回「ホームドア整備加速化協議会」の開催〜ホームドア整備のさらなる加速化に向けて官民が連携して協議〜』（http://www.mlit.go.jp/report/press/tetsudo04_hh_000141.html）を加工してAIで作成"
     }
+  },
+  {
+    "id": "auto-2026.12.23-経済・ビジネス-fe51a0b7",
+    "category": "経済・ビジネス",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "株式会社地域経済活性化支援機構と熊本県は、包括的連携協定を締結したことを公表した。",
+      "hiragana": "かぶしきがいしゃちいきけいざいかっせいかしえんきこうとくまもとけんは、ほうかつてきれんけいきょうていをていけつしたことをこうひょうした。",
+      "explanation": "金融庁が令和8年12月23日に掲載したお知らせにおいて、株式会社地域経済活性化支援機構（REVIC）と熊本県による包括的連携協定の締結が公表されたことが案内されています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "金融行政等に関する一般的な質問等は、[ ？ ]で承ると注記されている。",
+      "fullSentenceKanji": "金融行政等に関する一般的な質問等は、金融サービス利用者相談室で承ると注記されている。",
+      "fullSentenceHiragana": "きんゆうぎょうせいとうにかんするいっぱんてきなしつもんとうは、きんゆうさーびすりようしゃそうだんしつでうけたまわるとちゅうきされている。",
+      "clue": "金融庁が一般的な問い合わせ先として案内している相談窓口",
+      "answerKanji": "金融サービス利用者相談室",
+      "answerHiragana": "きんゆうさーびすりようしゃそうだんしつ",
+      "explanation": "金融庁の問合せ先の注記では、今回の公表に関する窓口とは別に、金融行政等に関する一般的な質問などは金融サービス利用者相談室で承る旨が記されています。"
+    },
+    "enNormal": {
+      "text": "REVIC and Kumamoto Prefecture also announced the signing of a comprehensive cooperation agreement.",
+      "jaTranslation": "REVICと熊本県は、包括的連携協定の締結についても公表しました。",
+      "vocabNote": "Prefecture: 県 / comprehensive: 包括的な / agreement: 協定"
+    },
+    "delivered": "2026.12.23",
+    "source": {
+      "name": "金融庁",
+      "title": "「令和8年熊本地震復興支援投資事業有限責任組合」の設立等について公表しました。",
+      "url": "https://www.fsa.go.jp/ordinary/earthquake202607/fund2.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『「令和8年熊本地震復興支援投資事業有限責任組合」の設立等について公表しました。』（https://www.fsa.go.jp/ordinary/earthquake202607/fund2.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.23-国際・政治-d407be70",
+    "category": "国際・政治",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "勤務は土日休日を除く8時30分から17時15分までで、テレワーク制度はあるが原則として霞が関へ出勤する。",
+      "hiragana": "きんむはどにちきゅうじつをのぞくはちじさんじゅっぷんからじゅうしちじじゅうごふんまでで、てれわーくせいどはあるがげんそくとしてかすみがせきへしゅっきんする。",
+      "explanation": "勤務時間は8時30分から17時15分までで休憩は60分であり、テレワーク制度が用意されているものの原則は出勤となる。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "応募は写真を貼った履歴書を1月22日必着で郵送し、[ ？ ]を経て面接日時等が通知される。",
+      "fullSentenceKanji": "応募は写真を貼った履歴書を1月22日必着で郵送し、書類選考を経て面接日時等が通知される。",
+      "fullSentenceHiragana": "おうぼはしゃしんをはったりれきしょをいちがつにじゅうににちひっちゃくでゆうそうし、しょるいせんこうをへてめんせつにちじとうがつうちされる。",
+      "clue": "提出された書類の内容を審査して選ぶこと",
+      "answerKanji": "書類選考",
+      "answerHiragana": "しょるいせんこう",
+      "explanation": "応募締切りは1月22日必着で、必要事項を記載し写真を貼った履歴書を郵送すると、書類選考の上で面接日時などが通知される。"
+    },
+    "enNormal": {
+      "text": "Applicants must mail a resume with a photo by January 22 for document screening before interviews.",
+      "jaTranslation": "応募者は面接前の書類選考のため、1月22日までに写真付きの履歴書を郵送しなければならない。",
+      "vocabNote": "applicant: 応募者 / resume: 履歴書 / document screening: 書類選考"
+    },
+    "delivered": "2026.12.23",
+    "source": {
+      "name": "総務省",
+      "title": "国際戦略局国際戦略課国際機関室 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000149.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『国際戦略局国際戦略課国際機関室 非常勤職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000149.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.23-社会・環境-fdb3e135",
+    "category": "社会・環境",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "一級建築士試験の設計製図の試験の合格者に対する通知や成績の案内はマイページで行われます。",
+      "hiragana": "いっきゅうけんちくししけんのせっけいせいずのしけんのごうかくしゃにたいするつうちやせいせきのあんないはまいぺーじでおこなわれます。",
+      "explanation": "合格者への通知方法について説明しています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "一級建築士試験は建築士法に基づき、国土交通大臣の[ ？ ]試験機関が実施しています。",
+      "fullSentenceKanji": "一級建築士試験は建築士法に基づき、国土交通大臣の指定試験機関が実施しています。",
+      "fullSentenceHiragana": "いっきゅうけんちくししけんはいけんちくしほうにもとづき、こくどこうつうだいじんのしていしけんきかんがじっししています。",
+      "clue": "指定された試験機関の種別",
+      "answerKanji": "指定",
+      "answerHiragana": "してい",
+      "explanation": "一級建築士試験は国土交通大臣の指定試験機関が実施しています。"
+    },
+    "enNormal": {
+      "text": "The examination is conducted by a designated testing organization under the Architect Act.",
+      "jaTranslation": "試験は建築士法に基づき指定試験機関によって実施されます。",
+      "vocabNote": "designated testing organization: 指定試験機関"
+    },
+    "delivered": "2026.12.23",
+    "source": {
+      "name": "国土交通省",
+      "title": "令和８年一級建築士試験「設計製図の試験」の合格者を決定〜2,661人の合格者、合格率は21.2％〜",
+      "url": "http://www.mlit.go.jp/report/press/house05_hh_001175.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『令和８年一級建築士試験「設計製図の試験」の合格者を決定〜2,661人の合格者、合格率は21.2％〜』（http://www.mlit.go.jp/report/press/house05_hh_001175.html）を加工してAIで作成"
+    }
   }
 ]

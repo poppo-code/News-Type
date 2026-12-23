@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-2026.12.23-経済・ビジネス-f062be72",
+    "category": "経済・ビジネス",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "金融庁は令和8年12月23日、地域経済活性化支援機構による熊本地震復興支援の組合設立公表を知らせた。",
+      "hiragana": "きんゆうちょうはれいわはちねんじゅうにがつにじゅうさんにち、ちいきけいざいかっせいかしえんきこうによるくまもとじしんふっこうしえんのくみあいせつりつこうひょうをしらせた。",
+      "explanation": "金融庁が令和8年12月23日に、地域経済活性化支援機構（REVIC）から「令和8年熊本地震復興支援投資事業有限責任組合」の設立が公表されたことをお知らせした発表に基づきます。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "参考項目には、令和8年熊本地震による被災事業者の[ ？ ]に対応する復興支援ファンドの設立が挙げられている。",
+      "fullSentenceKanji": "参考項目には、令和8年熊本地震による被災事業者の多重債務問題に対応する復興支援ファンドの設立が挙げられている。",
+      "fullSentenceHiragana": "さんこうこうもくには、れいわはちねんくまもとじしんによるひさいじぎょうしゃのたじゅうさいむもんだいにたいおうするふっこうしえんふぁんどのせつりつがあげられている。",
+      "clue": "複数の借入先からの債務が重なっている状況を指す課題",
+      "answerKanji": "多重債務問題",
+      "answerHiragana": "たじゅうさいむもんだい",
+      "explanation": "発表文の参考欄では、熊本産業復興相談センターの開設および復興支援ファンドの設立について、令和8年熊本地震による被災事業者の多重債務問題への対応であることが示されています。"
+    },
+    "enNormal": {
+      "text": "Japan's FSA noted that REVIC announced a recovery investment partnership for the 2026 Kumamoto earthquake.",
+      "jaTranslation": "日本の金融庁は、REVICが2026年熊本地震向けの復興支援投資組合の設立を公表したことを伝えました。",
+      "vocabNote": "partnership: 組合・提携 / earthquake: 地震 / recovery: 復興"
+    },
+    "delivered": "2026.12.23",
+    "source": {
+      "name": "金融庁",
+      "title": "「令和8年熊本地震復興支援投資事業有限責任組合」の設立等について公表しました。",
+      "url": "https://www.fsa.go.jp/ordinary/earthquake202607/fund2.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『「令和8年熊本地震復興支援投資事業有限責任組合」の設立等について公表しました。』（https://www.fsa.go.jp/ordinary/earthquake202607/fund2.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.23-テクノロジー・AI-78bd57c0",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.22",
+    "jpNormal": {
+      "kanji": "資料をご利用される際、事前のご連絡は不要です。",
+      "hiragana": "しりょうをごりようされるさい、じぜんのごれんらくはふようです。",
+      "explanation": "掲載されている資料は自由に利用でき、事前連絡も不要であるというお知らせです。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "資料をご利用される際、事前の[ ？ ]は不要です。",
+      "fullSentenceKanji": "資料をご利用される際、事前のご連絡は不要です。",
+      "fullSentenceHiragana": "しりょうをごりようされるさい、じぜんのごれんらくはふようです。",
+      "clue": "おこなう前に相手に知らせることを指します",
+      "answerKanji": "ご連絡",
+      "answerHiragana": "ごれんらく",
+      "explanation": "掲載されている資料は自由に使用可能で、事前の連絡は必要ありません。"
+    },
+    "enNormal": {
+      "text": "Prior contact is not required when using the materials provided on the website.",
+      "jaTranslation": "ウェブサイトで提供されている資料を利用する際、事前の連絡は不要です。",
+      "vocabNote": "prior contact: 事前の連絡, required: 必要な"
+    },
+    "delivered": "2026.12.23",
+    "source": {
+      "name": "デジタル庁",
+      "title": "広報資料に「確定申告」に関するリーフレットを掲載しました",
+      "url": "https://www.digital.go.jp/policies/mynumber_resources",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『広報資料に「確定申告」に関するリーフレットを掲載しました』（https://www.digital.go.jp/policies/mynumber_resources）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.23-国際・政治-0b7865a6",
+    "category": "国際・政治",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "総務省の国際機関室は、国内外の出張手続や旅費精算などの事務補助を担う非常勤国家公務員を募集している。",
+      "hiragana": "そうむしょうのこくさいきかんしつは、こくないがいのしゅっちょうてつづきやりょひせいさんなどのじむほじょをになうひじょうきんこっかこうむいんをぼしゅうしている。",
+      "explanation": "総務省国際戦略局国際戦略課国際機関室は、海外及び国内出張に係る事務補助や一般事務を行う非常勤職員を採用すると発表した。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "応募には行政機関または一般企業等での1年以上の[ ？ ]とパソコン操作が求められる。",
+      "fullSentenceKanji": "応募には行政機関または一般企業等での1年以上の実務経験とパソコン操作が求められる。",
+      "fullSentenceHiragana": "おうぼにはぎょうせいきかんまたはいっぱんきぎょうとうでのいちねんいじょうのじつむけいけんとぱそこんそうさがもとめられる。",
+      "clue": "職務に関する実際の経験",
+      "answerKanji": "実務経験",
+      "answerHiragana": "じつむけいけん",
+      "explanation": "応募要件として、行政機関や一般企業等における1年以上の実務経験に加え、Word・Excel・Outlookのパソコン操作ができることが挙げられている。"
+    },
+    "enNormal": {
+      "text": "The Ministry of Internal Affairs and Communications is recruiting part-time clerical support staff.",
+      "jaTranslation": "総務省は非常勤の事務補助職員を募集している。",
+      "vocabNote": "recruit: 募集する / part-time: 非常勤の / clerical support: 事務補助"
+    },
+    "delivered": "2026.12.23",
+    "source": {
+      "name": "総務省",
+      "title": "国際戦略局国際戦略課国際機関室 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000149.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『国際戦略局国際戦略課国際機関室 非常勤職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000149.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.23-社会・環境-85f68984",
+    "category": "社会・環境",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "国土交通省は、一級建築士試験の設計製図の試験における合格者を決定し、合格率は21.2パーセントとなりました。",
+      "hiragana": "こくどこうつうしょうは、いっきゅうけんちくししけんのせっけいせいずのしけんにおけるごうかくしゃをけっていし、ごうかくりつはにじゅういっぺーせんととなとめました。",
+      "explanation": "国土交通省が発表した令和八年一級建築士試験の設計製図の試験結果に関する内容です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "令和八年十月十一日に実施された一級建築士試験の設計製図の試験では、[ ？ ]人の合格者が決定されました。",
+      "fullSentenceKanji": "令和八年十月十一日に実施された一級建築士試験の設計製図の試験では、2,661人の合格者が決定されました。",
+      "fullSentenceHiragana": "れいわはちねんじがつじゅういちにちにじっしされたいっきゅうけんちくししけんのせっけいせいずのしけんでは、にせんろくぴゃくろくじゅういちにんのごうかくしゃがけっていされました。",
+      "clue": "合格者数",
+      "answerKanji": "2,661",
+      "answerHiragana": "にせんろくぴゃくろくじゅういち",
+      "explanation": "本文によると令和八年十月十一日に実施された試験の合格者数は二千六百六十一人です。"
+    },
+    "enNormal": {
+      "text": "The Ministry of Land, Infrastructure, Transport and Tourism announced the successful candidates for the first-class architect examination.",
+      "jaTranslation": "国土交通省が一級建築士試験の合格者を発表しました。",
+      "vocabNote": "Ministry of Land, Infrastructure, Transport and Tourism: 国土交通省"
+    },
+    "delivered": "2026.12.23",
+    "source": {
+      "name": "国土交通省",
+      "title": "令和８年一級建築士試験「設計製図の試験」の合格者を決定〜2,661人の合格者、合格率は21.2％〜",
+      "url": "http://www.mlit.go.jp/report/press/house05_hh_001175.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『令和８年一級建築士試験「設計製図の試験」の合格者を決定〜2,661人の合格者、合格率は21.2％〜』（http://www.mlit.go.jp/report/press/house05_hh_001175.html）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2026.12.22-経済・ビジネス-40a2f26a",
     "category": "経済・ビジネス",
     "date": "2026.12.22",
@@ -733,134 +861,6 @@
       "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001378.html",
       "license": "PDL1.0",
       "attribution": "出典：国土交通省『「NIPPON防災資産」の第３回認定式を開催します〜新たに４件を認定し、災害の記憶と教訓を未来へ〜』（http://www.mlit.go.jp/report/press/mizukokudo03_hh_001378.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.16-経済・ビジネス-ffd15881",
-    "category": "経済・ビジネス",
-    "date": "2026.12.16",
-    "jpNormal": {
-      "kanji": "金融庁は、客観性を確保し評価の質を高めるため、有識者による意見照会を行って政策評価実施計画を策定した。",
-      "hiragana": "きんゆうちょうは、きゃっかんせいをかくほしひょうかのしつをたかめるため、ゆうししゃによるいけんしょうかいをおこなってせいさくひょうかじっしけいかくをさくてした。",
-      "explanation": "金融庁が政策評価実施計画を策定した際の取り組みについての説明文です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "金融庁は、政策評価の客観性と質を高めるため、[ ？ ]からの意見照会を行いました。",
-      "fullSentenceKanji": "金融庁は、政策評価の客観性と質を高めるため、有識者からの意見照会を行いました。",
-      "fullSentenceHiragana": "きんゆうちょうは、せいさくひょうかのきゃっかんせいとしつをたかめるため、ゆうししゃからのいけんしょうかいをおこなました。",
-      "clue": "政策評価の質を高めるために意見照会を行った対象の人々を指す言葉です",
-      "answerKanji": "有識者",
-      "answerHiragana": "ゆうししゃ",
-      "explanation": "評価の質を高めるため、有識者から成る会議メンバーに意見照会を行っています。"
-    },
-    "enNormal": {
-      "text": "The Financial Services Agency formulated the policy evaluation implementation plan.",
-      "jaTranslation": "金融庁は政策評価実施計画を策定しました。",
-      "vocabNote": "Financial Services Agency: 金融庁、formulate: 策定する"
-    },
-    "delivered": "2026.12.16",
-    "source": {
-      "name": "金融庁",
-      "title": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/20261215/20261215.html",
-      "license": "PDL1.0",
-      "attribution": "出典：金融庁『「令和８年度金融庁政策評価実施計画」の策定について公表しました。』（https://www.fsa.go.jp/news/r8/20261215/20261215.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.14-テクノロジー・AI-d6629229",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.15",
-    "jpNormal": {
-      "kanji": "第4回の議題には、AIエージェント等とフィジカルAIのリスクについての項目があります。",
-      "hiragana": "だいよんかいのぎだいには、えーあいえーじぇんととうとふぃじかるえーあいのりすくについてのこうもくがあります。",
-      "explanation": "総務省の第4回ワーキンググループでは、AIエージェント等とフィジカルAIのリスクについてが議題の一つとして挙げられています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "各リスクに対する対策について取り上げられ、資料として[ ？ ]のリスク対策一覧が示されています。",
-      "fullSentenceKanji": "各リスクに対する対策について取り上げられ、資料として構成員限りのリスク対策一覧が示されています。",
-      "fullSentenceHiragana": "かくりすくにたいするたいさくについてとりあげられ、しりょうとしてこうせいいんかぎりのりすくたいさくいちらんがしめされています。",
-      "clue": "会議のメンバーのみに限定されていることを示す表現（漢字5文字）",
-      "answerKanji": "構成員限り",
-      "answerHiragana": "こうせいいんかぎり",
-      "explanation": "第4回では各リスクに対する対策が議題とされており、資料1の事務局説明資料および資料2の別添リスク対策一覧はいずれも構成員限りとされています。"
-    },
-    "enNormal": {
-      "text": "The fourth meeting agenda covers risks of AI agents and physical AI along with risk countermeasures.",
-      "jaTranslation": "第4回会合の議題は、AIエージェントとフィジカルAIのリスクおよびリスク対策を扱っています。",
-      "vocabNote": "agenda: 議題 / physical AI: フィジカルAI / countermeasure: 対策"
-    },
-    "delivered": "2026.12.16",
-    "source": {
-      "name": "総務省",
-      "title": "「AIによるリスク」の検討ワーキンググループ（第4回）",
-      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html",
-      "license": "PDL1.0",
-      "attribution": "出典：総務省『「AIによるリスク」の検討ワーキンググループ（第4回）』（https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.16-国際・政治-e18272ed",
-    "category": "国際・政治",
-    "date": "2026.12.14",
-    "jpNormal": {
-      "kanji": "会議において、我が国は複数国の交渉団と協議や意見交換を実施しました。",
-      "hiragana": "かいぎにおいて、わがくにわふくすうこくのこうしょうだんときょうぎやいけんこうかんをじっしした。",
-      "explanation": "会議の中で、我が国が複数の国の交渉団と協議や意見交換を行ったことを述べています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "会議には我が国を含め多数の国や地域が参加し、[ ？ ]から毎年開催されています。",
-      "fullSentenceKanji": "会議には我が国を含め多数の国や地域が参加し、2008年から毎年開催されています。",
-      "fullSentenceHiragana": "かいぎにはわがくにをふくめたすうのくやちいきがさんかし、にせんんはちねんからまいねんかいさいされています。",
-      "clue": "会議が毎年開催されるようになった年",
-      "answerKanji": "2008年",
-      "answerHiragana": "にせんんはちねん",
-      "explanation": "会議は2008年から毎年開催されています。"
-    },
-    "enNormal": {
-      "text": "The international event has been held every year since two thousand and eight with many participating countries.",
-      "jaTranslation": "この国際的なイベントは、多くの参加国とともに2008年から毎年開催されています。",
-      "vocabNote": "participating countries (参加国), held every year (毎年開催される)"
-    },
-    "delivered": "2026.12.16",
-    "source": {
-      "name": "国土交通省",
-      "title": "ICAN2026における各国交渉団との協議の結果について",
-      "url": "http://www.mlit.go.jp/report/press/kouku03_hh_000307.html",
-      "license": "PDL1.0",
-      "attribution": "出典：国土交通省『ICAN2026における各国交渉団との協議の結果について』（http://www.mlit.go.jp/report/press/kouku03_hh_000307.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.16-社会・環境-56dfd24c",
-    "category": "社会・環境",
-    "date": "2026.12.16",
-    "jpNormal": {
-      "kanji": "国土交通省のまとめによると、令和7年の全国の水害被害額の暫定値は約3100億円で、都道府県別では熊本県が約620億円で最も多くなりました。",
-      "hiragana": "こくどこうつうしょうのまとめによると、れいわななねんのぜんこくのすいがいひがいがくのざんていちはやくさんぜんひゃくおくえんで、とどうふけんべつではくまもとけんがやくろっぴゃくにじゅうおくえんでもっともおおくなりました。",
-      "explanation": "国土交通省は昭和36年から水害被害額を集計しており、令和7年の暫定値は全国で約3100億円、次いで石川県が約450億円、鹿児島県が約370億円でした。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "国土交通省は昭和36年から水害による被害額を[ ？ ]で集計しており、令和7年の暫定値は熊本県や石川県などが上位となりました。",
-      "fullSentenceKanji": "国土交通省は昭和36年から水害による被害額を暦年単位で集計しており、令和7年の暫定値は熊本県や石川県などが上位となりました。",
-      "fullSentenceHiragana": "こくどこうつうしょうはしょうわさんじゅうろくねんからすいがいによるひがいがくをれきねんたんいでしゅうけいしており、れいわななねんのざんていちはくまもとけんやいしかわけんなどがじょういとなりました。",
-      "clue": "1年ごとの区切りを基準とする集計方法",
-      "answerKanji": "暦年単位",
-      "answerHiragana": "れきねんたんい",
-      "explanation": "暦年単位での集計には、洪水、内水、高潮、津波、土石流、地すべり等による被害が含まれており、最終的な取りまとめ結果は精査後に公表される予定です。"
-    },
-    "enNormal": {
-      "text": "Flood damage across the nation reached about 310 billion yen in Reiwa 7, led by Kumamoto.",
-      "jaTranslation": "令和7年の全国の水害被害額は約3100億円に達し、熊本県が最も多くなりました。",
-      "vocabNote": "flood damage: 水害被害、reach: ～に達する、led by: ～が筆頭となって"
-    },
-    "delivered": "2026.12.16",
-    "source": {
-      "name": "国土交通省",
-      "title": "令和７年の水害被害額（暫定値）は全国で約3,100億円",
-      "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001376.html",
-      "license": "PDL1.0",
-      "attribution": "出典：国土交通省『令和７年の水害被害額（暫定値）は全国で約3,100億円』（http://www.mlit.go.jp/report/press/mizukokudo03_hh_001376.html）を加工してAIで作成"
     }
   }
 ]
