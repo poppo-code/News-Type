@@ -638,5 +638,133 @@
       "license": "PDL1.0",
       "attribution": "出典：国土交通省『令和８年一級建築士試験「設計製図の試験」の合格者を決定〜2,661人の合格者、合格率は21.2％〜』（http://www.mlit.go.jp/report/press/house05_hh_001175.html）を加工してAIで作成"
     }
+  },
+  {
+    "id": "auto-2026.12.24-経済・ビジネス-1b324e4b",
+    "category": "経済・ビジネス",
+    "date": "2026.12.24",
+    "jpNormal": {
+      "kanji": "意見の募集は10月16日から11月16日まで行われ、11の個人から延べ30件のコメントが寄せられました。",
+      "hiragana": "いけんのぼしゅうはじゅうがつじゅうろくにちからじゅういちがつじゅうろくにちまでおこなわれ、じゅういちのこじんからのべさんじゅっけんのこめんとがよせられました。",
+      "explanation": "意見書に関して令和8年10月16日から11月16日まで意見募集が行われ、11の個人から延べ30件のコメントが集まりました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "この発表における企画市場局の所管課は、金融庁の[ ？ ]です。",
+      "fullSentenceKanji": "この発表における企画市場局の所管課は、金融庁の企業開示課です。",
+      "fullSentenceHiragana": "このはっぴょうにおけるきかくしじょうきょくのしょかんかは、きんゆうちょうのきぎょうかいじかです。",
+      "clue": "金融庁の企画市場局に属する、本件の所管部署の名称",
+      "answerKanji": "企業開示課",
+      "answerHiragana": "きぎょうかいじか",
+      "explanation": "本件の発表資料には、所管部署として企画市場局企業開示課が記載されています。"
+    },
+    "enNormal": {
+      "text": "From October 16 to November 16, 11 individuals submitted a total of 30 comments.",
+      "jaTranslation": "10月16日から11月16日にかけて、11の個人から延べ30件のコメントが寄せられました。",
+      "vocabNote": "submit（提出する、寄せる）、a total of（合計で、延べ）"
+    },
+    "delivered": "2026.12.24",
+    "source": {
+      "name": "金融庁",
+      "title": "「監査基準の改訂に関する意見書」について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『「監査基準の改訂に関する意見書」について公表しました。』（https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.24-テクノロジー・AI-2575b12c",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "自治体のシステム標準化には、人的および財政的な負担の軽減やセキュリティレベルの高度化が期待されている。",
+      "hiragana": "じちたいのしすてむひょうじゅんかには、じんてきおよびざいせいてきなふたんのけいげんやせきゅりてぃれべるのこうどかがきたいされている。",
+      "explanation": "デジタル庁によると、システムを標準化してガバメントクラウドへ移行することで、管理のしやすさやサイバーセキュリティの向上、住民サービスや政策判断への活用が可能になるとされています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "大規模な自治体の移行も含めた[ ？ ]の完成は、最終的に令和12年度になる見通しだ。",
+      "fullSentenceKanji": "大規模な自治体の移行も含めた自治体クラウドの完成は、最終的に令和12年度になる見通しだ。",
+      "fullSentenceHiragana": "だいきぼなじちたいのいこうもふくめたじちたいくらうどのかんせいは、さいしゅうてきにれいわじゅうにねんどになるみとおしだ。",
+      "clue": "地方公共団体が利用するクラウド環境のこと（漢字3文字＋カタカナ4文字）。",
+      "answerKanji": "自治体クラウド",
+      "answerHiragana": "じちたいくらうど",
+      "explanation": "令和9年度末には全体の約9割まで移行が進む予定ですが、システムが大きい大都市の移行が最後になるため、自治体クラウドの最終的な完成は令和12年度までかかると説明されています。"
+    },
+    "enNormal": {
+      "text": "Standardizing local systems onto the government cloud aims to boost security and ease staff burdens.",
+      "jaTranslation": "自治体システムをガバメントクラウドへ標準化することは、セキュリティ向上と職員の負担軽減を目指している。",
+      "vocabNote": "standardize（標準化する）、government cloud（ガバメントクラウド）、ease burdens（負担を軽減する）"
+    },
+    "delivered": "2026.12.24",
+    "source": {
+      "name": "デジタル庁",
+      "title": "古川大臣記者会見・臨時記者会見（令和8年12月23日）要旨を掲載しました",
+      "url": "https://www.digital.go.jp/speech/minister-261223-01",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『古川大臣記者会見・臨時記者会見（令和8年12月23日）要旨を掲載しました』（https://www.digital.go.jp/speech/minister-261223-01）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.24-国際・政治-669a5e42",
+    "category": "国際・政治",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "テレワーク制度はあるが、原則として東京都千代田区霞が関の勤務地に出勤する必要がある。",
+      "hiragana": "てれわーくせいどはあるが、げんそくとしてとうきょうとちよだくかすみがせきのきんむちにしゅっきんするひつようがある。",
+      "explanation": "勤務先は東京都千代田区霞が関にある総務省国際戦略局の国際協力課と国際展開課の両課で、テレワーク制度はありますが原則出勤が必要です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "一月十五日の締切りまでに履歴書を提出すると、[ ？ ]の上で面接日時などが通知される。",
+      "fullSentenceKanji": "一月十五日の締切りまでに履歴書を提出すると、書類選考の上で面接日時などが通知される。",
+      "fullSentenceHiragana": "いちがつじゅうごにちのしめきりまでにりれきしょをていしゅつすると、しょるいせんこうのうえでめんせつにちじなどがつうちされる。",
+      "clue": "面接の前に提出された書類だけで行う審査のこと。",
+      "answerKanji": "書類選考",
+      "answerHiragana": "しょるいせんこう",
+      "explanation": "写真貼付の履歴書を1月15日必着で郵送またはPDF形式の電子メールで提出すると、書類選考の上で面接日時等が通知されます。"
+    },
+    "enNormal": {
+      "text": "Applicants must submit a resume by January 15 via mail or PDF email for document screening.",
+      "jaTranslation": "応募者は1月15日までに郵送またはPDFメールで履歴書を提出し、書類選考を受ける必要があります。",
+      "vocabNote": "submit: 提出する / document screening: 書類選考"
+    },
+    "delivered": "2026.12.24",
+    "source": {
+      "name": "総務省",
+      "title": "国際戦略局国際協力課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin09_04000033.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『国際戦略局国際協力課 非常勤職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin09_04000033.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.24-社会・環境-59be06b2",
+    "category": "社会・環境",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "通信インフラの自律性を確保するため、海底ケーブルの多ルート化や陸揚局の防護に予算が確保された。",
+      "hiragana": "つうしんいんふらのじりつせいをかくほするため、かいていけーぶるのたるーとかやりくあげきょくのぼうごによさんがかくほされた。",
+      "explanation": "経済安全保障上極めて重要な海底ケーブルを守るため、5箇年で限度額1,803億円の国庫債務負担行為を設定し、令和9年度分として343億円が確保されました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "海底ケーブルの安全確保は、国民生活や経済活動において[ ？ ]上極めて重要である。",
+      "fullSentenceKanji": "海底ケーブルの安全確保は、国民生活や経済活動において経済安全保障上極めて重要である。",
+      "fullSentenceHiragana": "かいていけーぶるのあんぜんかくほは、こくみんせいかつやけいざいかつどうにおいてけいざいあんぜんほしょうじょうきわめてじゅうようである。",
+      "clue": "国の経済や国民生活の安全を守るための取り組み（漢字6文字）",
+      "answerKanji": "経済安全保障",
+      "answerHiragana": "けいざいあんぜんほしょう",
+      "explanation": "四方を海に囲まれた日本にとって海底ケーブルは重要なインフラであり、沖縄県の陸揚局にはシンガポールや香港、台湾から国際ケーブルがつながっています。"
+    },
+    "enNormal": {
+      "text": "The government allocated 34.3 billion yen to protect undersea cables and diversify their routes.",
+      "jaTranslation": "政府は海底ケーブルの防護と多ルート化のために343億円を確保しました。",
+      "vocabNote": "allocate（配分する・確保する）、undersea cables（海底ケーブル）、diversify（多様化する・多ルート化する）"
+    },
+    "delivered": "2026.12.24",
+    "source": {
+      "name": "総務省",
+      "title": "藤井総務大臣予算折衝・地方財政対策関係記者会見の概要",
+      "url": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001604.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『藤井総務大臣予算折衝・地方財政対策関係記者会見の概要』（https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001604.html）を加工してAIで作成"
+    }
   }
 ]

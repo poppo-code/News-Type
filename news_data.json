@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-2026.12.24-経済・ビジネス-9ce9fcad",
+    "category": "経済・ビジネス",
+    "date": "2026.12.24",
+    "jpNormal": {
+      "kanji": "企業会計審議会は12月11日の総会で、監査基準の改訂に関する意見書を取りまとめて公表しました。",
+      "hiragana": "きぎょうかいけいしんぎかいはじゅうにがつじゅういちにちのそうかいで、かんさきじゅんのかいていにかんするいけんしょをとりまとめてこうひょうしました。",
+      "explanation": "金融庁の企業会計審議会が令和8年12月11日の総会で意見書をまとめ、公表したという発表内容です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "[ ？ ]が取りまとめた意見書とともに、監査基準の新旧対照表も公表されました。",
+      "fullSentenceKanji": "企業会計審議会が取りまとめた意見書とともに、監査基準の新旧対照表も公表されました。",
+      "fullSentenceHiragana": "きぎょうかいけいしんぎかいがとりまとめたいけんしょとともに、かんさきじゅんのしんきゅうたいしょうひょうもこうひょうされました。",
+      "clue": "金融庁で企業会計や監査の基準などを審議する機関の名称",
+      "answerKanji": "企業会計審議会",
+      "answerHiragana": "きぎょうかいけいしんぎかい",
+      "explanation": "企業会計審議会（会長・徳賀芳弘氏）は、令和8年12月11日の総会で監査基準の改訂に関する意見書を取りまとめました。"
+    },
+    "enNormal": {
+      "text": "The Business Accounting Council compiled and published an opinion on revising auditing standards.",
+      "jaTranslation": "企業会計審議会は、監査基準の改訂に関する意見書を取りまとめて公表しました。",
+      "vocabNote": "compile（取りまとめる）、auditing standards（監査基準）"
+    },
+    "delivered": "2026.12.24",
+    "source": {
+      "name": "金融庁",
+      "title": "「監査基準の改訂に関する意見書」について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『「監査基準の改訂に関する意見書」について公表しました。』（https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.24-テクノロジー・AI-a6cd523e",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "令和9年度の地方公共団体情報システム運用最適化支援事業について、大臣折衝で420億円の計上が認められた。",
+      "hiragana": "れいわきゅうねんどのちほうこうきょうだんたいじょうほうしすてむうんようさいてきかしえんじぎょうについて、だいじんせっしょうでよんひゃくにじゅうおくえんのけいじょうがみとめられた。",
+      "explanation": "古川デジタル大臣は片山財務大臣と大臣折衝を行い、標準準拠システム移行後の運用を支援するため、令和7年度補正予算で創設された事業を令和9年度に当初予算化しました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "地方公共団体が継続的かつ自律的に[ ？ ]の抑制に取り組むため、令和10年度より事業の見直しを実施する。",
+      "fullSentenceKanji": "地方公共団体が継続的かつ自律的に運用経費の抑制に取り組むため、令和10年度より事業の見直しを実施する。",
+      "fullSentenceHiragana": "ちほうこうきょうだんたいがけいぞくてきかつじりつてきにうんようけいひのよくせいにとりくむため、れいわじゅうねんどよりじぎょうのみなおしをじっしする。",
+      "clue": "システム移行後に自治体がかけるコストのこと（漢字4文字）。",
+      "answerKanji": "運用経費",
+      "answerHiragana": "うんようけいひ",
+      "explanation": "国の支援の下で地方公共団体が継続的かつ自律的に運用経費の抑制や適正化に取り組む観点から、令和10年度より必要な見直しを実施することが片山財務大臣と合意されました。"
+    },
+    "enNormal": {
+      "text": "The government approved 42 billion yen to support optimizing local government IT system operations.",
+      "jaTranslation": "政府は地方自治体のITシステム運用最適化を支援するため、420億円の予算を承認した。",
+      "vocabNote": "optimize（最適化する）、local government（地方自治体）、IT system operations（ITシステム運用）"
+    },
+    "delivered": "2026.12.24",
+    "source": {
+      "name": "デジタル庁",
+      "title": "古川大臣記者会見・臨時記者会見（令和8年12月23日）要旨を掲載しました",
+      "url": "https://www.digital.go.jp/speech/minister-261223-01",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『古川大臣記者会見・臨時記者会見（令和8年12月23日）要旨を掲載しました』（https://www.digital.go.jp/speech/minister-261223-01）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.24-国際・政治-29c5afff",
+    "category": "国際・政治",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "総務省は国際戦略局の非常勤国家公務員を採用し、庶務事務や来客対応などの補助業務を任せる。",
+      "hiragana": "そうむしょうはこくさいせんりゃくきょくのひじょうきんこっかこうむいんをさいようし、しょむじむやらいきゃくたいおうなどのほじょぎょうむをまかせる。",
+      "explanation": "総務省国際戦略局国際協力課では、庶務事務や来客・電話受付などの事務補助を行う非常勤国家公務員を募集しています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "応募資格として行政機関や一般企業での一年以上の[ ？ ]が必要とされる。",
+      "fullSentenceKanji": "応募資格として行政機関や一般企業での一年以上の実務経験が必要とされる。",
+      "fullSentenceHiragana": "おうぼしかくとしてぎょうせいきかんやいっぱんきぎょうでのいちねんいじょうのじつむけいけんがひつようとされる。",
+      "clue": "実際の業務に携わった経験のこと。",
+      "answerKanji": "実務経験",
+      "answerHiragana": "じつむけいけん",
+      "explanation": "募集要領では、行政機関や一般企業等での実務経験を通算1年以上有することやパソコン操作ができることなどが応募条件となっています。"
+    },
+    "enNormal": {
+      "text": "The Ministry of Internal Affairs and Communications is hiring part-time administrative staff.",
+      "jaTranslation": "総務省は非常勤の事務スタッフを募集しています。",
+      "vocabNote": "part-time: 非常勤の / administrative: 事務の、管理の"
+    },
+    "delivered": "2026.12.24",
+    "source": {
+      "name": "総務省",
+      "title": "国際戦略局国際協力課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin09_04000033.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『国際戦略局国際協力課 非常勤職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin09_04000033.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.24-社会・環境-156aea5a",
+    "category": "社会・環境",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "地方財政対策の折衝で、一般財源総額77.3兆円と地方交付税総額24.7兆円をいずれも過去最高水準で確保した。",
+      "hiragana": "ちほうざいせいたいさくのせっしょうで、いっぱんざいげんそうがくななじゅうななてんさんちょうえんとちほうこうふぜいそうがくにじゅうよんてんななちょうえんをいずれもかこさいこうすいじゅんでかくほした。",
+      "explanation": "藤井総務大臣は財務大臣との折衝で、交付団体ベースの一般財源総額を前年度比9.8兆円増の77.3兆円、地方交付税総額を同4.5兆円増の24.7兆円とし、いずれも過去最高水準を確保しました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "介護職員の[ ？ ]や医療施設の老朽化対策のため、1.2兆円の基金が創設される。",
+      "fullSentenceKanji": "介護職員の処遇改善や医療施設の老朽化対策のため、1.2兆円の基金が創設される。",
+      "fullSentenceHiragana": "かいごしょくいんのしょぐうかいぜんやいりょうしせつのろうきゅうかたいさくのため、いってんにちょうえんのききんがそうせつされる。",
+      "clue": "働く人の給与や労働環境などを良くすること（漢字4文字）",
+      "answerKanji": "処遇改善",
+      "answerHiragana": "しょぐうかいぜん",
+      "explanation": "地域医療介護体制確保対策基金費として1.2兆円が創設され、そのうち0.8兆円を充てて介護職員1人あたり月額6千円程度の処遇改善を計画的に進めます。"
+    },
+    "enNormal": {
+      "text": "Japan secured record local general revenues of 77.3 trillion yen to support regional economies.",
+      "jaTranslation": "日本は地域経済を支えるため、過去最高となる77.3兆円の地方一般財源を確保しました。",
+      "vocabNote": "general revenues（一般財源）、record（過去最高の）、regional economies（地域経済）"
+    },
+    "delivered": "2026.12.24",
+    "source": {
+      "name": "総務省",
+      "title": "藤井総務大臣予算折衝・地方財政対策関係記者会見の概要",
+      "url": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001604.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『藤井総務大臣予算折衝・地方財政対策関係記者会見の概要』（https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001604.html）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2026.12.23-経済・ビジネス-f062be72",
     "category": "経済・ビジネス",
     "date": "2026.12.23",
@@ -765,102 +893,6 @@
       "url": "http://www.mlit.go.jp/report/press/tokatsu01_hh_001056.html",
       "license": "PDL1.0",
       "attribution": "出典：国土交通省『宅配便の多様な受取方法の普及に向けたガイドラインを策定しました〜宅配便サービスの持続可能性の確保に向けて〜』（http://www.mlit.go.jp/report/press/tokatsu01_hh_001056.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.17-経済・ビジネス-17eacd7b",
-    "category": "経済・ビジネス",
-    "date": "2026.12.17",
-    "jpNormal": {
-      "kanji": "金融庁は2026年12月17日、ウェブサイト上の広報誌アクセスFSAの第280号を発行しました。",
-      "hiragana": "きんゆうちょうはにせんにじゅうろくねんじゅうにがつじゅうしちにち、うぇぶさいとじょうのこうほうしあくせすえふえすえーのだいにひゃくはちじゅうごうをはっこうしました。",
-      "explanation": "金融庁は、同庁のホットな情報に直ちにアクセスできるウェブサイト上の広報誌としてアクセスFSAを公開しており、2026年12月17日に第280号を発行しました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "金融庁の広報誌では、[ ？ ]の促進と金融の円滑化に関する意見交換会の開催が扱われています。",
-      "fullSentenceKanji": "金融庁の広報誌では、事業者支援の促進と金融の円滑化に関する意見交換会の開催が扱われています。",
-      "fullSentenceHiragana": "きんゆうちょうのこうほうしでは、じぎょうしゃしえんのそくしんときんゆうのえんかつかにかんするいけんこうかんかいのかいさいがあつかわれています。",
-      "clue": "事業を行う者へのサポート",
-      "answerKanji": "事業者支援",
-      "answerHiragana": "じぎょうしゃしえん",
-      "explanation": "2026年12月17日発行の第280号には、事業者支援の促進及び金融の円滑化に関する意見交換会の開催がHTML版とPDF版で掲載されています。"
-    },
-    "enNormal": {
-      "text": "The Financial Services Agency published issue 280 of Access FSA on its website on December 17, 2026.",
-      "jaTranslation": "金融庁は2026年12月17日、ウェブサイト上でアクセスFSA第280号を発行しました。",
-      "vocabNote": "publish: 発行する / issue: 号 / website: ウェブサイト"
-    },
-    "delivered": "2026.12.17",
-    "source": {
-      "name": "金融庁",
-      "title": "金融庁広報誌アクセスＦＳＡ第280号（2026年12月号）を発行しました。",
-      "url": "https://www.fsa.go.jp/access/index.html",
-      "license": "PDL1.0",
-      "attribution": "出典：金融庁『金融庁広報誌アクセスＦＳＡ第280号（2026年12月号）を発行しました。』（https://www.fsa.go.jp/access/index.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.17-テクノロジー・AI-fe8b19e6",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.17",
-    "jpNormal": {
-      "kanji": "デジタル庁は、政府情報システム開発における実践的な指針としてAI駆動開発実践ガイドブックを公表しました。",
-      "hiragana": "でじたるちょうは、せいふじょうほうししすてむかいはつにおけるじっせんてきなししんとしてえあいくどうかいはつじっせんがいどぶっくをこうひょうしました。",
-      "explanation": "デジタル庁が公開したAI駆動開発実践ガイドブックについての概要文です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "政府情報システムの開発において、判断と責任は[ ？ ]が負うという考え方が示されています。",
-      "fullSentenceKanji": "政府情報システムの開発において、判断と責任は人間が負うという考え方が示されています。",
-      "fullSentenceHiragana": "せいふじょうほうしすてむのかいはつにおいて、はんだんともせきにんはにんげんがおうというかんがえかたがしめされています。",
-      "clue": "AIに開発作業を担わせる一方で、判断と責任を持つ主体",
-      "answerKanji": "人間",
-      "answerHiragana": "にんげん",
-      "explanation": "AIに作業を多く担わせる一方で、判断と責任は人間が負うことが基本方針として掲げられています。"
-    },
-    "enNormal": {
-      "text": "The Digital Agency has published a practical guide for developing government information systems using AI.",
-      "jaTranslation": "デジタル庁は、AIを活用した政府情報システム開発のための実践的なガイドを公表しました。",
-      "vocabNote": "Digital Agency: デジタル庁, practical guide: 実践的なガイド"
-    },
-    "delivered": "2026.12.17",
-    "source": {
-      "name": "デジタル庁",
-      "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
-      "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
-      "license": "PDL1.0",
-      "attribution": "出典：デジタル庁『AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します』（https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.17-社会・環境-93513ac6",
-    "category": "社会・環境",
-    "date": "2026.12.16",
-    "jpNormal": {
-      "kanji": "国土交通省などは新たに４件をNIPPON防災資産に認定しました。",
-      "hiragana": "こくどこうつうしょうなどはあらたによんけんをにっぽんぼうさいしさんにしたいにんていしました。",
-      "explanation": "国土交通省などが新たに４件をNIPPON防災資産として認定したことを示しています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "防災庁及び国土交通省は新たに[ ？ ]をNIPPON防災資産として認定します。",
-      "fullSentenceKanji": "防災庁及び国土交通省は新たに４件をNIPPON防災資産として認定します。",
-      "fullSentenceHiragana": "ぼうさいちょうおよびこくどこうつうしょうはあらたによんけんをにっぽんぼうさいしさんとしてにんていします。",
-      "clue": "新たに認定される件数",
-      "answerKanji": "４件",
-      "answerHiragana": "よんけん",
-      "explanation": "新たに４件がNIPPON防災資産として認定されます。"
-    },
-    "enNormal": {
-      "text": "The Ministry of Land, Infrastructure, Transport and Tourism will certify four new disaster prevention assets.",
-      "jaTranslation": "国土交通省などは新たに４件の防災資産を認定します。",
-      "vocabNote": "Ministry of Land, Infrastructure, Transport and Tourism is 国土交通省."
-    },
-    "delivered": "2026.12.17",
-    "source": {
-      "name": "国土交通省",
-      "title": "「NIPPON防災資産」の第３回認定式を開催します〜新たに４件を認定し、災害の記憶と教訓を未来へ〜",
-      "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001378.html",
-      "license": "PDL1.0",
-      "attribution": "出典：国土交通省『「NIPPON防災資産」の第３回認定式を開催します〜新たに４件を認定し、災害の記憶と教訓を未来へ〜』（http://www.mlit.go.jp/report/press/mizukokudo03_hh_001378.html）を加工してAIで作成"
     }
   }
 ]
