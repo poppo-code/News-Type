@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-2026.12.25-経済・ビジネス-7793bd9a",
+    "category": "経済・ビジネス",
+    "date": "2026.12.25",
+    "jpNormal": {
+      "kanji": "中小企業庁は生成AIの導入を後押しする指針の意見募集版を公表した。",
+      "hiragana": "ちゅうしょうきぎょうちょうはせいせいえーあいのどうにゅうをあとおしするししんのいけんぼしゅうばんをこうひょうした。",
+      "explanation": "中小企業庁は、中小企業・小規模事業者による生成AIの導入・活用（AX）を後押しするため、活用の進め方やリスクと対応策を整理した「中小企業AX実装ガイドライン」の意見募集版を公表しました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "人手不足が深刻化する中小企業では、生成AI活用による[ ？ ]が期待されている。",
+      "fullSentenceKanji": "人手不足が深刻化する中小企業では、生成AI活用による生産性向上が期待されている。",
+      "fullSentenceHiragana": "ひとでぶそくがしんこくかするちゅうしょうきぎょうでは、せいせいえーあいかつようによるせいさんせいこうじょうがきたいされている。",
+      "clue": "限られた人手でも、より多くの成果や価値を生み出すよう高めること。",
+      "answerKanji": "生産性向上",
+      "answerHiragana": "せいさんせいこうじょう",
+      "explanation": "中小企業・小規模事業者において人手不足が深刻な経営課題となる中、生成AIの活用による生産性向上が期待されている一方、活用イメージが持てず導入に踏み出せない事業者も多くみられます。"
+    },
+    "enNormal": {
+      "text": "The SME Agency published draft guidelines to help small firms adopt generative AI.",
+      "jaTranslation": "中小企業庁は中小企業の生成AI導入を支援するための指針案を公表した。",
+      "vocabNote": "draft guidelines (指針案)、adopt (導入する)、generative AI (生成AI)"
+    },
+    "delivered": "2026.12.25",
+    "source": {
+      "name": "経済産業省",
+      "title": "「中小企業AX実装ガイドライン（意見募集版）」を公表します",
+      "url": "https://www.meti.go.jp/press/2026/12/20261225005.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『「中小企業AX実装ガイドライン（意見募集版）」を公表します』（https://www.meti.go.jp/press/2026/12/20261225005.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.25-テクノロジー・AI-8498fdf6",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.25",
+    "jpNormal": {
+      "kanji": "特許庁は22年にわたるシステム刷新を完了し、43のプロジェクトをやり遂げました。",
+      "hiragana": "とっきょちょうはにじゅうにねんにわたるしすてむさっしんをかんりょうし、よんじゅうさんのぷろじぇくとをやりとげました。",
+      "explanation": "特許庁は2004年に策定した最適化計画に基づき、2012年の中断を経て、2026年9月に4つの基幹システムを含む43のプロジェクトを完了しました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "日々の業務を止めずに作り替える[ ？ ]で、法改正にも柔軟に対応できます。",
+      "fullSentenceKanji": "日々の業務を止めずに作り替える段階的刷新で、法改正にも柔軟に対応できます。",
+      "fullSentenceHiragana": "ひびのぎょうむをとめずにつくりかえるだんかいてきさっしんで、ほうかいせいにもじゅうなんにたいおうできます。",
+      "clue": "業務を止めず一つずつシステムを作り替える手法",
+      "answerKanji": "段階的刷新",
+      "answerHiragana": "だんかいてきさっしん",
+      "explanation": "長年の継ぎ足し開発で複雑になったシステムを、日常業務を止めずに一つずつ作り替えることで、シンプルな構造へと刷新しました。"
+    },
+    "enNormal": {
+      "text": "The Japan Patent Office completed its 22-year system renewal across 43 projects.",
+      "jaTranslation": "特許庁は43のプロジェクトにわたり、22年をかけたシステム刷新を完了しました。",
+      "vocabNote": "renewal: 刷新、更新 / project: プロジェクト、計画"
+    },
+    "delivered": "2026.12.25",
+    "source": {
+      "name": "経済産業省",
+      "title": "特許庁のデジタル改革が新たなステージへ移行します",
+      "url": "https://www.meti.go.jp/press/2026/12/20261225001.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『特許庁のデジタル改革が新たなステージへ移行します』（https://www.meti.go.jp/press/2026/12/20261225001.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.25-国際・政治-d6bbf950",
+    "category": "国際・政治",
+    "date": "2026.12.24",
+    "jpNormal": {
+      "kanji": "総務省は、国際電話の不適正利用対策の中間取りまとめ案について、令和8年12月25日から令和9年1月28日まで意見を募集します。",
+      "hiragana": "そうむしょうは、こくさいでんわのふてきせいりようたいさくのちゅうかんとりまとめあんについて、れいわはちねんじゅうにがつにじゅうごにちかられいわきゅうねんいちがつにじゅうはちにちまでいけんをぼしゅうします。",
+      "explanation": "総務省のワーキンググループで取りまとめられた中間取りまとめ案に対する意見募集の実施期間についての案内です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "[ ？ ]などの不適正利用に対処するため、総務省のワーキンググループが集中的に検討を行っています。",
+      "fullSentenceKanji": "特殊詐欺などの不適正利用に対処するため、総務省のワーキンググループが集中的に検討を行っています。",
+      "fullSentenceHiragana": "とくしゅさぎなどのふてきせいりようにたいしょするため、そうむしょうのわーきんぐぐるーぷがしゅうちゅうてきにけんとうをおこなっています。",
+      "clue": "ICTサービスの不適正利用への対処として例に挙げられている犯罪",
+      "answerKanji": "特殊詐欺",
+      "answerHiragana": "とくしゅさぎ",
+      "explanation": "不適正利用対策に関するワーキンググループでは、特殊詐欺などのICTサービスの不適正利用に対処するため、最近の動向を踏まえて専門的な観点から集中的に検討を行っています。"
+    },
+    "enNormal": {
+      "text": "The Ministry of Internal Affairs and Communications seeks public comments on international call misuse.",
+      "jaTranslation": "総務省は国際電話の不適正利用に関するパブリックコメントを募集しています。",
+      "vocabNote": "seek public comments: 意見を募集する / misuse: 不適正利用"
+    },
+    "delivered": "2026.12.25",
+    "source": {
+      "name": "総務省",
+      "title": "国際電話の不適正利用対策に関する中間取りまとめ（案）についての意見募集",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000314.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『国際電話の不適正利用対策に関する中間取りまとめ（案）についての意見募集』（https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000314.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.25-社会・環境-6518e568",
+    "category": "社会・環境",
+    "date": "2026.12.25",
+    "jpNormal": {
+      "kanji": "経済産業省は、GX製品やサービスの調達に積極的な企業を評価するGX率先実行宣言を見直し、2027年1月末から新たな受付を始めます。",
+      "hiragana": "けいざいさんぎょうしょうは、じーえっくすせいひんやさーびすのちょうたつにせっきょくてきなきぎょうをひょうかするじーえっくすそっせんじっこうせんげんをみなおし、にせんにじゅうななねんいちがつまつからあらたなうけつけをはじめます。",
+      "explanation": "経済産業省は、GX製品やサービスの調達に前向きな企業を可視化して評価するGX率先実行宣言を改め、2027年1月末から新しい宣言の受付を開始します。現行の宣言の受付は2026年12月25日に終了します。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "GX率先実行宣言は、企業の調達方針を公表することで、GX需要の[ ？ ]に寄与してきました。",
+      "fullSentenceKanji": "GX率先実行宣言は、企業の調達方針を公表することで、GX需要の可視化に寄与してきました。",
+      "fullSentenceHiragana": "じーえっくすそっせんじっこうせんげんは、きぎょうのちょうたつほうしんをこうひょうすることで、じーえっくすじゅようのかしかにきよしてきました。",
+      "clue": "目に見えない需要や取組を一覧化して分かりやすく表すこと（漢字3文字）",
+      "answerKanji": "可視化",
+      "answerHiragana": "かしか",
+      "explanation": "2024年12月に始まったGX率先実行宣言には200社超の企業が参加し、GX製品・サービスの調達方針を一覧化して公表することでGX需要の可視化に貢献してきました。"
+    },
+    "enNormal": {
+      "text": "Japan's METI will launch a revised GX procurement declaration framework in late January 2027.",
+      "jaTranslation": "日本の経済産業省は、2027年1月末に改定されたGX調達宣言の枠組みを開始します。",
+      "vocabNote": "revised: 改定された、見直された / procurement: 調達 / framework: 枠組み"
+    },
+    "delivered": "2026.12.25",
+    "source": {
+      "name": "経済産業省",
+      "title": "新たな「GX率先実行宣言」を開始します",
+      "url": "https://www.meti.go.jp/press/2026/12/20261225006.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『新たな「GX率先実行宣言」を開始します』（https://www.meti.go.jp/press/2026/12/20261225006.html）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2026.12.24-経済・ビジネス-9ce9fcad",
     "category": "経済・ビジネス",
     "date": "2026.12.24",
@@ -765,134 +893,6 @@
       "url": "http://www.mlit.go.jp/report/press/sabo01_hh_000224.html",
       "license": "PDL1.0",
       "attribution": "出典：国土交通省『令和8年12月18日21時55分頃の北海道東方沖の地震に伴う土砂災害に関する警報等の暫定的な運用について』（http://www.mlit.go.jp/report/press/sabo01_hh_000224.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.18-経済・ビジネス-9bbcb397",
-    "category": "経済・ビジネス",
-    "date": "2026.12.18",
-    "jpNormal": {
-      "kanji": "総務省自治大学校の庶務課は、研修運営や連絡調整などを担う非常勤職員を募集している。",
-      "hiragana": "そうむしょうじちだいがっこうのしょむかは、けんしゅううんえいやれんらくちょうせいなどをになうひじょうきんしょくいんをぼしゅうしている。",
-      "explanation": "総務省の自治大学校庶務課では、研修の実施や外部講師との調整、旅費及び謝金の支払い業務などを行う非常勤職員を募集している。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "応募には行政機関や一般企業などでの[ ？ ]が合わせて2年以上必要で、パソコン操作も求められる。",
-      "fullSentenceKanji": "応募には行政機関や一般企業などでの実務経験が合わせて2年以上必要で、パソコン操作も求められる。",
-      "fullSentenceHiragana": "おうぼにはぎょうせいきかんやいっぱんきぎょうなどでのじつむけいけんがあわせてにねんいじょうひつようで、ぱそこんそうさももとめられる。",
-      "clue": "行政機関や一般企業での経験を指す言葉",
-      "answerKanji": "実務経験",
-      "answerHiragana": "じつむけいけん",
-      "explanation": "応募要件として、行政機関または一般企業等における実務経験が合わせて2年以上あることや、Wordなどのパソコン操作ができることが挙げられている。"
-    },
-    "enNormal": {
-      "text": "The Local Autonomy College seeks part-time staff with at least two years of work experience.",
-      "jaTranslation": "自治大学校は、少なくとも2年の実務経験を持つ非常勤職員を募集している。",
-      "vocabNote": "part-time staff（非常勤職員）、at least（少なくとも）、work experience（実務経験）"
-    },
-    "delivered": "2026.12.18",
-    "source": {
-      "name": "総務省",
-      "title": "自治大学校庶務課 非常勤職員採用情報",
-      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02jichidai01_04000060.html",
-      "license": "PDL1.0",
-      "attribution": "出典：総務省『自治大学校庶務課 非常勤職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02jichidai01_04000060.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.18-テクノロジー・AI-08f1e1d9",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.18",
-    "jpNormal": {
-      "kanji": "総務省の検討会は令和8年5月以降の議論を踏まえ、報告書案を取りまとめた。",
-      "hiragana": "そうむしょうのけんとうかいはれいわはちねんごがついこうのぎろんをふまえ、ほうこくしょあんをとりまとめた。",
-      "explanation": "総務省の検討会が令和8年5月以降の議論を踏まえて取りまとめた報告書案について、広く意見が募集されている。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "総務省は[ ？ ]への対処を強化する報告書案について、令和9年1月18日まで意見を募集する。",
-      "fullSentenceKanji": "総務省は権利侵害情報への対処を強化する報告書案について、令和9年1月18日まで意見を募集する。",
-      "fullSentenceHiragana": "そうむしょうはけんりしんがいじょうほうへのたいしょをきょうかするほうこくしょあんについて、れいわきゅうねんいちがつじゅうはちにちまでいけんをぼしゅうする。",
-      "clue": "デジタル空間で他者の権利を損なう情報を指す6文字の漢字",
-      "answerKanji": "権利侵害情報",
-      "answerHiragana": "けんりしんがいじょうほう",
-      "explanation": "令和8年12月19日から令和9年1月18日まで、e-Govのパブリックコメント欄への掲載や窓口での配布を通じて意見募集が行われる。"
-    },
-    "enNormal": {
-      "text": "Japan's ministry is seeking public comments on a draft report to address rights-infringing information.",
-      "jaTranslation": "日本の総務省は、権利侵害情報への対処に関する報告書案への意見募集を行っている。",
-      "vocabNote": "seek public comments（意見を募集する）、draft report（報告書案）、rights-infringing（権利を侵害する）"
-    },
-    "delivered": "2026.12.18",
-    "source": {
-      "name": "総務省",
-      "title": "「デジタル空間における情報流通の諸課題への対処に関する検討会 権利侵害情報への対処の強化等に関する報告書（案）」についての意見募集",
-      "url": "https://www.soumu.go.jp/menu_news/s-news/02ryutsu02_04000623.html",
-      "license": "PDL1.0",
-      "attribution": "出典：総務省『「デジタル空間における情報流通の諸課題への対処に関する検討会 権利侵害情報への対処の強化等に関する報告書（案）」についての意見募集』（https://www.soumu.go.jp/menu_news/s-news/02ryutsu02_04000623.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.18-国際・政治-f989ab57",
-    "category": "国際・政治",
-    "date": "2026.12.17",
-    "jpNormal": {
-      "kanji": "住友商事などの日本企業連合4社が運営に参画するバングラデシュの首都ダッカの空港第3ターミナルが、12月16日に先行開業しました。",
-      "hiragana": "すみともしょうじなどのにほんきぎょうれんごうよんしゃがうんえいにさんかくするばんぐらでしゅのしゅとだっかのくうこうだいさんたーみなるが、じゅうにがつじゅうろくにちにせんこうかいぎょうしました。",
-      "explanation": "ハズラット・シャージャラール国際空港の第3ターミナルが先行開業し、同日に記念式典が行われました。日本企業連合による海外空港の運営が開始されています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "日本企業連合が設立した会社は、バングラデシュ民間航空局との間で15年間の[ ？ ]契約を結んでいます。",
-      "fullSentenceKanji": "日本企業連合が設立した会社は、バングラデシュ民間航空局との間で15年間のコンセッション契約を結んでいます。",
-      "fullSentenceHiragana": "にほんきぎょうれんごうがせつりつしたかいしゃは、ばんぐらでしゅみんかんこうくうきょくとのあいだでじゅうごねんかんのこんせっしょんけいやくをむすんでいます。",
-      "clue": "公共施設などの運営権に関する契約形態（カタカナ6文字）",
-      "answerKanji": "コンセッション",
-      "answerHiragana": "こんせっしょん",
-      "explanation": "日本企業連合4社が設立したDIATが第3ターミナル等の運営や維持管理等を担い、バングラデシュの航空分野の更なる発展と地域の連結性強化に寄与することが期待されます。"
-    },
-    "enNormal": {
-      "text": "Four Japanese companies began operating a new airport terminal in Dhaka, Bangladesh, under a 15-year contract.",
-      "jaTranslation": "日本企業4社が、15年契約のもとバングラデシュのダッカにある新しい空港ターミナルの運営を開始しました。",
-      "vocabNote": "operate (〜を運営する), terminal (ターミナル), contract (契約)"
-    },
-    "delivered": "2026.12.18",
-    "source": {
-      "name": "国土交通省",
-      "title": "バングラデシュ人民共和国ハズラット・シャージャラール国際空港 第３ターミナル先行開業に係る記念式典が開催されました〜日本企業連合による海外空港の運営が開始〜",
-      "url": "http://www.mlit.go.jp/report/press/kouku09_hh_000345.html",
-      "license": "PDL1.0",
-      "attribution": "出典：国土交通省『バングラデシュ人民共和国ハズラット・シャージャラール国際空港 第３ターミナル先行開業に係る記念式典が開催されました〜日本企業連合による海外空港の運営が開始〜』（http://www.mlit.go.jp/report/press/kouku09_hh_000345.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.18-社会・環境-57881a07",
-    "category": "社会・環境",
-    "date": "2026.12.18",
-    "jpNormal": {
-      "kanji": "国土交通省は宅配便の多様な受取方法の普及に向けたガイドラインを策定しました。",
-      "hiragana": "こくどこうつうしょうはたくはいびんのたようなうけとりほうほうのふきゅうにむけたがいどらいんをさくていしました。",
-      "explanation": "国土交通省が宅配便の受取方法を多様化するためのガイドラインを策定したという発表です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "近年、電子商取引の拡大等を背景に、宅配便の取扱個数が高い水準で推移する一方、トラックドライバーの[ ？ ]や物流の持続可能性の確保が課題となっています。",
-      "fullSentenceKanji": "近年、電子商取引の拡大等を背景に、宅配便の取扱個数が高い水準で推移する一方、トラックドライバーの負担軽減や物流の持続可能性の確保が課題となっています。",
-      "fullSentenceHiragana": "きんねん、でんししょうとりひきのかくだいとうをはいけいに、たくはいびんのとりあつかいこすうがたかいすいじゅんですいしいするいっぽう、とらっくどらいばーのふたんけいげんやぶつりゅうのじぞくかのうせいのかくほがかだいとなっています。",
-      "clue": "トラックドライバーにかかる重みを軽くすること",
-      "answerKanji": "負担軽減",
-      "answerHiragana": "ふたんけいげん",
-      "explanation": "電子商取引の拡大により宅配便の取扱個数が増加し、ドライバーの負担軽減が大きな課題となっています。"
-    },
-    "enNormal": {
-      "text": "The Ministry of Land, Infrastructure, Transport and Tourism has formulated guidelines to promote various delivery receiving methods.",
-      "jaTranslation": "国土交通省は、多様な宅配便の受取方法の普及に向けたガイドラインを策定しました。",
-      "vocabNote": "formulate: 策定する, guideline: ガイドライン, promote: 促進する"
-    },
-    "delivered": "2026.12.18",
-    "source": {
-      "name": "国土交通省",
-      "title": "宅配便の多様な受取方法の普及に向けたガイドラインを策定しました〜宅配便サービスの持続可能性の確保に向けて〜",
-      "url": "http://www.mlit.go.jp/report/press/tokatsu01_hh_001056.html",
-      "license": "PDL1.0",
-      "attribution": "出典：国土交通省『宅配便の多様な受取方法の普及に向けたガイドラインを策定しました〜宅配便サービスの持続可能性の確保に向けて〜』（http://www.mlit.go.jp/report/press/tokatsu01_hh_001056.html）を加工してAIで作成"
     }
   }
 ]
