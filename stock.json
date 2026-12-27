@@ -894,5 +894,133 @@
       "license": "PDL1.0",
       "attribution": "出典：経済産業省『新たな「GX率先実行宣言」を開始します』（https://www.meti.go.jp/press/2026/12/20261225006.html）を加工してAIで作成"
     }
+  },
+  {
+    "id": "auto-2026.12.27-経済・ビジネス-7d11cf08",
+    "category": "経済・ビジネス",
+    "date": "2026.12.26",
+    "jpNormal": {
+      "kanji": "金融庁は日本の金融の安定を確保し、預金者や保険契約者などの保護と金融の円滑を図ることを任務としています。",
+      "hiragana": "きんゆうちょうはにほんのきんゆうのあんていをかくほし、よきんしゃやほけんけいやくしゃなどのほごときんゆうのえんかつをはかることをにんむとしています。",
+      "explanation": "金融庁は預金者や有価証券の投資者等の保護とともに、透明かつ公正な行政の実施に努めています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "[ ？ ]及び公認会計士・監査審査会の活動については、別途その活動状況を公表しています。",
+      "fullSentenceKanji": "証券取引等監視委員会及び公認会計士・監査審査会の活動については、別途その活動状況を公表しています。",
+      "fullSentenceHiragana": "しょうけんとりひきとうかんしいいんかいおよびこうにんかいけいしかんさしんさかいのかつどうについては、べっとそのかつどうじょうきょうをこうひょうしています。",
+      "clue": "公認会計士・監査審査会とともに別途活動状況が公表される組織",
+      "answerKanji": "証券取引等監視委員会",
+      "answerHiragana": "しょうけんとりひきとうかんしいいんかい",
+      "explanation": "金融庁の取組とは別に、証券取引等監視委員会及び公認会計士・監査審査会の活動状況も別途公表されています。"
+    },
+    "enNormal": {
+      "text": "The agency seeks transparent and fair administration to ensure financial stability and protect depositors.",
+      "jaTranslation": "金融庁は金融の安定を確保し預金者を保護するため、透明かつ公正な行政を目指しています。",
+      "vocabNote": "transparent: 透明な / administration: 行政 / stability: 安定 / depositor: 預金者"
+    },
+    "delivered": "2026.12.27",
+    "source": {
+      "name": "金融庁",
+      "title": "その他,「金融庁の１年（2025事務年度版）」について公表しました。",
+      "url": "https://www.fsa.go.jp/common/paper/2025/index.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『その他,「金融庁の１年（2025事務年度版）」について公表しました。』（https://www.fsa.go.jp/common/paper/2025/index.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.27-テクノロジー・AI-ae92e0dd",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.25",
+    "jpNormal": {
+      "kanji": "マイナンバー法の改正等により、130の国家資格等がオンライン化とデジタル化の対象となった。",
+      "hiragana": "まいなんばーほうのかいせいとうにより、ひゃくさんじゅうのこっかしかくとうがおんらいんかとでじたるかのたいしょうとなった。",
+      "explanation": "2024年8月6日から順次オンライン申請が可能となり、管理栄養士や医師などの情報も更新されているが、引き続き紙での手続も選択できる。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "[ ？ ]の活用により、外部システムへ資格情報の連携が可能となる。",
+      "fullSentenceKanji": "マイナポータルAPIの活用により、外部システムへ資格情報の連携が可能となる。",
+      "fullSentenceHiragana": "まいなぽーたるえーぴーあいのかつようにより、がいぶしすてむへしかくじょうほうのれんけいがかのうとなる。",
+      "clue": "外部システムと資格情報を連携するために活用される仕組み",
+      "answerKanji": "マイナポータルAPI",
+      "answerHiragana": "まいなぽーたるえーぴーあい",
+      "explanation": "国家資格等のオンライン・デジタル化により、マイナポータル上での資格情報の参照や電子媒体での出力・表示に加え、マイナポータルAPIを用いた外部システムへの連携が可能となる。"
+    },
+    "enNormal": {
+      "text": "Following legal revisions, 130 national qualifications became eligible for online procedures.",
+      "jaTranslation": "法改正等に伴い、130の国家資格がオンライン手続の対象となった。",
+      "vocabNote": "revision: 改正 / eligible: 対象の"
+    },
+    "delivered": "2026.12.27",
+    "source": {
+      "name": "デジタル庁",
+      "title": "【国家資格のオンライン手続】システムメンテナンスに伴う計画停止のお知らせを掲載しました",
+      "url": "https://www.digital.go.jp/policies/government-certification",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『【国家資格のオンライン手続】システムメンテナンスに伴う計画停止のお知らせを掲載しました』（https://www.digital.go.jp/policies/government-certification）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.27-国際・政治-e28e8569",
+    "category": "国際・政治",
+    "date": "2026.12.25",
+    "jpNormal": {
+      "kanji": "国土交通省は日ASEAN交通連携の一環として、コールドチェーン物流の国際規格普及を支援している。",
+      "hiragana": "こくどこうつうしょうはにちあせあんこうつうれんけいのいっかんとして、こーるどちぇーんぶつりゅうのこくさいきかくふきゅうをしえんしている。",
+      "explanation": "海外でのコールドチェーン物流サービスを展開・普及させるため、国際規格の普及を後押ししています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "会合では学識経験者による[ ？ ]のほか、現地企業による取組や物流機器の紹介が行われた。",
+      "fullSentenceKanji": "会合では学識経験者による基調講演のほか、現地企業による取組や物流機器の紹介が行われた。",
+      "fullSentenceHiragana": "かいごうではがくしきけいけんしゃによるきちょうこうえんのほか、げんちきぎょうによるとりくみやぶつりゅうききのしょうかいがおこなわれた。",
+      "clue": "会議のテーマや方向性を示す中心的な講演",
+      "answerKanji": "基調講演",
+      "answerHiragana": "きちょうこうえん",
+      "explanation": "日本の国土交通省や物流関連事業者のほか、インドネシアの運輸省や国家標準化庁なども参加しました。"
+    },
+    "enNormal": {
+      "text": "Japanese and Indonesian officials and businesses discussed cold chain policies and future plans.",
+      "jaTranslation": "日本とインドネシアの政府関係者や事業者は、コールドチェーン政策や今後の計画について議論した。",
+      "vocabNote": "officials: 政府関係者 / policy: 政策"
+    },
+    "delivered": "2026.12.27",
+    "source": {
+      "name": "国土交通省",
+      "title": "コールドチェーン物流サービスの海外展開・普及に向けて〜日インドネシアコールドチェーン物流ワークショップを開催しました〜",
+      "url": "http://www.mlit.go.jp/report/press/tokatsu01_hh_001052.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『コールドチェーン物流サービスの海外展開・普及に向けて〜日インドネシアコールドチェーン物流ワークショップを開催しました〜』（http://www.mlit.go.jp/report/press/tokatsu01_hh_001052.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.27-社会・環境-ab6af989",
+    "category": "社会・環境",
+    "date": "2026.12.25",
+    "jpNormal": {
+      "kanji": "環境省の令和9年度当初予算案の780億円の事業では、高断熱窓への改修工事に1戸あたり最大100万円の定額を交付します。",
+      "hiragana": "かんきょうしょうのれいわきゅうねんどとうしょよさんあんのななひゃくはちじゅうおくえんのじぎょうでは、こうだんねつまどへのかいしゅうこうじにいっこあたりさいだいひゃくまんえんのていがくをこうふします。",
+      "explanation": "環境省が実施する断熱窓への改修促進等の支援事業は令和9年度当初予算案で780億円となっており、熱貫流率などの要件を満たす高断熱窓への改修工事に定額（1戸あたり最大100万円）を交付します。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "経済産業省は、高効率給湯器の導入を支援する事業で、省エネ効果が最も高い[ ？ ]からの取替に補助額を加算します。",
+      "fullSentenceKanji": "経済産業省は、高効率給湯器の導入を支援する事業で、省エネ効果が最も高い従来型給湯器からの取替に補助額を加算します。",
+      "fullSentenceHiragana": "けいざいさんぎょうしょうは、こうこうりつきゅうとうきのどうにゅうをしえんするじぎょうで、しょうえねこうかがもっともたかいじゅうらいがたきゅうとうきからのとりかえにほじょがくをかさんします。",
+      "clue": "高効率タイプではない従来の給湯機器",
+      "answerKanji": "従来型給湯器",
+      "answerHiragana": "じゅうらいがたきゅうとうき",
+      "explanation": "経済産業省の高効率給湯器導入促進事業（令和9年度当初予算案398億円）では、より高性能な給湯器への更新等に支援を重点化し、省エネ効果が最も高い従来型給湯器からの取替には補助額を加算します。"
+    },
+    "enNormal": {
+      "text": "Japan plans to grant up to one million yen per home for installing well-insulated windows.",
+      "jaTranslation": "日本は、断熱性能の高い窓を設置する工事に対して、1戸あたり最大100万円を交付する予定です。",
+      "vocabNote": "grant: 交付する、助成金 / per home: 1戸あたり / well-insulated: 断熱性能の高い"
+    },
+    "delivered": "2026.12.27",
+    "source": {
+      "name": "経済産業省",
+      "title": "住宅の省エネ化の支援強化に関する予算案が閣議決定されました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261225009.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『住宅の省エネ化の支援強化に関する予算案が閣議決定されました』（https://www.meti.go.jp/press/2026/12/20261225009.html）を加工してAIで作成"
+    }
   }
 ]
