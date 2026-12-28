@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-2026.12.28-経済・ビジネス-42245ee9",
+    "category": "経済・ビジネス",
+    "date": "2026.12.28",
+    "jpNormal": {
+      "kanji": "SNS等で著名人の画像や音声を無断使用した投資詐欺が相次ぎ、生成AIによる偽映像での判別も困難になっている。",
+      "hiragana": "えすえぬえすとうでちょめいじんのがぞうやおんせいをむだんしようしたとうしさぎがあいつぎ、せいせいえーあいによるにせえいぞうでのはんべつもこんなんになっている。",
+      "explanation": "SNSなどで著名人を装う広告からの投資詐欺被害が増えています。生成AIを用いたディープフェイク技術により見た目だけでは本物か判断しにくいため、注意が必要です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "投資の振込先に[ ？ ]の口座を指定された場合や、必ずもうかるという話には詐欺を疑う必要がある。",
+      "fullSentenceKanji": "投資の振込先に個人名義の口座を指定された場合や、必ずもうかるという話には詐欺を疑う必要がある。",
+      "fullSentenceHiragana": "とうしのふりこみさきにこじんめいぎのこうざをしていされたばあいや、かならずもうかるというはなしにはさぎをうたがうひつようがある。",
+      "clue": "投資の振込先として指定された際に詐欺を疑うべき口座の名義区分（漢字4文字）",
+      "answerKanji": "個人名義",
+      "answerHiragana": "こじんめいぎ",
+      "explanation": "著名人の画像などが使われていても本物と判断せず、怪しいと感じたら広告やURLをクリックしないことや、個人情報・口座情報を入力しないことが大切です。"
+    },
+    "enNormal": {
+      "text": "Digital Agency warns against investment scams using fake celebrity ads made with AI.",
+      "jaTranslation": "デジタル庁は、AIで作られた偽の著名人広告を使った投資詐欺に対して注意を呼びかけています。",
+      "vocabNote": "investment scam：投資詐欺、fake celebrity ad：偽の著名人広告"
+    },
+    "delivered": "2026.12.28",
+    "source": {
+      "name": "デジタル庁",
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください",
+      "url": "https://www.digital.go.jp/press/332a5246-3b7c-498f-a099-8e9ef0e2530a",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『SNS等で著名人になりすました広告による詐欺にご注意ください』（https://www.digital.go.jp/press/332a5246-3b7c-498f-a099-8e9ef0e2530a）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.28-テクノロジー・AI-c439de71",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.28",
+    "jpNormal": {
+      "kanji": "総務省統計局は、育児休業職員の代替としてデータ処理を行う任期付職員を募集しています。",
+      "hiragana": "そうむしょうとうけいきょくは、いくじきゅうぎょうしょくいんのだいたいとしてでーたしょりをおこなうにんきつきしょくいんをぼしゅうしています。",
+      "explanation": "総務省統計局総務課では、育児休業職員の代替となる任期付職員を募集しており、Microsoft Excel等を用いたデータ処理や会議の補助業務を担当します。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "応募には1年以上の[ ？ ]が必要で、ExcelマクロやVBAを用いた実績が歓迎されます。",
+      "fullSentenceKanji": "応募には1年以上の実務経験が必要で、ExcelマクロやVBAを用いた実績が歓迎されます。",
+      "fullSentenceHiragana": "おうぼにはいちねんいじょうのじつむけいけんがひつようで、えくせるまくろやぶいびーえーをもちいたじっせきがかんげいされます。",
+      "clue": "仕事を通じて実際に業務を行った経歴",
+      "answerKanji": "実務経験",
+      "answerHiragana": "じつむけいけん",
+      "explanation": "応募要件としてデータ処理に関する1年以上の業務実務経験が求められており、ExcelマクロやVBAを使った実績がある人は歓迎されます。"
+    },
+    "enNormal": {
+      "text": "The Statistics Bureau seeks fixed-term staff with over one year of data processing experience.",
+      "jaTranslation": "統計局は1年以上のデータ処理経験を持つ任期付職員を募集しています。",
+      "vocabNote": "fixed-term staff（任期付職員）、data processing（データ処理）"
+    },
+    "delivered": "2026.12.28",
+    "source": {
+      "name": "総務省",
+      "title": "統計局総務課 任期付職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000134.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『統計局総務課 任期付職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000134.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.28-国際・政治-ded50968",
+    "category": "国際・政治",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "国土交通省は建設分野の外国人材について議論する第6回検討会を12月24日に開催する。",
+      "hiragana": "こくどこうつうしょうはけんせつぶんやのがいこくじんざいについてぎろんするだいろっかいけんとうかいをじゅうにがつにじゅうよっかにかいさいする。",
+      "explanation": "国土交通省は、建設分野における外国人材の受入れや育成に関する現状と課題を整理し、今後の制度運用の方向性を議論するため、12月24日に第6回検討会を開きます。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "第6回検討会は東京都千代田区の中央合同庁舎2号館で[ ？ ]により開かれる。",
+      "fullSentenceKanji": "第6回検討会は東京都千代田区の中央合同庁舎2号館で非公開により開かれる。",
+      "fullSentenceHiragana": "だいろっかいけんとうかいはとうきょうとちよだくのちゅうおうごうどうちょうしゃにごうかんでひこうかいによりひらかれる。",
+      "clue": "会議の公開か非公開かの区分",
+      "answerKanji": "非公開",
+      "answerHiragana": "ひこうかい",
+      "explanation": "第6回検討会は非公開で開催されますが、報道関係者に限り、冒頭の挨拶まで傍聴およびカメラ撮りが認められています。"
+    },
+    "enNormal": {
+      "text": "Japan's transport ministry will hold a sixth meeting on December 24 on foreign construction workers.",
+      "jaTranslation": "日本の国土交通省は、建設分野の外国人材に関する第6回会議を12月24日に開催する。",
+      "vocabNote": "hold a meeting: 会議を開く / foreign construction workers: 建設分野の外国人材"
+    },
+    "delivered": "2026.12.28",
+    "source": {
+      "name": "国土交通省",
+      "title": "第６回「建設分野の外国人材育成・確保あり方検討会」を開催！〜外国人材の中長期的なキャリア等について検討します〜",
+      "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo03_hh_000001_00150.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『第６回「建設分野の外国人材育成・確保あり方検討会」を開催！〜外国人材の中長期的なキャリア等について検討します〜』（http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo03_hh_000001_00150.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.28-社会・環境-e0a91f2e",
+    "category": "社会・環境",
+    "date": "2026.12.25",
+    "jpNormal": {
+      "kanji": "経済産業省と環境省は、2030年代初頭からのCCS事業開始に向けて、貯留事業のガイドラインを策定した。",
+      "hiragana": "けいざいさんぎょうしょうとかんきょうしょうは、にせんさんじゅうねんだいしょとうからのしーしーえすじぎょうかいしにむけて、ちょりゅうじぎょうのがいどらいんをさくていした。",
+      "explanation": "経済産業省と環境省は、2030年代初頭からの二酸化炭素の回収・貯留（CCS）事業の開始を目指し、事業環境の整備の一環として実施に係るガイドラインを共同で策定しました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "2024年に成立したCCS事業法は2026年5月に[ ？ ]され、貯留事業の許可制度や安全確保の規制を定めている。",
+      "fullSentenceKanji": "2024年に成立したCCS事業法は2026年5月に全面施行され、貯留事業の許可制度や安全確保の規制を定めている。",
+      "fullSentenceHiragana": "にせんにじゅうよねんにせいりつしたしーしーえすじぎょうほうはにせんにじゅうろくねんごがつにぜんめんしこうされ、ちょりゅうじぎょうのきょかせいどやあんぜんかくほのきせいをさだめている。",
+      "clue": "法律の効力がすべての規定にわたって発生すること（漢字4文字）",
+      "answerKanji": "全面施行",
+      "answerHiragana": "ぜんめんしこう",
+      "explanation": "2024年に成立したCCS事業法は2026年5月に全面施行されました。同法及び関係政省令に定められた義務や手続的事項を具体化するため、今回のガイドラインが策定されました。"
+    },
+    "enNormal": {
+      "text": "Japanese ministries jointly issued guidelines for carbon storage ahead of 2030s CCS launches.",
+      "jaTranslation": "日本の省庁は、2030年代のCCS事業開始に向けて、二酸化炭素貯留に関するガイドラインを共同で策定した。",
+      "vocabNote": "jointly（共同で）、issue guidelines（ガイドラインを策定・公表する）、carbon storage（二酸化炭素の貯留）"
+    },
+    "delivered": "2026.12.28",
+    "source": {
+      "name": "経済産業省",
+      "title": "「二酸化炭素の貯留事業に関する法律に基づく貯留事業の実施に係るガイドライン」を策定しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261225008.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『「二酸化炭素の貯留事業に関する法律に基づく貯留事業の実施に係るガイドライン」を策定しました』（https://www.meti.go.jp/press/2026/12/20261225008.html）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2026.12.27-経済・ビジネス-05d3409e",
     "category": "経済・ビジネス",
     "date": "2026.12.26",
@@ -637,134 +765,6 @@
       "url": "http://www.mlit.go.jp/report/press/tetsudo04_hh_000141.html",
       "license": "PDL1.0",
       "attribution": "出典：国土交通省『第１回「ホームドア整備加速化協議会」の開催〜ホームドア整備のさらなる加速化に向けて官民が連携して協議〜』（http://www.mlit.go.jp/report/press/tetsudo04_hh_000141.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.21-経済・ビジネス-318b5ac0",
-    "category": "経済・ビジネス",
-    "date": "2026.12.21",
-    "jpNormal": {
-      "kanji": "総務省は、二千二十六年十月分のサービス産業動態統計調査の速報結果を公表しました。",
-      "hiragana": "そうむしょうは、にせんにじゅうろくねんじゅうがつぶんのさーびすさんぎょうどうたいとうけいちょうさのそくほうけっかをこうひょうしました。",
-      "explanation": "総務省が二千二十六年十月分のサービス産業動態統計調査の速報結果を公表したことを伝える文章です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "総務省は、二千二十六年十月分のサービス産業動態統計調査の速報結果を[ ？ ]しました。",
-      "fullSentenceKanji": "総務省は、二千二十六年十月分のサービス産業動態統計調査の速報結果を公表しました。",
-      "fullSentenceHiragana": "そうむしょうは、にせんにじゅうろくねんじゅうがつぶんのさーびすさんぎょうどうたいとうけいちょうさのそくほうけっかをこうひょうしました。",
-      "clue": "広く知らせることを表す漢字二文字の言葉",
-      "answerKanji": "公表",
-      "answerHiragana": "こうひょう",
-      "explanation": "文脈に合うように「公表」という言葉を穴埋め問題にしています。"
-    },
-    "enNormal": {
-      "text": "The Ministry of Internal Affairs and Communications released the preliminary results of the survey.",
-      "jaTranslation": "総務省は調査の速報結果を公表しました。",
-      "vocabNote": "Ministry of Internal Affairs and Communications (総務省), preliminary results (速報結果)"
-    },
-    "delivered": "2026.12.21",
-    "source": {
-      "name": "総務省",
-      "title": "「サービス産業動態統計調査」2026年（令和8年）10月分（速報）",
-      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000352.html",
-      "license": "PDL1.0",
-      "attribution": "出典：総務省『「サービス産業動態統計調査」2026年（令和8年）10月分（速報）』（https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000352.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.21-テクノロジー・AI-4d17fcee",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.18",
-    "jpNormal": {
-      "kanji": "デジタル庁は、自治体向けにマイナンバーカードの利用促進に関するお役立ち情報を配信しています。",
-      "hiragana": "でじたるちょうは、じちたいむけにまいなんばーかーどのりようそくしんにかんするおだつじょうほうをはいしんしています。",
-      "explanation": "デジタル庁が自治体向けにマイナンバーカードの活用事例や国の施策などを配信していることを説明しています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "デジタル庁は、自治体や民間事業者向けにマイナンバーカードの利用促進に関するお役立ち情報を[ ？ ]しています。",
-      "fullSentenceKanji": "デジタル庁は、自治体や民間事業者向けにマイナンバーカードの利用促進に関するお役立ち情報を配信しています。",
-      "fullSentenceHiragana": "でじたるちょうは、じちたいやみかんじぎょうしゃむけにまいなんばーかーどのりようそくしんにかんするおだつじょうほうをはいしんしています。",
-      "clue": "情報を届けること",
-      "answerKanji": "配信",
-      "answerHiragana": "はいしん",
-      "explanation": "マイナンバーカードの活用事例や国の施策などの情報を自治体・民間事業者向けに配信しています。"
-    },
-    "enNormal": {
-      "text": "The Digital Agency provides useful information on promoting the use of My Number Cards for local governments.",
-      "jaTranslation": "デジタル庁は自治体向けにマイナンバーカードの利用促進に関するお役立ち情報を提供しています。",
-      "vocabNote": "Digital Agency: デジタル庁, local governments: 自治体"
-    },
-    "delivered": "2026.12.21",
-    "source": {
-      "name": "デジタル庁",
-      "title": "マイナンバーカード・インフォ（自治体向け情報）Vol.138を掲載しました",
-      "url": "https://www.digital.go.jp/policies/mynumber/local-government/info",
-      "license": "PDL1.0",
-      "attribution": "出典：デジタル庁『マイナンバーカード・インフォ（自治体向け情報）Vol.138を掲載しました』（https://www.digital.go.jp/policies/mynumber/local-government/info）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.21-国際・政治-d954396c",
-    "category": "国際・政治",
-    "date": "2026.12.18",
-    "jpNormal": {
-      "kanji": "国土交通省は関西エアポート株式会社からの旅客取扱施設利用料の上限認可申請を許可しました。",
-      "hiragana": "こくどこうつうしょうはかんさいえあぽーとかぶしきがいしゃからのりょかくとりあつかいしせつりようりょうのじょうげんにんかしんせいをきょかしました。",
-      "explanation": "国土交通省が関西エアポート株式会社からの申請を認可した件についての説明です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "国土交通省は関西エアポート株式会社からの[ ？ ]の上限認可申請を認可しました。",
-      "fullSentenceKanji": "国土交通省は関西エアポート株式会社からの旅客取扱施設利用料の上限認可申請を認可しました。",
-      "fullSentenceHiragana": "こくどこうつうしょうはかんさいえあぽーとかぶしきがいしゃからのりょかくとりあつかいしせつりようりょうのじょうげんにんかしんせいをにんかしました。",
-      "clue": "空港の旅客ターミナルビル利用対価として航空旅客から徴収する料金",
-      "answerKanji": "旅客取扱施設利用料",
-      "answerHiragana": "りょかくとりあつかいしせつりようりょう",
-      "explanation": "旅客取扱施設利用料の上限認可申請について、国土交通省が認可を行ったことを表す文です。"
-    },
-    "enNormal": {
-      "text": "The Ministry of Land, Infrastructure, Transport and Tourism approved the application regarding passenger facility fees.",
-      "jaTranslation": "国土交通省は旅客施設利用料に関する申請を認可しました。",
-      "vocabNote": "Ministry of Land, Infrastructure, Transport and Tourism is 国土交通省."
-    },
-    "delivered": "2026.12.21",
-    "source": {
-      "name": "国土交通省",
-      "title": "関西エアポート（株）の旅客取扱施設利用料の上限認可について",
-      "url": "http://www.mlit.go.jp/report/press/kouku18_hh_000064.html",
-      "license": "PDL1.0",
-      "attribution": "出典：国土交通省『関西エアポート（株）の旅客取扱施設利用料の上限認可について』（http://www.mlit.go.jp/report/press/kouku18_hh_000064.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.21-社会・環境-46ed2d2a",
-    "category": "社会・環境",
-    "date": "2026.12.18",
-    "jpNormal": {
-      "kanji": "令和8年度特別交付税の12月交付額は4,037億円となりました。",
-      "hiragana": "れいわはちねんどとくべきこうふぜいのじゅうがつこうふがくはよんせんさんじゅうしなのおおくおくえんとなりました。",
-      "explanation": "総務省の記者会見における、令和八年度特別交付税の十二月交付に関する説明です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "交付額は、[ ？ ]となります。",
-      "fullSentenceKanji": "交付額は、4,037億円となります。",
-      "fullSentenceHiragana": "こうふがくは、よんせんさんじゅうななおくえんとなります。",
-      "clue": "十二月に交付される特別交付税の額",
-      "answerKanji": "4,037億円",
-      "answerHiragana": "よんせんさんじゅうななおくえん",
-      "explanation": "令和八年度特別交付税の十二月交付額は四千三十七億円です。"
-    },
-    "enNormal": {
-      "text": "The Ministry of Internal Affairs and Communications announced that the special local allocation tax for December amounted to 403.7 billion yen.",
-      "jaTranslation": "総務省は、十二月の特別交付税の交付額が四千三十七億円となったと発表しました。",
-      "vocabNote": "Ministry of Internal Affairs and Communications = 総務省, local allocation tax = 交付税"
-    },
-    "delivered": "2026.12.21",
-    "source": {
-      "name": "総務省",
-      "title": "藤井総務大臣閣議後記者会見の概要",
-      "url": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001602.html",
-      "license": "PDL1.0",
-      "attribution": "出典：総務省『藤井総務大臣閣議後記者会見の概要』（https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001602.html）を加工してAIで作成"
     }
   }
 ]

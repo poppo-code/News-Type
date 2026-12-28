@@ -1022,5 +1022,133 @@
       "license": "PDL1.0",
       "attribution": "出典：経済産業省『住宅の省エネ化の支援強化に関する予算案が閣議決定されました』（https://www.meti.go.jp/press/2026/12/20261225009.html）を加工してAIで作成"
     }
+  },
+  {
+    "id": "auto-2026.12.28-経済・ビジネス-c5173a89",
+    "category": "経済・ビジネス",
+    "date": "2026.12.28",
+    "jpNormal": {
+      "kanji": "政府は関係省庁と連携して広報を通じた周知を強化しており、事業者も身元確認やAI作成表示などの対策を進めている。",
+      "hiragana": "せいふはかんけいしょうちょうとれんけいしてこうほうをつうじたしゅうちをきょうかしており、じぎょうしゃもみもとかくにんやえーあいさくせいひょうじなどのたいさくをすすめている。",
+      "explanation": "政府が関係省庁と連携して具体的な手口や対策の周知を図る一方、プラットフォーム事業者側でも広告主の身元確認状況などの表示が進められています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "各プラットフォーム事業者も、広告主の名称や所在地を示すなど広告の[ ？ ]向上による対策強化を実施している。",
+      "fullSentenceKanji": "各プラットフォーム事業者も、広告主の名称や所在地を示すなど広告の透明性向上による対策強化を実施している。",
+      "fullSentenceHiragana": "かくぷらっとふぉーむじぎょうしゃも、こうこくぬしのめいしょうやしょざいちをしめすなどこうこくのとうめいせいこうじょうによるたいさくきょうかをじっししている。",
+      "clue": "広告主の身元やAI作成コンテンツである旨を表示することで高められる性質（漢字3文字）",
+      "answerKanji": "透明性",
+      "answerHiragana": "とうめいせい",
+      "explanation": "各プラットフォーム事業者は広告の透明性を高める取り組みを行っており、SNS等を利用する際にはこれらの表示も併せて確認することが求められます。"
+    },
+    "enNormal": {
+      "text": "Online platforms are improving ad transparency by showing advertiser details and AI content labels.",
+      "jaTranslation": "オンラインプラットフォームは、広告主の詳細やAI作成コンテンツの表示を行うことで広告の透明性を向上させています。",
+      "vocabNote": "transparency：透明性、advertiser details：広告主の詳細"
+    },
+    "delivered": "2026.12.28",
+    "source": {
+      "name": "デジタル庁",
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください",
+      "url": "https://www.digital.go.jp/press/332a5246-3b7c-498f-a099-8e9ef0e2530a",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『SNS等で著名人になりすました広告による詐欺にご注意ください』（https://www.digital.go.jp/press/332a5246-3b7c-498f-a099-8e9ef0e2530a）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.28-テクノロジー・AI-2b9dad38",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.28",
+    "jpNormal": {
+      "kanji": "応募者は写真貼付の履歴書を、郵送またはPDF形式の電子メールで提出する必要があります。",
+      "hiragana": "おうぼしゃはしゃしんちょうふのりれきしょを、ゆうそうまたはぴーでぃーえふけいしきのでんしめーるでていしゅつするひつようがあります。",
+      "explanation": "応募にあたっては、写真を貼付した履歴書に必要事項とデータ処理の職務経歴や関連資格を記載し、郵送またはPDF形式のメールで送付します。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "書類選考の上、面接および[ ？ ]の対象者には日時等が連絡されます。",
+      "fullSentenceKanji": "書類選考の上、面接および実技試験の対象者には日時等が連絡されます。",
+      "fullSentenceHiragana": "しょるいせんこうのうえ、めんせつおよびじつぎしけんのたいしょうしゃにはにちじとうがれんらくされます。",
+      "clue": "知識だけでなく実際の作業能力を測る試験",
+      "answerKanji": "実技試験",
+      "answerHiragana": "じつぎしけん",
+      "explanation": "選考ではまず書類選考が行われ、その後、面接と実技試験を受けることになった人に対して日時などの詳細が連絡されます。"
+    },
+    "enNormal": {
+      "text": "Applicants must submit resumes by mail or PDF, with interviews and practical tests after screening.",
+      "jaTranslation": "応募者は郵送またはPDFで履歴書を提出し、書類選考の後に面接と実技試験が行われます。",
+      "vocabNote": "submit（提出する）、practical test（実技試験）、screening（書類選考）"
+    },
+    "delivered": "2026.12.28",
+    "source": {
+      "name": "総務省",
+      "title": "統計局総務課 任期付職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000134.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『統計局総務課 任期付職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000134.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.28-国際・政治-ffeaf466",
+    "category": "国際・政治",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "会議資料と会議要旨は後日国土交通省のホームページに掲載される予定となっている。",
+      "hiragana": "かいぎしりょうとかいぎようしはごじつこくどこうつうしょうのほーむぺーじにけいさいされるよていとなっている。",
+      "explanation": "検討会は非公開で行われますが、使用された会議資料や議論をまとめた会議要旨は、後日国土交通省のホームページで公表される予定です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "検討会では[ ？ ]の施行に向けた準備状況やキャリア育成プランを話し合う。",
+      "fullSentenceKanji": "検討会では育成就労制度の施行に向けた準備状況やキャリア育成プランを話し合う。",
+      "fullSentenceHiragana": "けんとうかいではいくせいしゅうろうせいどのしこうにむけたじゅんびじょうきょうやきゃりあいくせいぷらんをはなしあう。",
+      "clue": "施行に向けた準備状況が議題となっている外国人材に関する制度",
+      "answerKanji": "育成就労制度",
+      "answerHiragana": "いくせいしゅうろうせいど",
+      "explanation": "第6回検討会の議題として、育成就労制度の施行に向けた準備状況等の確認と、キャリア育成プランの検討の2点が掲げられています。"
+    },
+    "enNormal": {
+      "text": "The closed panel will discuss career plans and post materials and summaries on its website later.",
+      "jaTranslation": "非公開の検討会ではキャリア育成プランを議論し、資料と要旨は後日ホームページに掲載する。",
+      "vocabNote": "closed panel: 非公開の検討会 / summary: 要旨、要約 / website: ホームページ"
+    },
+    "delivered": "2026.12.28",
+    "source": {
+      "name": "国土交通省",
+      "title": "第６回「建設分野の外国人材育成・確保あり方検討会」を開催！〜外国人材の中長期的なキャリア等について検討します〜",
+      "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo03_hh_000001_00150.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『第６回「建設分野の外国人材育成・確保あり方検討会」を開催！〜外国人材の中長期的なキャリア等について検討します〜』（http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo03_hh_000001_00150.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.28-社会・環境-b2d79158",
+    "category": "社会・環境",
+    "date": "2026.12.25",
+    "jpNormal": {
+      "kanji": "ガイドラインは、農業や漁業など他の産業との調整や、地域住民らへの周知と情報提供の取り組みを示している。",
+      "hiragana": "がいどらいんは、のうぎょうやぎょぎょうなどほかのさんぎょうとのちょうせいや、ちいきじゅうみんらへのしゅうちとじょうほうていきょうのとりくみをしめしている。",
+      "explanation": "本ガイドラインでは、貯留事業の許可や廃止、資金確保措置、約款の手続だけでなく、農業・漁業などの産業との調整や、地域住民等の関係者への周知・情報提供についても事業者が取り組むべき事項を示しています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "ガイドラインを通じて、貯留事業の健全な発達や[ ？ ]の保全、公共の安全の確保を図っていく。",
+      "fullSentenceKanji": "ガイドラインを通じて、貯留事業の健全な発達や海洋環境の保全、公共の安全の確保を図っていく。",
+      "fullSentenceHiragana": "がいどらいんをつうじて、ちょりゅうじぎょうのけんぜんなはったつやかいようかんきょうのほぜん、こうきょうのあんぜんのかくほをはかっていく。",
+      "clue": "海とその周辺の自然環境のこと（漢字4文字）",
+      "answerKanji": "海洋環境",
+      "answerHiragana": "かいようかんきょう",
+      "explanation": "ガイドラインを通じて貯留事業の健全な発達、海洋環境の保全、公共の安全の確保を図るとともに、今後も実施状況や諸外国の制度等を参考に継続的な検討が行われます。"
+    },
+    "enNormal": {
+      "text": "The guidelines address industry coordination, resident outreach, marine conservation, and public safety.",
+      "jaTranslation": "ガイドラインでは、他産業との調整、地域住民への周知、海洋環境の保全、そして公共の安全について扱っている。",
+      "vocabNote": "coordination（調整）、outreach（周知・広報活動）、marine conservation（海洋環境の保全）"
+    },
+    "delivered": "2026.12.28",
+    "source": {
+      "name": "経済産業省",
+      "title": "「二酸化炭素の貯留事業に関する法律に基づく貯留事業の実施に係るガイドライン」を策定しました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261225008.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『「二酸化炭素の貯留事業に関する法律に基づく貯留事業の実施に係るガイドライン」を策定しました』（https://www.meti.go.jp/press/2026/12/20261225008.html）を加工してAIで作成"
+    }
   }
 ]
