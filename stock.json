@@ -256,38 +256,6 @@
     }
   },
   {
-    "id": "auto-2026.12.19-国際・政治-753ea4dc",
-    "category": "国際・政治",
-    "date": "2026.12.18",
-    "jpNormal": {
-      "kanji": "連携協定の業務には、消防庁が保有する消火剤や消防資機材の無償での保管や、指定する地点への輸送などが含まれる。",
-      "hiragana": "れんけいきょうていのぎょうむには、しょうぼうちょうがほゆうするしょうかざいやしょうぼうしきざいのむしょうでのほかんや、していするちてんへのゆそうなどがふくまれる。",
-      "explanation": "協定に基づく業務として、消防庁が保有する消火剤や消防資機材の無償での保管業務、指定地点への輸送業務、その他消防庁が必要とする業務が挙げられています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "業務連携協定において、消防庁が保有する消火剤及び消防資機材の保管業務は[ ？ ]とされている。",
-      "fullSentenceKanji": "業務連携協定において、消防庁が保有する消火剤及び消防資機材の保管業務は無償提供とされている。",
-      "fullSentenceHiragana": "ぎょうむれんけいきょうていにおいて、しょうぼうちょうがほゆうするしょうかざいおよびしょうぼうしきざいのほかんぎょうむはむしょうていきょうとされている。",
-      "clue": "対価を求めずに提供すること（漢字4文字）",
-      "answerKanji": "無償提供",
-      "answerHiragana": "むしょうていきょう",
-      "explanation": "今回の業務連携協定では、消防庁が保有する消火剤及び消防資機材の保管業務は無償提供とされており、あわせて消防庁が指定する地点への輸送業務なども含まれます。"
-    },
-    "enNormal": {
-      "text": "The agreement covers free storage of firefighting supplies and transport to designated points.",
-      "jaTranslation": "この協定には、消防資機材の無償での保管と指定された地点への輸送が含まれます。",
-      "vocabNote": "storage: 保管 / transport: 輸送 / designated: 指定された"
-    },
-    "delivered": "2026.12.19",
-    "source": {
-      "name": "総務省",
-      "title": "林野火災用消火剤の保管・輸送に係る業務連携協定の締結",
-      "url": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001326.html",
-      "license": "PDL1.0",
-      "attribution": "出典：総務省『林野火災用消火剤の保管・輸送に係る業務連携協定の締結』（https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001326.html）を加工してAIで作成"
-    }
-  },
-  {
     "id": "auto-2026.12.19-社会・環境-1e38f820",
     "category": "社会・環境",
     "date": "2026.12.19",
@@ -1149,6 +1117,102 @@
       "url": "https://www.meti.go.jp/press/2026/12/20261225008.html",
       "license": "PDL1.0",
       "attribution": "出典：経済産業省『「二酸化炭素の貯留事業に関する法律に基づく貯留事業の実施に係るガイドライン」を策定しました』（https://www.meti.go.jp/press/2026/12/20261225008.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.29-経済・ビジネス-5684c645",
+    "category": "経済・ビジネス",
+    "date": "2026.12.29",
+    "jpNormal": {
+      "kanji": "金融庁は令和8年12月28日に、信用金庫の計画変更の承認を公表した。",
+      "hiragana": "きんゆうちょうはれいわはちねんじゅうにがつにじゅうはちにちに、しんようきんこのけいかくへんこうのしょうにんをこうひょうした。",
+      "explanation": "金融庁が令和8年12月28日付で信用金庫からの変更後の計画を承認し、公表したことを表しています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "今回の計画の承認は、金融機能の強化のための[ ？ ]に関する法律に基づいて行われた。",
+      "fullSentenceKanji": "今回の計画の承認は、金融機能の強化のための特別措置に関する法律に基づいて行われた。",
+      "fullSentenceHiragana": "こんかいのけいかくのしょうにんは、きんゆうきのうのきょうかのためのとくべつそちにかんするほうりつにもとづいておこなわれた。",
+      "clue": "金融機関の経営強化などを支援するための法律名に含まれる漢字4文字の語句",
+      "answerKanji": "特別措置",
+      "answerHiragana": "とくべつそち",
+      "explanation": "金融機能の強化のための特別措置に関する法律に基づき、信用金庫の計画変更が承認されました。"
+    },
+    "enNormal": {
+      "text": "The Financial Services Agency approved revised plans on December 28 under a special measures law.",
+      "jaTranslation": "金融庁は12月28日、特別措置に関する法律に基づき変更後の計画を承認した。",
+      "vocabNote": "revised: 変更後の・改定された / special measures law: 特別措置に関する法律"
+    },
+    "delivered": "2026.12.29",
+    "source": {
+      "name": "金融庁",
+      "title": "経営強化計画等の変更承認について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『経営強化計画等の変更承認について公表しました。』（https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.29-テクノロジー・AI-7275de7f",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.28",
+    "jpNormal": {
+      "kanji": "2026年12月29日から2027年1月4日までは、年末年始の計画停止でマイナポータル全般が利用できない。",
+      "hiragana": "にせんにじゅうろくねんじゅうにがつにじゅうくにちからにせんにじゅうしちねんいちがつよっかまでは、ねんまつねんしのけいかくていしでまいなぽーたるぜんぱんがりようできない。",
+      "explanation": "デジタル庁は、2026年12月29日0時00分から2027年1月4日8時30分まで当初から予定していた年末年始のメンテナンスによる計画停止を実施するため、マイナポータル全般が利用不可になると案内しています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "年末年始の計画停止後も、[ ？ ]を含むメンテナンスが続き、1月の早期再開を目指す。",
+      "fullSentenceKanji": "年末年始の計画停止後も、予防措置を含むメンテナンスが続き、1月の早期再開を目指す。",
+      "fullSentenceHiragana": "ねんまつねんしのけいかくていしごも、よぼうそちをふくむめんてなんすがつづき、いちがつのそうきさいかいをめざす。",
+      "clue": "計画停止の終了後も電子申請システム等の保守を続ける目的",
+      "answerKanji": "予防措置",
+      "answerHiragana": "よぼうそち",
+      "explanation": "年末年始の計画停止が終わる2027年1月4日以降も、電子申請システム及び法人設立等ワンストップサービスについては予防措置を含めたメンテナンスが継続され、1月のできるだけ早い時期の再開を目指して対応が進められています。"
+    },
+    "enNormal": {
+      "text": "The portal will stop for New Year maintenance, while online filing services remain halted afterward.",
+      "jaTranslation": "ポータルは年末年始のメンテナンスで停止し、電子申請サービスはその後も停止が続きます。",
+      "vocabNote": "maintenance: 保守・メンテナンス / remain halted: 停止したままである"
+    },
+    "delivered": "2026.12.29",
+    "source": {
+      "name": "デジタル庁",
+      "title": "マイナポータルの一部機能停止に伴う各種申請・届出等への対応について",
+      "url": "https://www.digital.go.jp/press/20261228_01",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『マイナポータルの一部機能停止に伴う各種申請・届出等への対応について』（https://www.digital.go.jp/press/20261228_01）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.29-社会・環境-8435f460",
+    "category": "社会・環境",
+    "date": "2026.12.28",
+    "jpNormal": {
+      "kanji": "都道府県知事の認定を受けた事業協同組合への市町村の補助に対し交付金が交付される。",
+      "hiragana": "とどうふけんちじのにんていをうけたじぎょうきょうどうくみあいへのしちょうそんのほじょにたいしこうふきんがこうふされる。",
+      "explanation": "令和元年法律第64号に基づき、認定を受けた組合が行う事業に市町村等が補助金を交付する場合に交付金が出ます。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "組合は法律に基づき[ ？ ]の認定を受けて事業を行う。",
+      "fullSentenceKanji": "組合は法律に基づき都道府県知事の認定を受けて事業を行う。",
+      "fullSentenceHiragana": "くみあいはほうりつにもとづきとどうふけんちじのにんていをうけてじぎょうをおこなう。",
+      "clue": "法律に基づき事業協同組合を認定する役職",
+      "answerKanji": "都道府県知事",
+      "answerHiragana": "とどうふけんちじ",
+      "explanation": "地域人口の急減に対処するための法律に基づき、都道府県知事の認定を受けた事業協同組合が支援対象となります。"
+    },
+    "enNormal": {
+      "text": "Grants are given when municipalities subsidize projects by governor-certified cooperatives.",
+      "jaTranslation": "知事の認定を受けた組合の事業に市町村が補助金を出す場合、交付金が与えられる。",
+      "vocabNote": "municipality: 市町村 / subsidize: 補助金を出す / grant: 交付金"
+    },
+    "delivered": "2026.12.29",
+    "source": {
+      "name": "総務省",
+      "title": "令和8年度特定地域づくり事業推進交付金の交付決定",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei08_02000338.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『令和8年度特定地域づくり事業推進交付金の交付決定』（https://www.soumu.go.jp/menu_news/s-news/01gyosei08_02000338.html）を加工してAIで作成"
     }
   }
 ]
