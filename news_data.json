@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-2026.12.30-経済・ビジネス-b8516e2f",
+    "category": "経済・ビジネス",
+    "date": "2026.12.29",
+    "jpNormal": {
+      "kanji": "金融庁は令和8年12月28日、地域金融機関が提出した共同化措置実施計画を認定し公表した。",
+      "hiragana": "きんゆうちょうはれいわはちねんじゅうにがつにじゅうはちにち、ちいききんゆうきかんがていしゅつしたきょうどうかそちじっしけいかくをにんていしこうひょうした。",
+      "explanation": "金融庁が令和8年12月28日に地域金融機関から提出された計画の認定を公表した発表に基づく要約です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "今回の認定は、地域金融機関から提出された[ ？ ]に係る計画を対象としている。",
+      "fullSentenceKanji": "今回の認定は、地域金融機関から提出された資金交付制度に係る計画を対象としている。",
+      "fullSentenceHiragana": "こんかいのにんていは、ちいききんゆうきかんからていしゅつされたしきんこうふせいどにかかるけいかくをたいしょうとしている。",
+      "clue": "地域金融機関が計画を提出する対象となった制度の名称",
+      "answerKanji": "資金交付制度",
+      "answerHiragana": "しきんこうふせいど",
+      "explanation": "認定された共同化措置実施計画は、法律に基づく資金交付制度に関して地域金融機関から提出されたものです。"
+    },
+    "enNormal": {
+      "text": "The Financial Services Agency certified joint measure plans from regional financial institutions.",
+      "jaTranslation": "金融庁は地域金融機関による共同化措置計画を認定した。",
+      "vocabNote": "certify（認定する）、joint measure plan（共同化措置計画）、regional financial institution（地域金融機関）"
+    },
+    "delivered": "2026.12.30",
+    "source": {
+      "name": "金融庁",
+      "title": "共同化措置実施計画の認定について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『共同化措置実施計画の認定について公表しました。』（https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.30-テクノロジー・AI-73174552",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.28",
+    "jpNormal": {
+      "kanji": "デジタル庁のファイル共有サービスで、約6.1万件の個人情報が外部に漏えいした可能性が判明しました。",
+      "hiragana": "でじたるちょうのふぁいるきょうゆうさーびすで、やくろくてんいちまんけんのこじんじょうほうががいぶにろうえいしたかのうせいがはんめいしました。",
+      "explanation": "デジタル庁は、運用するガバメントソリューションサービス（GSS）で提供していたファイル共有サービスについて、約6.1万件の個人情報が外部に漏えいした可能性があると公表しました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "デジタル庁は、令和8年11月12日に[ ？ ]の提供を停止しました。",
+      "fullSentenceKanji": "デジタル庁は、令和8年11月12日にファイル共有サービスの提供を停止しました。",
+      "fullSentenceHiragana": "でじたるちょうは、れいわはちねんじゅういちがつじゅうににちにふぁいるきょうゆうさーびすのていきょうをていししました。",
+      "clue": "GSSで政府機関等向けに提供されていた、大容量の会議資料などをやり取りする仕組み",
+      "answerKanji": "ファイル共有サービス",
+      "answerHiragana": "ふぁいるきょうゆうさーびす",
+      "explanation": "令和8年11月12日に正規の共有相手先以外の者からのアクセスを検知したため、デジタル庁は調査を開始するとともに当該サービスの提供を停止しました。"
+    },
+    "enNormal": {
+      "text": "The Digital Agency reported a possible leak of about 61,000 personal records from its file-sharing service.",
+      "jaTranslation": "デジタル庁は、同庁のファイル共有サービスから約6.1万件の個人情報が漏えいした可能性があると報告しました。",
+      "vocabNote": "leak: 漏えい / personal records: 個人情報 / file-sharing service: ファイル共有サービス"
+    },
+    "delivered": "2026.12.30",
+    "source": {
+      "name": "デジタル庁",
+      "title": "ガバメントソリューションサービスで提供しているファイル共有サービス上のファイルの漏えいの可能性について（続報）",
+      "url": "https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『ガバメントソリューションサービスで提供しているファイル共有サービス上のファイルの漏えいの可能性について（続報）』（https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.20-国際・政治-e0a7ba74",
+    "category": "国際・政治",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "旅客取扱施設利用料は、空港の旅客ターミナルビルの利用対価として航空旅客から徴収する料金です。",
+      "hiragana": "りょかくとりあつかいしせつりようりょうは、くうこうのりょかくてみなるびるがりようたいかとしてこうくうりょかくからちょうしゅうするりょうきんです。",
+      "explanation": "旅客取扱施設利用料の定義について説明しています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "国土交通省は、広島国際空港株式会社からの申請を[ ？ ]しました。",
+      "fullSentenceKanji": "国土交通省は、広島国際空港株式会社からの申請を認可しました。",
+      "fullSentenceHiragana": "こくどこうつうしょうは、ひろしまこくさいくうこうかぶしきがいしゃからのしんせいをにんかしました。",
+      "clue": "きまりや計画などを公式にみとめること",
+      "answerKanji": "認可",
+      "answerHiragana": "にんか",
+      "explanation": "国土交通省が申請に対する認可を行ったことを表す文です。"
+    },
+    "enNormal": {
+      "text": "Passenger service facilities charges are collected from airline passengers as compensation for using the airport passenger terminal building.",
+      "jaTranslation": "旅客取扱施設利用料は空港の旅客ターミナルビルを利用する対価として航空旅客から徴収されます。",
+      "vocabNote": "compensation は対価や補償を意味します。"
+    },
+    "delivered": "2026.12.30",
+    "source": {
+      "name": "国土交通省",
+      "title": "広島国際空港（株）の旅客取扱施設利用料の上限認可について",
+      "url": "http://www.mlit.go.jp/report/press/kouku05_hh_000257.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『広島国際空港（株）の旅客取扱施設利用料の上限認可について』（http://www.mlit.go.jp/report/press/kouku05_hh_000257.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.30-社会・環境-da04812f",
+    "category": "社会・環境",
+    "date": "2026.12.28",
+    "jpNormal": {
+      "kanji": "国土交通省は年明け以降に大雪や大荒れの恐れがあるとして、最新の気象情報や交通情報に留意するよう呼びかけました。",
+      "hiragana": "こくどこうつうしょうはとしあけいこうにおおゆきやおおあれのおそれがあるとして、さいしんのきしょうじょうほうやこうつうじょうほうにりゅういするようよびかけました。",
+      "explanation": "強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪となり、全国的に大荒れや大しけとなるおそれがあるため、不要不急の外出を控えるよう求めています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "積雪が予想される地域では、雪による交通障害や[ ？ ]の遅延、運休が発生するおそれがあります。",
+      "fullSentenceKanji": "積雪が予想される地域では、雪による交通障害や公共交通機関の遅延、運休が発生するおそれがあります。",
+      "fullSentenceHiragana": "せきせつがよそうされるちいきでは、ゆきによるこうつうしょうがいやこうきょうこうつうきかんのちえん、うんきゅうがはっせいするおそれがあります。",
+      "clue": "運休や遅延が生じるおそれがあると発表された、一般の人が利用する移動の仕組みです。",
+      "answerKanji": "公共交通機関",
+      "answerHiragana": "こうきょうこうつうきかん",
+      "explanation": "年始の移動では帰省先からの移動などに影響が出るおそれがあるため、気象や交通の最新情報を確認し、外出時は十分な時間的余裕を持つことが求められています。"
+    },
+    "enNormal": {
+      "text": "Japan's transport ministry warns of heavy snow and travel disruptions after the New Year.",
+      "jaTranslation": "日本の国土交通省は、年明け以降の大雪と交通の混乱について警戒を呼びかけています。",
+      "vocabNote": "travel disruptionsは交通機関の乱れや移動への支障、warn ofは〜について警告するという意味です。"
+    },
+    "delivered": "2026.12.30",
+    "source": {
+      "name": "国土交通省",
+      "title": "大雪に対する国土交通省発表",
+      "url": "http://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『大雪に対する国土交通省発表』（http://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2026.12.29-経済・ビジネス-9e0f4b8f",
     "category": "経済・ビジネス",
     "date": "2026.12.29",
@@ -637,134 +765,6 @@
       "url": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001604.html",
       "license": "PDL1.0",
       "attribution": "出典：総務省『藤井総務大臣予算折衝・地方財政対策関係記者会見の概要』（https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001604.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.23-経済・ビジネス-f062be72",
-    "category": "経済・ビジネス",
-    "date": "2026.12.23",
-    "jpNormal": {
-      "kanji": "金融庁は令和8年12月23日、地域経済活性化支援機構による熊本地震復興支援の組合設立公表を知らせた。",
-      "hiragana": "きんゆうちょうはれいわはちねんじゅうにがつにじゅうさんにち、ちいきけいざいかっせいかしえんきこうによるくまもとじしんふっこうしえんのくみあいせつりつこうひょうをしらせた。",
-      "explanation": "金融庁が令和8年12月23日に、地域経済活性化支援機構（REVIC）から「令和8年熊本地震復興支援投資事業有限責任組合」の設立が公表されたことをお知らせした発表に基づきます。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "参考項目には、令和8年熊本地震による被災事業者の[ ？ ]に対応する復興支援ファンドの設立が挙げられている。",
-      "fullSentenceKanji": "参考項目には、令和8年熊本地震による被災事業者の多重債務問題に対応する復興支援ファンドの設立が挙げられている。",
-      "fullSentenceHiragana": "さんこうこうもくには、れいわはちねんくまもとじしんによるひさいじぎょうしゃのたじゅうさいむもんだいにたいおうするふっこうしえんふぁんどのせつりつがあげられている。",
-      "clue": "複数の借入先からの債務が重なっている状況を指す課題",
-      "answerKanji": "多重債務問題",
-      "answerHiragana": "たじゅうさいむもんだい",
-      "explanation": "発表文の参考欄では、熊本産業復興相談センターの開設および復興支援ファンドの設立について、令和8年熊本地震による被災事業者の多重債務問題への対応であることが示されています。"
-    },
-    "enNormal": {
-      "text": "Japan's FSA noted that REVIC announced a recovery investment partnership for the 2026 Kumamoto earthquake.",
-      "jaTranslation": "日本の金融庁は、REVICが2026年熊本地震向けの復興支援投資組合の設立を公表したことを伝えました。",
-      "vocabNote": "partnership: 組合・提携 / earthquake: 地震 / recovery: 復興"
-    },
-    "delivered": "2026.12.23",
-    "source": {
-      "name": "金融庁",
-      "title": "「令和8年熊本地震復興支援投資事業有限責任組合」の設立等について公表しました。",
-      "url": "https://www.fsa.go.jp/ordinary/earthquake202607/fund2.html",
-      "license": "PDL1.0",
-      "attribution": "出典：金融庁『「令和8年熊本地震復興支援投資事業有限責任組合」の設立等について公表しました。』（https://www.fsa.go.jp/ordinary/earthquake202607/fund2.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.23-テクノロジー・AI-78bd57c0",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.22",
-    "jpNormal": {
-      "kanji": "資料をご利用される際、事前のご連絡は不要です。",
-      "hiragana": "しりょうをごりようされるさい、じぜんのごれんらくはふようです。",
-      "explanation": "掲載されている資料は自由に利用でき、事前連絡も不要であるというお知らせです。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "資料をご利用される際、事前の[ ？ ]は不要です。",
-      "fullSentenceKanji": "資料をご利用される際、事前のご連絡は不要です。",
-      "fullSentenceHiragana": "しりょうをごりようされるさい、じぜんのごれんらくはふようです。",
-      "clue": "おこなう前に相手に知らせることを指します",
-      "answerKanji": "ご連絡",
-      "answerHiragana": "ごれんらく",
-      "explanation": "掲載されている資料は自由に使用可能で、事前の連絡は必要ありません。"
-    },
-    "enNormal": {
-      "text": "Prior contact is not required when using the materials provided on the website.",
-      "jaTranslation": "ウェブサイトで提供されている資料を利用する際、事前の連絡は不要です。",
-      "vocabNote": "prior contact: 事前の連絡, required: 必要な"
-    },
-    "delivered": "2026.12.23",
-    "source": {
-      "name": "デジタル庁",
-      "title": "広報資料に「確定申告」に関するリーフレットを掲載しました",
-      "url": "https://www.digital.go.jp/policies/mynumber_resources",
-      "license": "PDL1.0",
-      "attribution": "出典：デジタル庁『広報資料に「確定申告」に関するリーフレットを掲載しました』（https://www.digital.go.jp/policies/mynumber_resources）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.23-国際・政治-0b7865a6",
-    "category": "国際・政治",
-    "date": "2026.12.23",
-    "jpNormal": {
-      "kanji": "総務省の国際機関室は、国内外の出張手続や旅費精算などの事務補助を担う非常勤国家公務員を募集している。",
-      "hiragana": "そうむしょうのこくさいきかんしつは、こくないがいのしゅっちょうてつづきやりょひせいさんなどのじむほじょをになうひじょうきんこっかこうむいんをぼしゅうしている。",
-      "explanation": "総務省国際戦略局国際戦略課国際機関室は、海外及び国内出張に係る事務補助や一般事務を行う非常勤職員を採用すると発表した。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "応募には行政機関または一般企業等での1年以上の[ ？ ]とパソコン操作が求められる。",
-      "fullSentenceKanji": "応募には行政機関または一般企業等での1年以上の実務経験とパソコン操作が求められる。",
-      "fullSentenceHiragana": "おうぼにはぎょうせいきかんまたはいっぱんきぎょうとうでのいちねんいじょうのじつむけいけんとぱそこんそうさがもとめられる。",
-      "clue": "職務に関する実際の経験",
-      "answerKanji": "実務経験",
-      "answerHiragana": "じつむけいけん",
-      "explanation": "応募要件として、行政機関や一般企業等における1年以上の実務経験に加え、Word・Excel・Outlookのパソコン操作ができることが挙げられている。"
-    },
-    "enNormal": {
-      "text": "The Ministry of Internal Affairs and Communications is recruiting part-time clerical support staff.",
-      "jaTranslation": "総務省は非常勤の事務補助職員を募集している。",
-      "vocabNote": "recruit: 募集する / part-time: 非常勤の / clerical support: 事務補助"
-    },
-    "delivered": "2026.12.23",
-    "source": {
-      "name": "総務省",
-      "title": "国際戦略局国際戦略課国際機関室 非常勤職員採用情報",
-      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000149.html",
-      "license": "PDL1.0",
-      "attribution": "出典：総務省『国際戦略局国際戦略課国際機関室 非常勤職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000149.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.23-社会・環境-85f68984",
-    "category": "社会・環境",
-    "date": "2026.12.23",
-    "jpNormal": {
-      "kanji": "国土交通省は、一級建築士試験の設計製図の試験における合格者を決定し、合格率は21.2パーセントとなりました。",
-      "hiragana": "こくどこうつうしょうは、いっきゅうけんちくししけんのせっけいせいずのしけんにおけるごうかくしゃをけっていし、ごうかくりつはにじゅういっぺーせんととなとめました。",
-      "explanation": "国土交通省が発表した令和八年一級建築士試験の設計製図の試験結果に関する内容です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "令和八年十月十一日に実施された一級建築士試験の設計製図の試験では、[ ？ ]人の合格者が決定されました。",
-      "fullSentenceKanji": "令和八年十月十一日に実施された一級建築士試験の設計製図の試験では、2,661人の合格者が決定されました。",
-      "fullSentenceHiragana": "れいわはちねんじがつじゅういちにちにじっしされたいっきゅうけんちくししけんのせっけいせいずのしけんでは、にせんろくぴゃくろくじゅういちにんのごうかくしゃがけっていされました。",
-      "clue": "合格者数",
-      "answerKanji": "2,661",
-      "answerHiragana": "にせんろくぴゃくろくじゅういち",
-      "explanation": "本文によると令和八年十月十一日に実施された試験の合格者数は二千六百六十一人です。"
-    },
-    "enNormal": {
-      "text": "The Ministry of Land, Infrastructure, Transport and Tourism announced the successful candidates for the first-class architect examination.",
-      "jaTranslation": "国土交通省が一級建築士試験の合格者を発表しました。",
-      "vocabNote": "Ministry of Land, Infrastructure, Transport and Tourism: 国土交通省"
-    },
-    "delivered": "2026.12.23",
-    "source": {
-      "name": "国土交通省",
-      "title": "令和８年一級建築士試験「設計製図の試験」の合格者を決定〜2,661人の合格者、合格率は21.2％〜",
-      "url": "http://www.mlit.go.jp/report/press/house05_hh_001175.html",
-      "license": "PDL1.0",
-      "attribution": "出典：国土交通省『令和８年一級建築士試験「設計製図の試験」の合格者を決定〜2,661人の合格者、合格率は21.2％〜』（http://www.mlit.go.jp/report/press/house05_hh_001175.html）を加工してAIで作成"
     }
   }
 ]

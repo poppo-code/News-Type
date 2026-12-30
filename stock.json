@@ -288,38 +288,6 @@
     }
   },
   {
-    "id": "auto-2026.12.20-国際・政治-e0a7ba74",
-    "category": "国際・政治",
-    "date": "2026.12.18",
-    "jpNormal": {
-      "kanji": "旅客取扱施設利用料は、空港の旅客ターミナルビルの利用対価として航空旅客から徴収する料金です。",
-      "hiragana": "りょかくとりあつかいしせつりようりょうは、くうこうのりょかくてみなるびるがりようたいかとしてこうくうりょかくからちょうしゅうするりょうきんです。",
-      "explanation": "旅客取扱施設利用料の定義について説明しています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "国土交通省は、広島国際空港株式会社からの申請を[ ？ ]しました。",
-      "fullSentenceKanji": "国土交通省は、広島国際空港株式会社からの申請を認可しました。",
-      "fullSentenceHiragana": "こくどこうつうしょうは、ひろしまこくさいくうこうかぶしきがいしゃからのしんせいをにんかしました。",
-      "clue": "きまりや計画などを公式にみとめること",
-      "answerKanji": "認可",
-      "answerHiragana": "にんか",
-      "explanation": "国土交通省が申請に対する認可を行ったことを表す文です。"
-    },
-    "enNormal": {
-      "text": "Passenger service facilities charges are collected from airline passengers as compensation for using the airport passenger terminal building.",
-      "jaTranslation": "旅客取扱施設利用料は空港の旅客ターミナルビルを利用する対価として航空旅客から徴収されます。",
-      "vocabNote": "compensation は対価や補償を意味します。"
-    },
-    "delivered": "2026.12.20",
-    "source": {
-      "name": "国土交通省",
-      "title": "広島国際空港（株）の旅客取扱施設利用料の上限認可について",
-      "url": "http://www.mlit.go.jp/report/press/kouku05_hh_000257.html",
-      "license": "PDL1.0",
-      "attribution": "出典：国土交通省『広島国際空港（株）の旅客取扱施設利用料の上限認可について』（http://www.mlit.go.jp/report/press/kouku05_hh_000257.html）を加工してAIで作成"
-    }
-  },
-  {
     "id": "auto-2026.12.21-経済・ビジネス-54a4d695",
     "category": "経済・ビジネス",
     "date": "2026.12.21",
@@ -1213,6 +1181,102 @@
       "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei08_02000338.html",
       "license": "PDL1.0",
       "attribution": "出典：総務省『令和8年度特定地域づくり事業推進交付金の交付決定』（https://www.soumu.go.jp/menu_news/s-news/01gyosei08_02000338.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.30-経済・ビジネス-3d1e0bf5",
+    "category": "経済・ビジネス",
+    "date": "2026.12.29",
+    "jpNormal": {
+      "kanji": "金融庁は金融機能の強化のための特別措置に関する法律に基づき、提出された計画の検証と評価を実施した。",
+      "hiragana": "きんゆうちょうはきんゆうきのうのきょうかのためのとくべつそちにかんするほうりつにもとづき、ていしゅつされたけいかくのけんしょうとひょうかをじっしした。",
+      "explanation": "計画の認定は、金融機能の強化のための特別措置に関する法律に基づく検証と評価を経て行われました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "金融行政に関する一般的な質問は、平日の受付時間内に[ ？ ]で承る。",
+      "fullSentenceKanji": "金融行政に関する一般的な質問は、平日の受付時間内に金融サービス利用者相談室で承る。",
+      "fullSentenceHiragana": "きんゆうぎょうせいにかんするいっぱんてきなしつもんは、へいじつのうけつけじかんないにきんゆうさーびすりようしゃそうだんしつでうけたまわる。",
+      "clue": "金融行政に関する一般的な質問を受け付ける金融庁の窓口",
+      "answerKanji": "金融サービス利用者相談室",
+      "answerHiragana": "きんゆうさーびすりようしゃそうだんしつ",
+      "explanation": "金融庁の公表資料では、金融行政などに関する一般的な質問の窓口として金融サービス利用者相談室が案内されています。"
+    },
+    "enNormal": {
+      "text": "The FSA evaluated the plans under a special measures law to strengthen financial functions.",
+      "jaTranslation": "金融庁は金融機能を強化するための特別措置法に基づき計画を評価した。",
+      "vocabNote": "evaluate（評価する）、special measures law（特別措置法）、strengthen financial functions（金融機能を強化する）"
+    },
+    "delivered": "2026.12.30",
+    "source": {
+      "name": "金融庁",
+      "title": "共同化措置実施計画の認定について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『共同化措置実施計画の認定について公表しました。』（https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.30-テクノロジー・AI-a0742dd8",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.28",
+    "jpNormal": {
+      "kanji": "漏えいした可能性がある個人情報には約5,000件のメールアドレスが含まれますが、二次被害は確認されていません。",
+      "hiragana": "ろうえいしたかのうせいがあるこじんじょうほうにはやくごせんけんのめーるあどれすがふくまれますが、にじひがいはかくにんされていません。",
+      "explanation": "漏えいした可能性のある約6.1万件の個人情報には重複ありで約5,000件のメールアドレスが含まれますが、現時点で悪用等の二次被害は確認されていません。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "デジタル庁は、個人情報が[ ？ ]等に悪用される可能性があるとして注意を呼びかけています。",
+      "fullSentenceKanji": "デジタル庁は、個人情報がフィッシングメール等に悪用される可能性があるとして注意を呼びかけています。",
+      "fullSentenceHiragana": "でじたるちょうは、こじんじょうほうがふぃっしんぐめーるとうにあくようされるかのうせいがあるとしてちゅういをよびかけています。",
+      "clue": "デジタル庁や関係機関を装い、リンクを開かせたり個人情報の入力を促したりする恐れのあるメール",
+      "answerKanji": "フィッシングメール",
+      "answerHiragana": "ふぃっしんぐめーる",
+      "explanation": "デジタル庁やGSS利用機関がメールや電話で認証情報やクレジットカード情報を尋ねることはないため、不審な連絡への注意喚起が行われています。"
+    },
+    "enNormal": {
+      "text": "The agency warned of possible phishing emails and confirmed no secondary damage has been found so far.",
+      "jaTranslation": "同庁はフィッシングメールの可能性を警告するとともに、現時点で二次被害は確認されていないと述べました。",
+      "vocabNote": "phishing email: フィッシングメール / secondary damage: 二次被害 / so far: 現時点で"
+    },
+    "delivered": "2026.12.30",
+    "source": {
+      "name": "デジタル庁",
+      "title": "ガバメントソリューションサービスで提供しているファイル共有サービス上のファイルの漏えいの可能性について（続報）",
+      "url": "https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『ガバメントソリューションサービスで提供しているファイル共有サービス上のファイルの漏えいの可能性について（続報）』（https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.30-社会・環境-8f3017bf",
+    "category": "社会・環境",
+    "date": "2026.12.28",
+    "jpNormal": {
+      "kanji": "やむを得ず車を運転する際には、冬用タイヤやチェーンの装着に加え、スコップなどの冬用装備の携行が呼びかけられています。",
+      "hiragana": "やむをえずくるまをうんてんするさいには、ふゆようたいややちぇーんのそうちゃくにくわえ、すこっぷなどのふゆようそうびのけいこうがよびかけられています。",
+      "explanation": "降雪の状況によっては、広範囲で高速道路とそれに並行する国道などが同時に通行止めとなる場合があるため、広域迂回やルートの見直しへの協力も求められています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "過去の大雪では大型車の[ ？ ]が主な原因で甚大な影響が生じており、悪質な場合には行政処分の対象となります。",
+      "fullSentenceKanji": "過去の大雪では大型車の立ち往生が主な原因で甚大な影響が生じており、悪質な場合には行政処分の対象となります。",
+      "fullSentenceHiragana": "かこのおおゆきではおおがたしゃのたちおうじょうがおもなげんいんでじんだいなえいきょうがしょうじており、あくしつなばあいにはぎょうせいしょぶんのたいしょうとなります。",
+      "clue": "車などが雪道などで動けなくなり、その場にとどまってしまう状態のことです。",
+      "answerKanji": "立ち往生",
+      "answerHiragana": "たちおうじょう",
+      "explanation": "運送事業者には冬用タイヤの装着確認などの安全措置が求められており、措置が不十分と判断された場合は行政処分の対象となるほか、荷主にも急ぎの運送依頼を控えるよう求めています。"
+    },
+    "enNormal": {
+      "text": "Drivers are urged to use winter tires and chains as heavy snow may cause road closures.",
+      "jaTranslation": "大雪によって道路が通行止めとなる可能性があるため、運転者には冬用タイヤやチェーンの使用が呼びかけられています。",
+      "vocabNote": "be urged toは〜するよう強く求められる、road closuresは道路の通行止めという意味です。"
+    },
+    "delivered": "2026.12.30",
+    "source": {
+      "name": "国土交通省",
+      "title": "大雪に対する国土交通省発表",
+      "url": "http://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『大雪に対する国土交通省発表』（http://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html）を加工してAIで作成"
     }
   }
 ]
