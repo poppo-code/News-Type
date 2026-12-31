@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-2026.12.31-経済・ビジネス-b5405a31",
+    "category": "経済・ビジネス",
+    "date": "2026.12.29",
+    "jpNormal": {
+      "kanji": "金融庁は企業会計基準の公表を踏まえ、銀行法施行規則などの様式における用語を改める案を公表しました。",
+      "hiragana": "きんゆうちょうはきぎょうかいけいきじゅんのこうひょうをふまえ、ぎんこうほうしこうきそくなどのようしきにおけるようごをあらためるあんをこうひょうしました。",
+      "explanation": "企業会計基準委員会による企業会計基準第27号の公表などを踏まえ、銀行や保険会社などの業務報告書等の書式を定める14本の府省令について、別紙様式の用語改正などを行う案がまとめられました。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "銀行法施行規則などの改正案は、令和8年7月7日の法人税等に関する[ ？ ]の公表を踏まえたものです。",
+      "fullSentenceKanji": "銀行法施行規則などの改正案は、令和8年7月7日の法人税等に関する会計基準の公表を踏まえたものです。",
+      "fullSentenceHiragana": "ぎんこうほうしこうきそくなどのかいせいあんは、れいわはちねんしちがつなのかのほうじんぜいとうにかんするかいけいきじゅんのこうひょうをふまえたものです。",
+      "clue": "企業の財務状況や損益などを報告するための統一ルールを指す言葉（漢字4文字）",
+      "answerKanji": "会計基準",
+      "answerHiragana": "かいけいきじゅん",
+      "explanation": "企業会計基準委員会が令和8年7月7日に企業会計基準第27号「法人税等に関する会計基準」等を公表したことを受け、金融機関が提出する業務報告書等の様式用語を合わせるための改正案となっています。"
+    },
+    "enNormal": {
+      "text": "The Financial Services Agency released draft rule revisions to update terms in reporting forms.",
+      "jaTranslation": "金融庁は、報告様式の用語を更新するための規則改正案を公表しました。",
+      "vocabNote": "revision: 改正、見直し / reporting form: 報告様式"
+    },
+    "delivered": "2026.12.31",
+    "source": {
+      "name": "金融庁",
+      "title": "「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。』（https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.31-テクノロジー・AI-2baa8126",
+    "category": "テクノロジー・AI",
+    "date": "2026.12.28",
+    "jpNormal": {
+      "kanji": "デジタル庁の令和9年度予算案は、前年水準より19%多い9,366億円となった。",
+      "hiragana": "でじたるちょうのれいわきゅうねんどよさんあんは、ぜんねんすいじゅんよりじゅうきゅうぱーせんとおおいきゅうせんさんびゃくろくじゅうろくおくえんとなった。",
+      "explanation": "デジタル庁所管の令和9年度予算案は9,366億円で、前年水準より1,478億円（19%）増加し過去最高となった。AIやデジタル分野への投資が盛り込まれた。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "政府はAIの活用を進めるとともに、自治体の[ ？ ]強化に重点を置いた。",
+      "fullSentenceKanji": "政府はAIの活用を進めるとともに、自治体のサイバーセキュリティ強化に重点を置いた。",
+      "fullSentenceHiragana": "せいふはえーあいのかつようをすすめるとともに、じちたいのさいばーせきゅりてぃきょうかにじゅうてんをおいた。",
+      "clue": "デジタル社会の基盤システムを高度な攻撃などから守り、安定稼働を確保する対策",
+      "answerKanji": "サイバーセキュリティ",
+      "answerHiragana": "さいばーせきゅりてぃ",
+      "explanation": "急速に進歩するAIの活用や社会実装を進める一方、高度化・多発化するサイバー攻撃に対応するため、政府や自治体の基盤システムの安全性確保が重点的に措置された。"
+    },
+    "enNormal": {
+      "text": "The cabinet approved a record 936.6 billion yen Digital Agency budget to boost AI.",
+      "jaTranslation": "内閣は、AI推進のために過去最高の9,366億円となるデジタル庁の予算案を承認した。",
+      "vocabNote": "cabinet: 内閣 / approve: 承認する / record: 過去最高の / boost: 推進する"
+    },
+    "delivered": "2026.12.31",
+    "source": {
+      "name": "デジタル庁",
+      "title": "古川大臣記者会見（令和8年12月25日）要旨を掲載しました",
+      "url": "https://www.digital.go.jp/speech/minister-261225-01",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『古川大臣記者会見（令和8年12月25日）要旨を掲載しました』（https://www.digital.go.jp/speech/minister-261225-01）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.21-国際・政治-0aa44547",
+    "category": "国際・政治",
+    "date": "2026.12.18",
+    "jpNormal": {
+      "kanji": "新しい料金の徴収開始時期は令和九年四月一日以降の発券と搭乗分からとなります。",
+      "hiragana": "あたらしいりょうきんのちょうしゅうかいしじきはれいわきゅうねんしがつついたくいこうのはっけんととうじょうぶんからとなります。",
+      "explanation": "料金の徴収が始まる時期についての説明です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "関西国際空港の第一旅客ターミナルビル国際線の大人出発旅客の料金は[ ？ ]円です。",
+      "fullSentenceKanji": "関西国際空港の第一旅客ターミナルビル国際線の大人出発旅客の料金は3680円です。",
+      "fullSentenceHiragana": "かんさいこくさいくうこうのだいいちりょかくたーみなるびるこくさいせんのおとなしゅっぱつりょょうきゃくのりょうきんはさんぜんろっぴゃくはちじゅうえんです。",
+      "clue": "関西国際空港の第一旅客ターミナルビル国際線における大人出発旅客の料金",
+      "answerKanji": "3680",
+      "answerHiragana": "さんぜんろっぴゃくはちじゅう",
+      "explanation": "関西国際空港の第一旅客ターミナルビルにおける大人出発旅客の料金上限についてのクイズです。"
+    },
+    "enNormal": {
+      "text": "The new fee collection will start for tickets issued and flights boarded from April 1, 2027.",
+      "jaTranslation": "新しい料金の徴収は、2027年4月1日以降の発券および搭乗分から開始されます。",
+      "vocabNote": "fee collection means 料金の徴収."
+    },
+    "delivered": "2026.12.31",
+    "source": {
+      "name": "国土交通省",
+      "title": "関西エアポート（株）の旅客取扱施設利用料の上限認可について",
+      "url": "http://www.mlit.go.jp/report/press/kouku18_hh_000064.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『関西エアポート（株）の旅客取扱施設利用料の上限認可について』（http://www.mlit.go.jp/report/press/kouku18_hh_000064.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.31-社会・環境-176182ef",
+    "category": "社会・環境",
+    "date": "2026.12.25",
+    "jpNormal": {
+      "kanji": "デジタル庁は、教育現場のICT整備を支援するサイトにセキュリティ分野の項目を新設し、掲載事業者を募集しています。",
+      "hiragana": "でじたるちょうは、きょういくげんばのあいしーてぃーせいびをしえんするさいとにせきゅりてぃぶんやのこうもくをしんせつし、けいさいじぎょうしゃをぼしゅうしています。",
+      "explanation": "デジタル庁は教育委員会や学校関係者向けに教育DXサービスマップを開設しており、今回新たにセキュリティ分野の項目を設けるため製品やサービスの掲載を希望する事業者を募っています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "学校の働き方改革を進めるため、従来の[ ？ ]からクラウド前提のセキュリティ対策への移行が必要です。",
+      "fullSentenceKanji": "学校の働き方改革を進めるため、従来の境界防御型からクラウド前提のセキュリティ対策への移行が必要です。",
+      "fullSentenceHiragana": "がっこうのはたらきかたかいかくをすすめるため、じゅうらいのきょうかいぼうぎょがたからくらうどぜんていのせきゅりてぃたいさくへのいこうがひつようです。",
+      "clue": "閉域環境を前提とした従来のセキュリティ対策の方式（漢字5文字）",
+      "answerKanji": "境界防御型",
+      "answerHiragana": "きょうかいぼうぎょがた",
+      "explanation": "デジタル庁は、学校の働き方改革を強力に推進するため、従来の閉域環境を前提とした境界防御型から、クラウドを前提とした新たなセキュリティ対策へ移行することが不可欠としています。"
+    },
+    "enNormal": {
+      "text": "The Digital Agency is seeking security service providers for its education DX map.",
+      "jaTranslation": "デジタル庁は、教育DXサービスマップに掲載するセキュリティサービスの提供事業者を募集しています。",
+      "vocabNote": "seek: 求める、募集する / service provider: サービス提供事業者"
+    },
+    "delivered": "2026.12.31",
+    "source": {
+      "name": "デジタル庁",
+      "title": "教育DXサービスマップ（セキュリティ）に掲載する製品・サービスを募集します",
+      "url": "https://www.digital.go.jp/policies/education/servicemap-security",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『教育DXサービスマップ（セキュリティ）に掲載する製品・サービスを募集します』（https://www.digital.go.jp/policies/education/servicemap-security）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2026.12.30-経済・ビジネス-b8516e2f",
     "category": "経済・ビジネス",
     "date": "2026.12.29",
@@ -637,134 +765,6 @@
       "url": "https://www.meti.go.jp/press/2026/12/20261225006.html",
       "license": "PDL1.0",
       "attribution": "出典：経済産業省『新たな「GX率先実行宣言」を開始します』（https://www.meti.go.jp/press/2026/12/20261225006.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.24-経済・ビジネス-9ce9fcad",
-    "category": "経済・ビジネス",
-    "date": "2026.12.24",
-    "jpNormal": {
-      "kanji": "企業会計審議会は12月11日の総会で、監査基準の改訂に関する意見書を取りまとめて公表しました。",
-      "hiragana": "きぎょうかいけいしんぎかいはじゅうにがつじゅういちにちのそうかいで、かんさきじゅんのかいていにかんするいけんしょをとりまとめてこうひょうしました。",
-      "explanation": "金融庁の企業会計審議会が令和8年12月11日の総会で意見書をまとめ、公表したという発表内容です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "[ ？ ]が取りまとめた意見書とともに、監査基準の新旧対照表も公表されました。",
-      "fullSentenceKanji": "企業会計審議会が取りまとめた意見書とともに、監査基準の新旧対照表も公表されました。",
-      "fullSentenceHiragana": "きぎょうかいけいしんぎかいがとりまとめたいけんしょとともに、かんさきじゅんのしんきゅうたいしょうひょうもこうひょうされました。",
-      "clue": "金融庁で企業会計や監査の基準などを審議する機関の名称",
-      "answerKanji": "企業会計審議会",
-      "answerHiragana": "きぎょうかいけいしんぎかい",
-      "explanation": "企業会計審議会（会長・徳賀芳弘氏）は、令和8年12月11日の総会で監査基準の改訂に関する意見書を取りまとめました。"
-    },
-    "enNormal": {
-      "text": "The Business Accounting Council compiled and published an opinion on revising auditing standards.",
-      "jaTranslation": "企業会計審議会は、監査基準の改訂に関する意見書を取りまとめて公表しました。",
-      "vocabNote": "compile（取りまとめる）、auditing standards（監査基準）"
-    },
-    "delivered": "2026.12.24",
-    "source": {
-      "name": "金融庁",
-      "title": "「監査基準の改訂に関する意見書」について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html",
-      "license": "PDL1.0",
-      "attribution": "出典：金融庁『「監査基準の改訂に関する意見書」について公表しました。』（https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.24-テクノロジー・AI-a6cd523e",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.23",
-    "jpNormal": {
-      "kanji": "令和9年度の地方公共団体情報システム運用最適化支援事業について、大臣折衝で420億円の計上が認められた。",
-      "hiragana": "れいわきゅうねんどのちほうこうきょうだんたいじょうほうしすてむうんようさいてきかしえんじぎょうについて、だいじんせっしょうでよんひゃくにじゅうおくえんのけいじょうがみとめられた。",
-      "explanation": "古川デジタル大臣は片山財務大臣と大臣折衝を行い、標準準拠システム移行後の運用を支援するため、令和7年度補正予算で創設された事業を令和9年度に当初予算化しました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "地方公共団体が継続的かつ自律的に[ ？ ]の抑制に取り組むため、令和10年度より事業の見直しを実施する。",
-      "fullSentenceKanji": "地方公共団体が継続的かつ自律的に運用経費の抑制に取り組むため、令和10年度より事業の見直しを実施する。",
-      "fullSentenceHiragana": "ちほうこうきょうだんたいがけいぞくてきかつじりつてきにうんようけいひのよくせいにとりくむため、れいわじゅうねんどよりじぎょうのみなおしをじっしする。",
-      "clue": "システム移行後に自治体がかけるコストのこと（漢字4文字）。",
-      "answerKanji": "運用経費",
-      "answerHiragana": "うんようけいひ",
-      "explanation": "国の支援の下で地方公共団体が継続的かつ自律的に運用経費の抑制や適正化に取り組む観点から、令和10年度より必要な見直しを実施することが片山財務大臣と合意されました。"
-    },
-    "enNormal": {
-      "text": "The government approved 42 billion yen to support optimizing local government IT system operations.",
-      "jaTranslation": "政府は地方自治体のITシステム運用最適化を支援するため、420億円の予算を承認した。",
-      "vocabNote": "optimize（最適化する）、local government（地方自治体）、IT system operations（ITシステム運用）"
-    },
-    "delivered": "2026.12.24",
-    "source": {
-      "name": "デジタル庁",
-      "title": "古川大臣記者会見・臨時記者会見（令和8年12月23日）要旨を掲載しました",
-      "url": "https://www.digital.go.jp/speech/minister-261223-01",
-      "license": "PDL1.0",
-      "attribution": "出典：デジタル庁『古川大臣記者会見・臨時記者会見（令和8年12月23日）要旨を掲載しました』（https://www.digital.go.jp/speech/minister-261223-01）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.24-国際・政治-29c5afff",
-    "category": "国際・政治",
-    "date": "2026.12.23",
-    "jpNormal": {
-      "kanji": "総務省は国際戦略局の非常勤国家公務員を採用し、庶務事務や来客対応などの補助業務を任せる。",
-      "hiragana": "そうむしょうはこくさいせんりゃくきょくのひじょうきんこっかこうむいんをさいようし、しょむじむやらいきゃくたいおうなどのほじょぎょうむをまかせる。",
-      "explanation": "総務省国際戦略局国際協力課では、庶務事務や来客・電話受付などの事務補助を行う非常勤国家公務員を募集しています。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "応募資格として行政機関や一般企業での一年以上の[ ？ ]が必要とされる。",
-      "fullSentenceKanji": "応募資格として行政機関や一般企業での一年以上の実務経験が必要とされる。",
-      "fullSentenceHiragana": "おうぼしかくとしてぎょうせいきかんやいっぱんきぎょうでのいちねんいじょうのじつむけいけんがひつようとされる。",
-      "clue": "実際の業務に携わった経験のこと。",
-      "answerKanji": "実務経験",
-      "answerHiragana": "じつむけいけん",
-      "explanation": "募集要領では、行政機関や一般企業等での実務経験を通算1年以上有することやパソコン操作ができることなどが応募条件となっています。"
-    },
-    "enNormal": {
-      "text": "The Ministry of Internal Affairs and Communications is hiring part-time administrative staff.",
-      "jaTranslation": "総務省は非常勤の事務スタッフを募集しています。",
-      "vocabNote": "part-time: 非常勤の / administrative: 事務の、管理の"
-    },
-    "delivered": "2026.12.24",
-    "source": {
-      "name": "総務省",
-      "title": "国際戦略局国際協力課 非常勤職員採用情報",
-      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin09_04000033.html",
-      "license": "PDL1.0",
-      "attribution": "出典：総務省『国際戦略局国際協力課 非常勤職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin09_04000033.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.24-社会・環境-156aea5a",
-    "category": "社会・環境",
-    "date": "2026.12.23",
-    "jpNormal": {
-      "kanji": "地方財政対策の折衝で、一般財源総額77.3兆円と地方交付税総額24.7兆円をいずれも過去最高水準で確保した。",
-      "hiragana": "ちほうざいせいたいさくのせっしょうで、いっぱんざいげんそうがくななじゅうななてんさんちょうえんとちほうこうふぜいそうがくにじゅうよんてんななちょうえんをいずれもかこさいこうすいじゅんでかくほした。",
-      "explanation": "藤井総務大臣は財務大臣との折衝で、交付団体ベースの一般財源総額を前年度比9.8兆円増の77.3兆円、地方交付税総額を同4.5兆円増の24.7兆円とし、いずれも過去最高水準を確保しました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "介護職員の[ ？ ]や医療施設の老朽化対策のため、1.2兆円の基金が創設される。",
-      "fullSentenceKanji": "介護職員の処遇改善や医療施設の老朽化対策のため、1.2兆円の基金が創設される。",
-      "fullSentenceHiragana": "かいごしょくいんのしょぐうかいぜんやいりょうしせつのろうきゅうかたいさくのため、いってんにちょうえんのききんがそうせつされる。",
-      "clue": "働く人の給与や労働環境などを良くすること（漢字4文字）",
-      "answerKanji": "処遇改善",
-      "answerHiragana": "しょぐうかいぜん",
-      "explanation": "地域医療介護体制確保対策基金費として1.2兆円が創設され、そのうち0.8兆円を充てて介護職員1人あたり月額6千円程度の処遇改善を計画的に進めます。"
-    },
-    "enNormal": {
-      "text": "Japan secured record local general revenues of 77.3 trillion yen to support regional economies.",
-      "jaTranslation": "日本は地域経済を支えるため、過去最高となる77.3兆円の地方一般財源を確保しました。",
-      "vocabNote": "general revenues（一般財源）、record（過去最高の）、regional economies（地域経済）"
-    },
-    "delivered": "2026.12.24",
-    "source": {
-      "name": "総務省",
-      "title": "藤井総務大臣予算折衝・地方財政対策関係記者会見の概要",
-      "url": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001604.html",
-      "license": "PDL1.0",
-      "attribution": "出典：総務省『藤井総務大臣予算折衝・地方財政対策関係記者会見の概要』（https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001604.html）を加工してAIで作成"
     }
   }
 ]
