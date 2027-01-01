@@ -480,38 +480,6 @@
     }
   },
   {
-    "id": "auto-2026.12.23-国際・政治-d407be70",
-    "category": "国際・政治",
-    "date": "2026.12.23",
-    "jpNormal": {
-      "kanji": "勤務は土日休日を除く8時30分から17時15分までで、テレワーク制度はあるが原則として霞が関へ出勤する。",
-      "hiragana": "きんむはどにちきゅうじつをのぞくはちじさんじゅっぷんからじゅうしちじじゅうごふんまでで、てれわーくせいどはあるがげんそくとしてかすみがせきへしゅっきんする。",
-      "explanation": "勤務時間は8時30分から17時15分までで休憩は60分であり、テレワーク制度が用意されているものの原則は出勤となる。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "応募は写真を貼った履歴書を1月22日必着で郵送し、[ ？ ]を経て面接日時等が通知される。",
-      "fullSentenceKanji": "応募は写真を貼った履歴書を1月22日必着で郵送し、書類選考を経て面接日時等が通知される。",
-      "fullSentenceHiragana": "おうぼはしゃしんをはったりれきしょをいちがつにじゅうににちひっちゃくでゆうそうし、しょるいせんこうをへてめんせつにちじとうがつうちされる。",
-      "clue": "提出された書類の内容を審査して選ぶこと",
-      "answerKanji": "書類選考",
-      "answerHiragana": "しょるいせんこう",
-      "explanation": "応募締切りは1月22日必着で、必要事項を記載し写真を貼った履歴書を郵送すると、書類選考の上で面接日時などが通知される。"
-    },
-    "enNormal": {
-      "text": "Applicants must mail a resume with a photo by January 22 for document screening before interviews.",
-      "jaTranslation": "応募者は面接前の書類選考のため、1月22日までに写真付きの履歴書を郵送しなければならない。",
-      "vocabNote": "applicant: 応募者 / resume: 履歴書 / document screening: 書類選考"
-    },
-    "delivered": "2026.12.23",
-    "source": {
-      "name": "総務省",
-      "title": "国際戦略局国際戦略課国際機関室 非常勤職員採用情報",
-      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000149.html",
-      "license": "PDL1.0",
-      "attribution": "出典：総務省『国際戦略局国際戦略課国際機関室 非常勤職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000149.html）を加工してAIで作成"
-    }
-  },
-  {
     "id": "auto-2026.12.23-社会・環境-fdb3e135",
     "category": "社会・環境",
     "date": "2026.12.23",
@@ -1341,6 +1309,102 @@
       "url": "https://www.digital.go.jp/policies/education/servicemap-security",
       "license": "PDL1.0",
       "attribution": "出典：デジタル庁『教育DXサービスマップ（セキュリティ）に掲載する製品・サービスを募集します』（https://www.digital.go.jp/policies/education/servicemap-security）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2027.01.01-経済・ビジネス-ecdf9044",
+    "category": "経済・ビジネス",
+    "date": "2026.12.29",
+    "jpNormal": {
+      "kanji": "金融庁は各金融機関に対し、経営陣のリーダーシップの下で対策状況の点検を徹底し、不十分な点があれば必要な対策を講じるよう求めた。",
+      "hiragana": "きんゆうちょうはかくきんゆうきかんにたいし、けいえいじんのりーだーしっぷのもとでたいさくじょうきょうのてんけんをてっていし、ふじゅうぶんなてんがあればひつようなたいさくをこうじるようもとめた。",
+      "explanation": "金融庁は、内閣官房国家サイバー統括室（NCO）と情報処理推進機構（IPA）の注意喚起も踏まえ、経営陣主導で対策状況を点検し、不足があれば対処するよう求めています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "サイバーセキュリティ事案の発生を認識した場合は、速やかに金融庁や[ ？ ]へ報告するよう改めて求められた。",
+      "fullSentenceKanji": "サイバーセキュリティ事案の発生を認識した場合は、速やかに金融庁や財務局へ報告するよう改めて求められた。",
+      "fullSentenceHiragana": "さいばーせきゅりてぃじあんのはっせいをにんしきしたばあいは、すみやかにきんゆうちょうやざいむきょくへほうこくするようあらためてもとめられた。",
+      "clue": "金融庁とともに事案発生時の報告先として挙げられている機関（漢字3文字）",
+      "answerKanji": "財務局",
+      "answerHiragana": "ざいむきょく",
+      "explanation": "金融庁は各金融機関等に対し、サイバーセキュリティ事案の発生を認識した場合などには、速やかに金融庁や財務局へ報告するよう改めて求めています。"
+    },
+    "enNormal": {
+      "text": "Financial firms were urged to check security under leadership and report incidents.",
+      "jaTranslation": "金融機関は経営陣の主導でセキュリティを点検し、事案を報告するよう促された。",
+      "vocabNote": "firm: 企業、機関 / urge: 促す、要請する / leadership: リーダーシップ、主導 / incident: 事案"
+    },
+    "delivered": "2027.01.01",
+    "source": {
+      "name": "金融庁",
+      "title": "年末年始におけるサイバーセキュリティ対策の徹底について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『年末年始におけるサイバーセキュリティ対策の徹底について公表しました。』（https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2027.01.01-テクノロジー・AI-e36757b6",
+    "category": "テクノロジー・AI",
+    "date": "2027.01.01",
+    "jpNormal": {
+      "kanji": "デジタル庁は内製開発したガバメントAI源内を使い、全府省庁約18万人の政府職員を対象に行政業務の効率化を進める大規模実証に取り組んでいる。",
+      "hiragana": "でじたるちょうはないせいかいはつしたがばめんとえーあいげんないをつかい、ぜんふしょうちょうやくじゅうはちまんにんのせいふしょくいんをたいしょうにぎょうせいぎょうむのこうりつかをすすめるだいきぼじっしょうにとりくんでいる。",
+      "explanation": "生産年齢人口の減少が進む中、行政サービスの維持と質の向上のため行政業務のAXが求められている。デジタル庁は全府省庁の職員を対象とした実証を進め、業務の効率化と質の向上を図っている。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "デジタル庁の源内では、複数のタスクをAIが自律的に実行できる[ ？ ]機能が昨年10月から提供されている。",
+      "fullSentenceKanji": "デジタル庁の源内では、複数のタスクをAIが自律的に実行できるAIエージェント機能が昨年10月から提供されている。",
+      "fullSentenceHiragana": "でじたるちょうのげんないでは、ふくすうのたすくをえーあいがじりつてきにじっこうできるえーあいえーじぇんときのうがさくねんじゅうがつからていきょうされている。",
+      "clue": "複数の作業をAIが自律的にこなす機能",
+      "answerKanji": "AIエージェント",
+      "answerHiragana": "えーあいえーじぇんと",
+      "explanation": "ガバメントAI源内には昨年10月にAIエージェント機能が追加された。今後はAIアプリを開発できる環境である源内工房の各府省庁等への導入も目指している。"
+    },
+    "enNormal": {
+      "text": "The Digital Agency is testing its in-house AI system across about 180,000 national government staff.",
+      "jaTranslation": "デジタル庁は、内製開発したAIシステムを約18万人の国の職員を対象に実証している。",
+      "vocabNote": "in-house: 内製の・組織内の / national government: 国の・中央政府の / staff: 職員"
+    },
+    "delivered": "2027.01.01",
+    "source": {
+      "name": "デジタル庁",
+      "title": "古川デジタル大臣の令和9年 年頭所感を掲載しました",
+      "url": "https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『古川デジタル大臣の令和9年 年頭所感を掲載しました』（https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2027.01.01-社会・環境-6fe9c3ab",
+    "category": "社会・環境",
+    "date": "2026.12.31",
+    "jpNormal": {
+      "kanji": "やむを得ず車を運転する際は、冬用タイヤやチェーンを装着し、スコップなどの冬用装備を携行することが求められています。",
+      "hiragana": "やむをえずくるまをうんてんするさいは、ふゆようたいややちぇーんをそうちゃくし、すこっぷなどのふゆようそうびをけいこうすることがもとめられています。",
+      "explanation": "降雪状況によっては高速道路と並行する国道が同時に通行止めとなる場合があり、広域迂回やルートの見直しへの協力も要請されています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "雪道で必要な対応を怠り悪質な[ ？ ]が発生した場合、運送事業者は行政処分の対象となります。",
+      "fullSentenceKanji": "雪道で必要な対応を怠り悪質な立ち往生が発生した場合、運送事業者は行政処分の対象となります。",
+      "fullSentenceHiragana": "ゆきみちでひつようなたいおうをおこたりあくしつなたちおうじょうがはっせいしたばあい、うんそうじぎょうしゃはぎょうせいしょぶんのたいしょうとなります。",
+      "clue": "車などが雪に埋もれて動けなくなること",
+      "answerKanji": "立ち往生",
+      "answerHiragana": "たちおうじょう",
+      "explanation": "過去の大雪では大型車が動けなくなることが主な原因で甚大な影響が生じており、事業用自動車への冬用タイヤ装着確認や荷主の協力も重要です。"
+    },
+    "enNormal": {
+      "text": "Drivers must use winter tires and chains, while transport firms face penalties for stranded vehicles.",
+      "jaTranslation": "運転手は冬用タイヤやチェーンを使う必要があり、運送事業者は車両の立ち往生で処分の対象となります。",
+      "vocabNote": "strandedは立ち往生したや取り残されたという意味で、penaltyは罰則や処分を指します。"
+    },
+    "delivered": "2027.01.01",
+    "source": {
+      "name": "国土交通省",
+      "title": "大雪に対する国土交通省発表",
+      "url": "http://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『大雪に対する国土交通省発表』（http://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html）を加工してAIで作成"
     }
   }
 ]

@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-2027.01.01-経済・ビジネス-f7e8ffc2",
+    "category": "経済・ビジネス",
+    "date": "2026.12.29",
+    "jpNormal": {
+      "kanji": "金融庁は令和8年12月28日、年末年始の長期休暇に備え、金融機関などに対してサイバーセキュリティ対策を徹底するよう注意喚起した。",
+      "hiragana": "きんゆうちょうはれいわはちねんじゅうにがつにじゅうはちにち、ねんまつねんしのちょうききゅうかにそなえ、きんゆうきかんなどにたいしてさいばーせきゅりてぃたいさくをてっていするようちゅういかんきした。",
+      "explanation": "金融庁は令和8年12月28日、現下の情勢を踏まえて金融機関等にサイバーセキュリティ対策の徹底を呼びかけました。長期休暇中は通常と異なる体制になるため、事前の備えが求められています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "長期休暇中は[ ？ ]をはじめとする関係者が不在となり、対応の遅れから業務の継続に影響が及ぶおそれがある。",
+      "fullSentenceKanji": "長期休暇中はシステム管理者をはじめとする関係者が不在となり、対応の遅れから業務の継続に影響が及ぶおそれがある。",
+      "fullSentenceHiragana": "ちょうききゅうかちゅうはしすてむかんりしゃをはじめとするかんけいしゃがふざいとなり、たいおうのおくれからぎょうむのけいぞくにえいきょうがおよぶおそれがある。",
+      "clue": "システムの運用や保守を担う担当者（カタカナと漢字の組み合わせ）",
+      "answerKanji": "システム管理者",
+      "answerHiragana": "しすてむかんりしゃ",
+      "explanation": "年末年始の休暇中はシステム管理者などの関係者が長期間不在となり、通常とは異なる体制になります。そのため、問題発生時の対応が遅れて被害が広がり、業務の継続に影響が出る懸念があります。"
+    },
+    "enNormal": {
+      "text": "Japan's Financial Services Agency urged financial institutions to tighten year-end cybersecurity.",
+      "jaTranslation": "日本の金融庁は、金融機関に対し年末年始のサイバーセキュリティを強化するよう呼びかけた。",
+      "vocabNote": "urge: 強く促す、呼びかける / financial institution: 金融機関 / tighten: 強化する、引き締める"
+    },
+    "delivered": "2027.01.01",
+    "source": {
+      "name": "金融庁",
+      "title": "年末年始におけるサイバーセキュリティ対策の徹底について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html",
+      "license": "PDL1.0",
+      "attribution": "出典：金融庁『年末年始におけるサイバーセキュリティ対策の徹底について公表しました。』（https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2027.01.01-テクノロジー・AI-51f484aa",
+    "category": "テクノロジー・AI",
+    "date": "2027.01.01",
+    "jpNormal": {
+      "kanji": "デジタル庁は事業者の行政手続の負担を軽減するため、GビズIDの法人取得率80％の目標達成時期を2030年度から2028年度へ前倒しした。",
+      "hiragana": "でじたるちょうはじぎょうしゃのぎょうせいてつづきのふたんをけいげんするため、じーびずあいでぃーのほうじんしゅとくりつはちじゅっぱーせんとのもくひょうたっせいじきをにせんさんじゅうねんどからにせんにじゅうはちねんどへまえだおしした。",
+      "explanation": "古川デジタル大臣は令和9年の年頭所感で、将来的に行政手続の認証基盤をGビズIDに一本化する方針を示した。昨年11月時点で約36％だった法人取得率を大幅に引き上げるため、取得率80％の目標を2年前倒しした。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "デジタル庁は将来的に行政手続の認証基盤を[ ？ ]に一本化し、手続負担の軽減を図る方針だ。",
+      "fullSentenceKanji": "デジタル庁は将来的に行政手続の認証基盤をGビズIDに一本化し、手続負担の軽減を図る方針だ。",
+      "fullSentenceHiragana": "でじたるちょうはしょうらいてきにぎょうせいてつづきのにんしょうきばんをじーびずあいでぃーにいっぽんかし、てつづきふたんのけいげんをはかるほうしんだ。",
+      "clue": "事業者が行政手続のログインに使う共通認証システム",
+      "answerKanji": "GビズID",
+      "answerHiragana": "じーびずあいでぃー",
+      "explanation": "事業者が利用するGビズIDは、昨年11月時点の法人取得率が約36％にとどまっていた。デジタル庁は関係省庁と連携し、原則として全ての行政手続で採用されるよう取組を進める。"
+    },
+    "enNormal": {
+      "text": "Japan's Digital Agency moved up its 80% corporate G-Biz ID adoption target to fiscal 2028.",
+      "jaTranslation": "日本のデジタル庁は、GビズIDの法人取得率80％の目標時期を2028年度へ前倒しした。",
+      "vocabNote": "move up: 前倒しする / corporate: 法人の / adoption: 採用・普及"
+    },
+    "delivered": "2027.01.01",
+    "source": {
+      "name": "デジタル庁",
+      "title": "古川デジタル大臣の令和9年 年頭所感を掲載しました",
+      "url": "https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『古川デジタル大臣の令和9年 年頭所感を掲載しました』（https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.23-国際・政治-d407be70",
+    "category": "国際・政治",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "勤務は土日休日を除く8時30分から17時15分までで、テレワーク制度はあるが原則として霞が関へ出勤する。",
+      "hiragana": "きんむはどにちきゅうじつをのぞくはちじさんじゅっぷんからじゅうしちじじゅうごふんまでで、てれわーくせいどはあるがげんそくとしてかすみがせきへしゅっきんする。",
+      "explanation": "勤務時間は8時30分から17時15分までで休憩は60分であり、テレワーク制度が用意されているものの原則は出勤となる。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "応募は写真を貼った履歴書を1月22日必着で郵送し、[ ？ ]を経て面接日時等が通知される。",
+      "fullSentenceKanji": "応募は写真を貼った履歴書を1月22日必着で郵送し、書類選考を経て面接日時等が通知される。",
+      "fullSentenceHiragana": "おうぼはしゃしんをはったりれきしょをいちがつにじゅうににちひっちゃくでゆうそうし、しょるいせんこうをへてめんせつにちじとうがつうちされる。",
+      "clue": "提出された書類の内容を審査して選ぶこと",
+      "answerKanji": "書類選考",
+      "answerHiragana": "しょるいせんこう",
+      "explanation": "応募締切りは1月22日必着で、必要事項を記載し写真を貼った履歴書を郵送すると、書類選考の上で面接日時などが通知される。"
+    },
+    "enNormal": {
+      "text": "Applicants must mail a resume with a photo by January 22 for document screening before interviews.",
+      "jaTranslation": "応募者は面接前の書類選考のため、1月22日までに写真付きの履歴書を郵送しなければならない。",
+      "vocabNote": "applicant: 応募者 / resume: 履歴書 / document screening: 書類選考"
+    },
+    "delivered": "2027.01.01",
+    "source": {
+      "name": "総務省",
+      "title": "国際戦略局国際戦略課国際機関室 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000149.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『国際戦略局国際戦略課国際機関室 非常勤職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000149.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2027.01.01-社会・環境-7599b586",
+    "category": "社会・環境",
+    "date": "2026.12.31",
+    "jpNormal": {
+      "kanji": "1日以降、日本海側を中心に1週間程度大雪となる見込みで、交通障害や公共交通機関の遅延に警戒が必要です。",
+      "hiragana": "ついたちいこう、にほんかいがわをちゅうしんにいっしゅうかんていどおおゆきとなるみこみで、こうつうしょうがいやこうきょうこうつうきかんのちえんにけいかいがひつようです。",
+      "explanation": "強い寒気の流れ込みにより大雪や積雪が予想され、年始のUターンなど人の移動への影響や交通機関の運休などが懸念されています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "強い冬型の気圧配置と寒気の影響で、北日本から西日本の[ ？ ]を中心に大雪となるおそれがあります。",
+      "fullSentenceKanji": "強い冬型の気圧配置と寒気の影響で、北日本から西日本の日本海側を中心に大雪となるおそれがあります。",
+      "fullSentenceHiragana": "つよいふゆがたのきあつはいちとかんきのえいきょうで、きたにほんからにしにほんのにほんかいがわをちゅうしんにおおゆきとなるおそれがあります。",
+      "clue": "日本列島の北西側の海沿いの地域",
+      "answerKanji": "日本海側",
+      "answerHiragana": "にほんかいがわ",
+      "explanation": "1日から2日にかけて低気圧が急速に発達し、その後上空に1週間程度強い寒気が流れ込む見込みです。"
+    },
+    "enNormal": {
+      "text": "Heavy snow is expected mainly on the Sea of Japan side, raising risks of traffic disruptions.",
+      "jaTranslation": "日本海側を中心に大雪が予想されており、交通障害が発生する恐れが高まっています。",
+      "vocabNote": "disruptionは混乱や中断という意味で、交通障害などを表す際によく使われます。"
+    },
+    "delivered": "2027.01.01",
+    "source": {
+      "name": "国土交通省",
+      "title": "大雪に対する国土交通省発表",
+      "url": "http://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html",
+      "license": "PDL1.0",
+      "attribution": "出典：国土交通省『大雪に対する国土交通省発表』（http://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2026.12.31-経済・ビジネス-b5405a31",
     "category": "経済・ビジネス",
     "date": "2026.12.29",
@@ -637,134 +765,6 @@
       "url": "https://www.meti.go.jp/press/2026/12/20261225009.html",
       "license": "PDL1.0",
       "attribution": "出典：経済産業省『住宅の省エネ化の支援強化に関する予算案が閣議決定されました』（https://www.meti.go.jp/press/2026/12/20261225009.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.25-経済・ビジネス-7793bd9a",
-    "category": "経済・ビジネス",
-    "date": "2026.12.25",
-    "jpNormal": {
-      "kanji": "中小企業庁は生成AIの導入を後押しする指針の意見募集版を公表した。",
-      "hiragana": "ちゅうしょうきぎょうちょうはせいせいえーあいのどうにゅうをあとおしするししんのいけんぼしゅうばんをこうひょうした。",
-      "explanation": "中小企業庁は、中小企業・小規模事業者による生成AIの導入・活用（AX）を後押しするため、活用の進め方やリスクと対応策を整理した「中小企業AX実装ガイドライン」の意見募集版を公表しました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "人手不足が深刻化する中小企業では、生成AI活用による[ ？ ]が期待されている。",
-      "fullSentenceKanji": "人手不足が深刻化する中小企業では、生成AI活用による生産性向上が期待されている。",
-      "fullSentenceHiragana": "ひとでぶそくがしんこくかするちゅうしょうきぎょうでは、せいせいえーあいかつようによるせいさんせいこうじょうがきたいされている。",
-      "clue": "限られた人手でも、より多くの成果や価値を生み出すよう高めること。",
-      "answerKanji": "生産性向上",
-      "answerHiragana": "せいさんせいこうじょう",
-      "explanation": "中小企業・小規模事業者において人手不足が深刻な経営課題となる中、生成AIの活用による生産性向上が期待されている一方、活用イメージが持てず導入に踏み出せない事業者も多くみられます。"
-    },
-    "enNormal": {
-      "text": "The SME Agency published draft guidelines to help small firms adopt generative AI.",
-      "jaTranslation": "中小企業庁は中小企業の生成AI導入を支援するための指針案を公表した。",
-      "vocabNote": "draft guidelines (指針案)、adopt (導入する)、generative AI (生成AI)"
-    },
-    "delivered": "2026.12.25",
-    "source": {
-      "name": "経済産業省",
-      "title": "「中小企業AX実装ガイドライン（意見募集版）」を公表します",
-      "url": "https://www.meti.go.jp/press/2026/12/20261225005.html",
-      "license": "PDL1.0",
-      "attribution": "出典：経済産業省『「中小企業AX実装ガイドライン（意見募集版）」を公表します』（https://www.meti.go.jp/press/2026/12/20261225005.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.25-テクノロジー・AI-8498fdf6",
-    "category": "テクノロジー・AI",
-    "date": "2026.12.25",
-    "jpNormal": {
-      "kanji": "特許庁は22年にわたるシステム刷新を完了し、43のプロジェクトをやり遂げました。",
-      "hiragana": "とっきょちょうはにじゅうにねんにわたるしすてむさっしんをかんりょうし、よんじゅうさんのぷろじぇくとをやりとげました。",
-      "explanation": "特許庁は2004年に策定した最適化計画に基づき、2012年の中断を経て、2026年9月に4つの基幹システムを含む43のプロジェクトを完了しました。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "日々の業務を止めずに作り替える[ ？ ]で、法改正にも柔軟に対応できます。",
-      "fullSentenceKanji": "日々の業務を止めずに作り替える段階的刷新で、法改正にも柔軟に対応できます。",
-      "fullSentenceHiragana": "ひびのぎょうむをとめずにつくりかえるだんかいてきさっしんで、ほうかいせいにもじゅうなんにたいおうできます。",
-      "clue": "業務を止めず一つずつシステムを作り替える手法",
-      "answerKanji": "段階的刷新",
-      "answerHiragana": "だんかいてきさっしん",
-      "explanation": "長年の継ぎ足し開発で複雑になったシステムを、日常業務を止めずに一つずつ作り替えることで、シンプルな構造へと刷新しました。"
-    },
-    "enNormal": {
-      "text": "The Japan Patent Office completed its 22-year system renewal across 43 projects.",
-      "jaTranslation": "特許庁は43のプロジェクトにわたり、22年をかけたシステム刷新を完了しました。",
-      "vocabNote": "renewal: 刷新、更新 / project: プロジェクト、計画"
-    },
-    "delivered": "2026.12.25",
-    "source": {
-      "name": "経済産業省",
-      "title": "特許庁のデジタル改革が新たなステージへ移行します",
-      "url": "https://www.meti.go.jp/press/2026/12/20261225001.html",
-      "license": "PDL1.0",
-      "attribution": "出典：経済産業省『特許庁のデジタル改革が新たなステージへ移行します』（https://www.meti.go.jp/press/2026/12/20261225001.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.25-国際・政治-d6bbf950",
-    "category": "国際・政治",
-    "date": "2026.12.24",
-    "jpNormal": {
-      "kanji": "総務省は、国際電話の不適正利用対策の中間取りまとめ案について、令和8年12月25日から令和9年1月28日まで意見を募集します。",
-      "hiragana": "そうむしょうは、こくさいでんわのふてきせいりようたいさくのちゅうかんとりまとめあんについて、れいわはちねんじゅうにがつにじゅうごにちかられいわきゅうねんいちがつにじゅうはちにちまでいけんをぼしゅうします。",
-      "explanation": "総務省のワーキンググループで取りまとめられた中間取りまとめ案に対する意見募集の実施期間についての案内です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "[ ？ ]などの不適正利用に対処するため、総務省のワーキンググループが集中的に検討を行っています。",
-      "fullSentenceKanji": "特殊詐欺などの不適正利用に対処するため、総務省のワーキンググループが集中的に検討を行っています。",
-      "fullSentenceHiragana": "とくしゅさぎなどのふてきせいりようにたいしょするため、そうむしょうのわーきんぐぐるーぷがしゅうちゅうてきにけんとうをおこなっています。",
-      "clue": "ICTサービスの不適正利用への対処として例に挙げられている犯罪",
-      "answerKanji": "特殊詐欺",
-      "answerHiragana": "とくしゅさぎ",
-      "explanation": "不適正利用対策に関するワーキンググループでは、特殊詐欺などのICTサービスの不適正利用に対処するため、最近の動向を踏まえて専門的な観点から集中的に検討を行っています。"
-    },
-    "enNormal": {
-      "text": "The Ministry of Internal Affairs and Communications seeks public comments on international call misuse.",
-      "jaTranslation": "総務省は国際電話の不適正利用に関するパブリックコメントを募集しています。",
-      "vocabNote": "seek public comments: 意見を募集する / misuse: 不適正利用"
-    },
-    "delivered": "2026.12.25",
-    "source": {
-      "name": "総務省",
-      "title": "国際電話の不適正利用対策に関する中間取りまとめ（案）についての意見募集",
-      "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000314.html",
-      "license": "PDL1.0",
-      "attribution": "出典：総務省『国際電話の不適正利用対策に関する中間取りまとめ（案）についての意見募集』（https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000314.html）を加工してAIで作成"
-    }
-  },
-  {
-    "id": "auto-2026.12.25-社会・環境-6518e568",
-    "category": "社会・環境",
-    "date": "2026.12.25",
-    "jpNormal": {
-      "kanji": "経済産業省は、GX製品やサービスの調達に積極的な企業を評価するGX率先実行宣言を見直し、2027年1月末から新たな受付を始めます。",
-      "hiragana": "けいざいさんぎょうしょうは、じーえっくすせいひんやさーびすのちょうたつにせっきょくてきなきぎょうをひょうかするじーえっくすそっせんじっこうせんげんをみなおし、にせんにじゅうななねんいちがつまつからあらたなうけつけをはじめます。",
-      "explanation": "経済産業省は、GX製品やサービスの調達に前向きな企業を可視化して評価するGX率先実行宣言を改め、2027年1月末から新しい宣言の受付を開始します。現行の宣言の受付は2026年12月25日に終了します。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "GX率先実行宣言は、企業の調達方針を公表することで、GX需要の[ ？ ]に寄与してきました。",
-      "fullSentenceKanji": "GX率先実行宣言は、企業の調達方針を公表することで、GX需要の可視化に寄与してきました。",
-      "fullSentenceHiragana": "じーえっくすそっせんじっこうせんげんは、きぎょうのちょうたつほうしんをこうひょうすることで、じーえっくすじゅようのかしかにきよしてきました。",
-      "clue": "目に見えない需要や取組を一覧化して分かりやすく表すこと（漢字3文字）",
-      "answerKanji": "可視化",
-      "answerHiragana": "かしか",
-      "explanation": "2024年12月に始まったGX率先実行宣言には200社超の企業が参加し、GX製品・サービスの調達方針を一覧化して公表することでGX需要の可視化に貢献してきました。"
-    },
-    "enNormal": {
-      "text": "Japan's METI will launch a revised GX procurement declaration framework in late January 2027.",
-      "jaTranslation": "日本の経済産業省は、2027年1月末に改定されたGX調達宣言の枠組みを開始します。",
-      "vocabNote": "revised: 改定された、見直された / procurement: 調達 / framework: 枠組み"
-    },
-    "delivered": "2026.12.25",
-    "source": {
-      "name": "経済産業省",
-      "title": "新たな「GX率先実行宣言」を開始します",
-      "url": "https://www.meti.go.jp/press/2026/12/20261225006.html",
-      "license": "PDL1.0",
-      "attribution": "出典：経済産業省『新たな「GX率先実行宣言」を開始します』（https://www.meti.go.jp/press/2026/12/20261225006.html）を加工してAIで作成"
     }
   }
 ]
