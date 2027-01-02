@@ -576,38 +576,6 @@
     }
   },
   {
-    "id": "auto-2026.12.24-国際・政治-669a5e42",
-    "category": "国際・政治",
-    "date": "2026.12.23",
-    "jpNormal": {
-      "kanji": "テレワーク制度はあるが、原則として東京都千代田区霞が関の勤務地に出勤する必要がある。",
-      "hiragana": "てれわーくせいどはあるが、げんそくとしてとうきょうとちよだくかすみがせきのきんむちにしゅっきんするひつようがある。",
-      "explanation": "勤務先は東京都千代田区霞が関にある総務省国際戦略局の国際協力課と国際展開課の両課で、テレワーク制度はありますが原則出勤が必要です。"
-    },
-    "jpQuiz": {
-      "maskedSentence": "一月十五日の締切りまでに履歴書を提出すると、[ ？ ]の上で面接日時などが通知される。",
-      "fullSentenceKanji": "一月十五日の締切りまでに履歴書を提出すると、書類選考の上で面接日時などが通知される。",
-      "fullSentenceHiragana": "いちがつじゅうごにちのしめきりまでにりれきしょをていしゅつすると、しょるいせんこうのうえでめんせつにちじなどがつうちされる。",
-      "clue": "面接の前に提出された書類だけで行う審査のこと。",
-      "answerKanji": "書類選考",
-      "answerHiragana": "しょるいせんこう",
-      "explanation": "写真貼付の履歴書を1月15日必着で郵送またはPDF形式の電子メールで提出すると、書類選考の上で面接日時等が通知されます。"
-    },
-    "enNormal": {
-      "text": "Applicants must submit a resume by January 15 via mail or PDF email for document screening.",
-      "jaTranslation": "応募者は1月15日までに郵送またはPDFメールで履歴書を提出し、書類選考を受ける必要があります。",
-      "vocabNote": "submit: 提出する / document screening: 書類選考"
-    },
-    "delivered": "2026.12.24",
-    "source": {
-      "name": "総務省",
-      "title": "国際戦略局国際協力課 非常勤職員採用情報",
-      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin09_04000033.html",
-      "license": "PDL1.0",
-      "attribution": "出典：総務省『国際戦略局国際協力課 非常勤職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin09_04000033.html）を加工してAIで作成"
-    }
-  },
-  {
     "id": "auto-2026.12.24-社会・環境-59be06b2",
     "category": "社会・環境",
     "date": "2026.12.23",
@@ -1405,6 +1373,102 @@
       "url": "http://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html",
       "license": "PDL1.0",
       "attribution": "出典：国土交通省『大雪に対する国土交通省発表』（http://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2027.01.02-経済・ビジネス-8d984cc1",
+    "category": "経済・ビジネス",
+    "date": "2026.12.28",
+    "jpNormal": {
+      "kanji": "10億宣言は成長志向の経営者の考え方を地域社会や市場へ発信し、優れた人材や成長資金を惹き付けることが目的です。",
+      "hiragana": "じゅうおくせんげんはせいちょうしこうのけいえいしゃのかんがえかたをちいきしゃかいやしじょうへはっしんし、すぐれたじんざいやせいちょうしきんをひきつけることがもくてきです。",
+      "explanation": "経営者の本気を呼び起こし、成長への考え方を一定の形式で地域社会や取引・人材・金融の各市場に示して認識されることで、優れた人材や成長資金を集める目的があります。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "10億宣言の取り組みを通じて、成長投資と[ ？ ]を行うことができる中小企業を拡大することがねらいとされています。",
+      "fullSentenceKanji": "10億宣言の取り組みを通じて、成長投資と賃上げを行うことができる中小企業を拡大することがねらいとされています。",
+      "fullSentenceHiragana": "じゅうおくせんげんのとりくみをつうじて、せいちょうとうしとちんあげをおこなうことができるちゅうしょうきぎょうをかくだいすることがねらいとされています。",
+      "clue": "多様な経営者に光を当てることで、成長投資とともに実現が期待される給与面の取り組み",
+      "answerKanji": "賃上げ",
+      "answerHiragana": "ちんあげ",
+      "explanation": "100億企業への段階とする経営者や地域に根差した経営者など多様な姿に光を当て、成長投資と賃上げを行える中小企業を増やすとともに、補助金や税制改正案を通じた支援も行う方針です。"
+    },
+    "enNormal": {
+      "text": "The new 1-billion-yen declaration aims to attract talent and funds while boosting wages and investment.",
+      "jaTranslation": "新たな10億宣言は、賃上げと投資を拡大しながら、人材と資金を惹き付けることを目的としています。",
+      "vocabNote": "declaration（宣言）、attract（惹き付ける）、talent and funds（人材と資金）"
+    },
+    "delivered": "2027.01.02",
+    "source": {
+      "name": "経済産業省",
+      "title": "新たな「10億宣言」の創設に向けて「中間とりまとめ」を行いました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261228001.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『新たな「10億宣言」の創設に向けて「中間とりまとめ」を行いました』（https://www.meti.go.jp/press/2026/12/20261228001.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2027.01.02-テクノロジー・AI-9e43e5b9",
+    "category": "テクノロジー・AI",
+    "date": "2027.01.01",
+    "jpNormal": {
+      "kanji": "この調査資料についての連絡先担当は、総務省自治行政局選挙部管理課となっています。",
+      "hiragana": "このちょうさしりょうについてのれんらくさきたんとうは、そうむしょうじちぎょうせいきょくせんきょぶかんりかとなっています。",
+      "explanation": "総務省の報道資料において、問い合わせの連絡先担当として自治行政局選挙部管理課が記載されています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "この報道資料では自治行政局[ ？ ]が連絡先担当として記載されています。",
+      "fullSentenceKanji": "この報道資料では自治行政局選挙部管理課が連絡先担当として記載されています。",
+      "fullSentenceHiragana": "このほうどうしりょうではじちぎょうせいきょくせんきょぶかんりかがれんらくさきたんとうとしてきさいされています。",
+      "clue": "選挙に関する事務を担当する総務省内の部署",
+      "answerKanji": "選挙部管理課",
+      "answerHiragana": "せんきょぶかんりか",
+      "explanation": "報道資料の連絡先担当として総務省自治行政局選挙部管理課が挙げられており、代表番号と直通番号が掲載されています。"
+    },
+    "enNormal": {
+      "text": "The Election Department's Management Division at the ministry handles inquiries for this release.",
+      "jaTranslation": "総務省の選挙部管理課が、この報道資料に関する問い合わせを担当しています。",
+      "vocabNote": "division: 課 / inquiry: 問い合わせ / release: 報道資料"
+    },
+    "delivered": "2027.01.02",
+    "source": {
+      "name": "総務省",
+      "title": "令和9年中における地方公共団体の議会の議員及び長の任期満了に関する調",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000491.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『令和9年中における地方公共団体の議会の議員及び長の任期満了に関する調』（https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000491.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2027.01.02-社会・環境-106e6f20",
+    "category": "社会・環境",
+    "date": "2026.12.25",
+    "jpNormal": {
+      "kanji": "自治体の職員や学校の教職員、事業者を対象としており、参加の申込締切は2027年2月17日となっています。",
+      "hiragana": "じちたいのしょくいんやがっこうのきょうしょくいん、じぎょうしゃをたいしょうとしており、さんかのもうしこみしめきりはにせんにじゅうななねんにがつじゅうしちにちとなっています。",
+      "explanation": "イベントは2027年2月19日に東京都千代田区のイイノカンファレンスセンターで開催予定で、教育委員会や自治体の職員、教職員、事業者などを対象としています。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "会場の模様はオンライン参加者向けに[ ？ ]されるほか、後日アーカイブ動画が教育DXサービスマップに掲載される予定です。",
+      "fullSentenceKanji": "会場の模様はオンライン参加者向けにライブ配信されるほか、後日アーカイブ動画が教育DXサービスマップに掲載される予定です。",
+      "fullSentenceHiragana": "かいじょうのもようはおんらいんさんかしゃむけにらいぶはいしんされるほか、ごじつあーかいぶどうががきょういくでぃーえっくすさーびすまっぷにけいさいされるよていです。",
+      "clue": "当日の会場開催の模様を、オンライン参加者に向けてその場で届けること（カタカナ3文字＋漢字2文字）",
+      "answerKanji": "ライブ配信",
+      "answerHiragana": "らいぶはいしん",
+      "explanation": "会場での実施内容はオンライン参加者向けにライブ配信されるとともに、後日アーカイブ動画として教育DXサービスマップへ掲載される予定です。"
+    },
+    "enNormal": {
+      "text": "The event will be live-streamed online, and an archive video will be posted later on the service map.",
+      "jaTranslation": "このイベントはオンラインでライブ配信され、後日アーカイブ動画がサービスマップに掲載されます。",
+      "vocabNote": "live-stream（ライブ配信する）、archive video（アーカイブ動画）、post（掲載する）"
+    },
+    "delivered": "2027.01.02",
+    "source": {
+      "name": "デジタル庁",
+      "title": "「教育情報セキュリティ自治体向けショーケース　～教育版ゼロトラストで拓く、これからの次世代校務DX～」を開催します",
+      "url": "https://www.digital.go.jp/policies/education/r8-education-security-attendees",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『「教育情報セキュリティ自治体向けショーケース　～教育版ゼロトラストで拓く、これからの次世代校務DX～」を開催します』（https://www.digital.go.jp/policies/education/r8-education-security-attendees）を加工してAIで作成"
     }
   }
 ]

@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-2027.01.02-経済・ビジネス-1081dd11",
+    "category": "経済・ビジネス",
+    "date": "2026.12.28",
+    "jpNormal": {
+      "kanji": "中小企業庁は売上高10億企業の創出に向けた検討の中間とりまとめを公表し、2027年5月頃から運用を始める予定です。",
+      "hiragana": "ちゅうしょうきぎょうちょうはうりあげだかじゅうおくきぎょうのそうしゅつにむけたけんとうのちゅうかんとりまとめをこうひょうし、にせんにじゅうななねんごがつごろからうんようをはじめるよていです。",
+      "explanation": "中小企業庁は2026年5月から有識者会議を開き、売上高10億企業の創出に向けた施策を検討してきました。2027年2月を目途に最終とりまとめを行い、同年5月頃から運用と受付を開始する予定です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "今回の売上高10億企業創出事業は、多くが地域企業である[ ？ ]の層を施策のターゲットとしています。",
+      "fullSentenceKanji": "今回の売上高10億企業創出事業は、多くが地域企業である60万社の層を施策のターゲットとしています。",
+      "fullSentenceHiragana": "こんかいのうりあげだかじゅうおくきぎょうそうしゅつじぎょうは、おおくがちいききぎょうであるろくじゅうまんしゃのそうをしさくのたーげっととしています。",
+      "clue": "先行する100億宣言事業と比べて圧倒的に多い、今回の施策が対象とする企業層の規模",
+      "answerKanji": "60万社",
+      "answerHiragana": "ろくじゅうまんしゃ",
+      "explanation": "先行する売上高100億宣言が創設2年で5,000社の水準に達しつつあるのに対し、今回の10億企業創出事業では、その多くを地域企業が占める60万社の層を施策のターゲットとしています。"
+    },
+    "enNormal": {
+      "text": "Japan's SME Agency issued an interim report on measures to help small firms reach 1 billion yen in sales.",
+      "jaTranslation": "中小企業庁は、中小企業が売上高10億円を達成するのを支援する施策について中間とりまとめを公表しました。",
+      "vocabNote": "interim report（中間とりまとめ）、firms（企業）、1 billion（10億）"
+    },
+    "delivered": "2027.01.02",
+    "source": {
+      "name": "経済産業省",
+      "title": "新たな「10億宣言」の創設に向けて「中間とりまとめ」を行いました",
+      "url": "https://www.meti.go.jp/press/2026/12/20261228001.html",
+      "license": "PDL1.0",
+      "attribution": "出典：経済産業省『新たな「10億宣言」の創設に向けて「中間とりまとめ」を行いました』（https://www.meti.go.jp/press/2026/12/20261228001.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2027.01.02-テクノロジー・AI-452f1c14",
+    "category": "テクノロジー・AI",
+    "date": "2027.01.01",
+    "jpNormal": {
+      "kanji": "総務省は令和9年に任期満了を迎える地方公共団体の議員や長についての調査を公表しました。",
+      "hiragana": "そうむしょうはれいわきゅうねんににんきまんりょうをむかえるちほうこうきょうだんたいのぎいんやちょうについてのちょうさをこうひょうしました。",
+      "explanation": "総務省が、令和9年中に任期満了となる地方公共団体の議会の議員および長に関する調査を別紙のとおり公表したという報道資料の内容です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "総務省は地方公共団体の議員や長の[ ？ ]についてまとめた資料を公表しました。",
+      "fullSentenceKanji": "総務省は地方公共団体の議員や長の任期満了についてまとめた資料を公表しました。",
+      "fullSentenceHiragana": "そうむしょうはちほうこうきょうだんたいのぎいんやちょうのにんきまんりょうについてまとめたしりょうをこうひょうしました。",
+      "clue": "定められた職務の期間が終わること",
+      "answerKanji": "任期満了",
+      "answerHiragana": "にんきまんりょう",
+      "explanation": "報道資料では、令和9年中に任期満了を迎える地方公共団体の議会の議員および長に関する調査を別紙のとおり公表すると案内しています。"
+    },
+    "enNormal": {
+      "text": "Japan's internal affairs ministry published a report on local assembly and head term expirations.",
+      "jaTranslation": "日本の総務省は、地方議会の議員と長の任期満了に関する報告書を公表しました。",
+      "vocabNote": "term expiration: 任期満了 / local assembly: 地方議会 / publish: 公表する"
+    },
+    "delivered": "2027.01.02",
+    "source": {
+      "name": "総務省",
+      "title": "令和9年中における地方公共団体の議会の議員及び長の任期満了に関する調",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000491.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『令和9年中における地方公共団体の議会の議員及び長の任期満了に関する調』（https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000491.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2026.12.24-国際・政治-669a5e42",
+    "category": "国際・政治",
+    "date": "2026.12.23",
+    "jpNormal": {
+      "kanji": "テレワーク制度はあるが、原則として東京都千代田区霞が関の勤務地に出勤する必要がある。",
+      "hiragana": "てれわーくせいどはあるが、げんそくとしてとうきょうとちよだくかすみがせきのきんむちにしゅっきんするひつようがある。",
+      "explanation": "勤務先は東京都千代田区霞が関にある総務省国際戦略局の国際協力課と国際展開課の両課で、テレワーク制度はありますが原則出勤が必要です。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "一月十五日の締切りまでに履歴書を提出すると、[ ？ ]の上で面接日時などが通知される。",
+      "fullSentenceKanji": "一月十五日の締切りまでに履歴書を提出すると、書類選考の上で面接日時などが通知される。",
+      "fullSentenceHiragana": "いちがつじゅうごにちのしめきりまでにりれきしょをていしゅつすると、しょるいせんこうのうえでめんせつにちじなどがつうちされる。",
+      "clue": "面接の前に提出された書類だけで行う審査のこと。",
+      "answerKanji": "書類選考",
+      "answerHiragana": "しょるいせんこう",
+      "explanation": "写真貼付の履歴書を1月15日必着で郵送またはPDF形式の電子メールで提出すると、書類選考の上で面接日時等が通知されます。"
+    },
+    "enNormal": {
+      "text": "Applicants must submit a resume by January 15 via mail or PDF email for document screening.",
+      "jaTranslation": "応募者は1月15日までに郵送またはPDFメールで履歴書を提出し、書類選考を受ける必要があります。",
+      "vocabNote": "submit: 提出する / document screening: 書類選考"
+    },
+    "delivered": "2027.01.02",
+    "source": {
+      "name": "総務省",
+      "title": "国際戦略局国際協力課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin09_04000033.html",
+      "license": "PDL1.0",
+      "attribution": "出典：総務省『国際戦略局国際協力課 非常勤職員採用情報』（https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin09_04000033.html）を加工してAIで作成"
+    }
+  },
+  {
+    "id": "auto-2027.01.02-社会・環境-c722a281",
+    "category": "社会・環境",
+    "date": "2026.12.25",
+    "jpNormal": {
+      "kanji": "デジタル庁と文部科学省は、学校現場の働き方改革を推進するため、従来の境界防御型からクラウド環境を前提としたセキュリティ対策への移行を目指しています。",
+      "hiragana": "でじたるちょうともんぶかがくしょうは、がっこうげんばのはたらきかたかいかくをすいしんするため、じゅうらいのきょうかいぼうぎょがたからくらうどかんきょうをぜんていとしたせきゅりてぃたいさくへのいこうをめざしています。",
+      "explanation": "デジタル庁は文部科学省と共に、学校現場の働き方改革を進めるためには閉域環境を前提とした境界防御型から脱却し、クラウド環境を前提とした対策へ移る必要があるとして自治体向けのイベントを開きます。"
+    },
+    "jpQuiz": {
+      "maskedSentence": "ガイドラインの改訂を踏まえ、各事業者が提供する教育版[ ？ ]に関する製品を可視化し、教育委員会などが製品を選ぶ際の参考にします。",
+      "fullSentenceKanji": "ガイドラインの改訂を踏まえ、各事業者が提供する教育版ゼロトラストに関する製品を可視化し、教育委員会などが製品を選ぶ際の参考にします。",
+      "fullSentenceHiragana": "がいどらいんのかいていをふまえ、かくじぎょうしゃがていきょうするきょういくばんぜろとらすとにかんするせいひんをしかし、きょういくいいんかいなどがせいひんをえらぶさいのさんこうにします。",
+      "clue": "従来の境界防御型から脱却し、クラウド環境を前提として教育現場で実現を目指すセキュリティの枠組み（カタカナ6文字）",
+      "answerKanji": "ゼロトラスト",
+      "answerHiragana": "ぜろとらすと",
+      "explanation": "2027年度末に教育情報セキュリティポリシーガイドラインの改訂が予定されていることを踏まえ、教育版ゼロトラストアーキテクチャの要素技術について事業者が提供できる製品やサービスを紹介します。"
+    },
+    "enNormal": {
+      "text": "The Digital Agency will hold an event with the education ministry to support zero-trust school security.",
+      "jaTranslation": "デジタル庁は、ゼロトラストの学校セキュリティを支援するため、文部科学省とイベントを開催します。",
+      "vocabNote": "hold an event（イベントを開催する）、education ministry（文部科学省）、zero-trust（ゼロトラスト）"
+    },
+    "delivered": "2027.01.02",
+    "source": {
+      "name": "デジタル庁",
+      "title": "「教育情報セキュリティ自治体向けショーケース　～教育版ゼロトラストで拓く、これからの次世代校務DX～」を開催します",
+      "url": "https://www.digital.go.jp/policies/education/r8-education-security-attendees",
+      "license": "PDL1.0",
+      "attribution": "出典：デジタル庁『「教育情報セキュリティ自治体向けショーケース　～教育版ゼロトラストで拓く、これからの次世代校務DX～」を開催します』（https://www.digital.go.jp/policies/education/r8-education-security-attendees）を加工してAIで作成"
+    }
+  },
+  {
     "id": "auto-2027.01.01-経済・ビジネス-f7e8ffc2",
     "category": "経済・ビジネス",
     "date": "2026.12.29",
